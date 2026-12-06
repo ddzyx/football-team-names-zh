@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-06 07:47:41 UTC (264 leagues / 5133 clubs)
+ * Synced At: 2026-12-06 20:30:52 UTC (264 leagues / 5133 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -3112,6 +3112,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2759,
+    "name": "Gwangju FC",
+    "zh_name": "光州FC",
+    "country": "South-Korea",
+    "aliases": [
+      "光州FC",
+      "Gwangju FC"
+    ]
+  },
+  {
     "id": 131,
     "name": "Corinthians",
     "zh_name": "科林蒂安",
@@ -3268,16 +3278,6 @@ const TEAMS_DATA = [
       "温哥华白浪",
       "Vancouver Whitecaps",
       "温哥华"
-    ]
-  },
-  {
-    "id": 2759,
-    "name": "Gwangju FC",
-    "zh_name": "光州FC",
-    "country": "South-Korea",
-    "aliases": [
-      "光州FC",
-      "Gwangju FC"
     ]
   },
   {
@@ -9017,16 +9017,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 14281,
-    "name": "Drita",
-    "zh_name": "德里塔",
-    "country": "Kosovo",
-    "aliases": [
-      "德里塔",
-      "Drita"
-    ]
-  },
-  {
     "id": 998,
     "name": "Trabzonspor",
     "zh_name": "特拉布宗体育",
@@ -9035,6 +9025,16 @@ const TEAMS_DATA = [
       "特拉布宗体育",
       "Trabzonspor",
       "特拉布宗"
+    ]
+  },
+  {
+    "id": 14281,
+    "name": "Drita",
+    "zh_name": "德里塔",
+    "country": "Kosovo",
+    "aliases": [
+      "德里塔",
+      "Drita"
     ]
   },
   {
@@ -10283,16 +10283,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3528,
-    "name": "Paide",
-    "zh_name": "派德",
-    "country": "Estonia",
-    "aliases": [
-      "派德",
-      "Paide"
-    ]
-  },
-  {
     "id": 1004,
     "name": "Kasımpaşa",
     "zh_name": "卡斯帕萨",
@@ -10300,6 +10290,16 @@ const TEAMS_DATA = [
     "aliases": [
       "卡斯帕萨",
       "Kasımpaşa"
+    ]
+  },
+  {
+    "id": 3528,
+    "name": "Paide",
+    "zh_name": "派德",
+    "country": "Estonia",
+    "aliases": [
+      "派德",
+      "Paide"
     ]
   },
   {
@@ -10437,16 +10437,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3588,
-    "name": "Eyüpspor",
-    "zh_name": "埃于普体育",
-    "country": "Turkey",
-    "aliases": [
-      "埃于普体育",
-      "Eyüpspor"
-    ]
-  },
-  {
     "id": 7411,
     "name": "Kocaelispor",
     "zh_name": "科贾埃利体育",
@@ -10454,16 +10444,6 @@ const TEAMS_DATA = [
     "aliases": [
       "科贾埃利体育",
       "Kocaelispor"
-    ]
-  },
-  {
-    "id": 17991,
-    "name": "Iraklis 1908",
-    "zh_name": "伊拉克利斯",
-    "country": "Greece",
-    "aliases": [
-      "伊拉克利斯",
-      "Iraklis 1908"
     ]
   },
   {
@@ -10494,6 +10474,26 @@ const TEAMS_DATA = [
     "aliases": [
       "阿梅德",
       "Amed"
+    ]
+  },
+  {
+    "id": 3588,
+    "name": "Eyüpspor",
+    "zh_name": "埃于普体育",
+    "country": "Turkey",
+    "aliases": [
+      "埃于普体育",
+      "Eyüpspor"
+    ]
+  },
+  {
+    "id": 17991,
+    "name": "Iraklis 1908",
+    "zh_name": "伊拉克利斯",
+    "country": "Greece",
+    "aliases": [
+      "伊拉克利斯",
+      "Iraklis 1908"
     ]
   },
   {
@@ -11809,16 +11809,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 1107,
-    "name": "Liechtenstein",
-    "zh_name": "列支敦士登",
-    "country": "Liechtenstein",
-    "aliases": [
-      "列支敦士登",
-      "Liechtenstein"
-    ]
-  },
-  {
     "id": 679,
     "name": "FK Sarajevo",
     "zh_name": "萨拉热窝",
@@ -11826,6 +11816,16 @@ const TEAMS_DATA = [
     "aliases": [
       "萨拉热窝",
       "FK Sarajevo"
+    ]
+  },
+  {
+    "id": 1107,
+    "name": "Liechtenstein",
+    "zh_name": "列支敦士登",
+    "country": "Liechtenstein",
+    "aliases": [
+      "列支敦士登",
+      "Liechtenstein"
     ]
   },
   {
@@ -12577,6 +12577,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2749,
+    "name": "Seoul E-Land FC",
+    "zh_name": "首尔衣恋",
+    "country": "South-Korea",
+    "aliases": [
+      "首尔衣恋",
+      "Seoul E-Land FC"
+    ]
+  },
+  {
     "id": 1388,
     "name": "Dunfermline",
     "zh_name": "邓弗姆林竞技",
@@ -13276,16 +13286,6 @@ const TEAMS_DATA = [
       "塞伊奈约基",
       "塞伊奈",
       "塞那乔其"
-    ]
-  },
-  {
-    "id": 2749,
-    "name": "Seoul E-Land FC",
-    "zh_name": "首尔衣恋",
-    "country": "South-Korea",
-    "aliases": [
-      "首尔衣恋",
-      "Seoul E-Land FC"
     ]
   },
   {
@@ -17455,6 +17455,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 1002,
+    "name": "Sivasspor",
+    "zh_name": "锡瓦斯体育",
+    "country": "Turkey",
+    "aliases": [
+      "锡瓦斯体育",
+      "Sivasspor"
+    ]
+  },
+  {
     "id": 1127,
     "name": "Deportivo Cali",
     "zh_name": "卡利体育",
@@ -17855,16 +17865,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿尔科孔",
       "Alcorcon"
-    ]
-  },
-  {
-    "id": 1002,
-    "name": "Sivasspor",
-    "zh_name": "锡瓦斯体育",
-    "country": "Turkey",
-    "aliases": [
-      "锡瓦斯体育",
-      "Sivasspor"
     ]
   },
   {
@@ -18833,6 +18833,16 @@ const TEAMS_DATA = [
     "aliases": [
       "阿雷马",
       "Arema FC"
+    ]
+  },
+  {
+    "id": 2446,
+    "name": "Persebaya Surabaya",
+    "zh_name": "泗水",
+    "country": "Indonesia",
+    "aliases": [
+      "泗水",
+      "Persebaya Surabaya"
     ]
   },
   {
@@ -20569,16 +20579,6 @@ const TEAMS_DATA = [
     "aliases": [
       "安托法加斯塔",
       "Antofagasta"
-    ]
-  },
-  {
-    "id": 2446,
-    "name": "Persebaya Surabaya",
-    "zh_name": "泗水",
-    "country": "Indonesia",
-    "aliases": [
-      "泗水",
-      "Persebaya Surabaya"
     ]
   },
   {
@@ -24308,6 +24308,26 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 3577,
+    "name": "Ümraniyespor",
+    "zh_name": "乌姆拉尼耶体育",
+    "country": "Turkey",
+    "aliases": [
+      "乌姆拉尼耶体育",
+      "Ümraniyespor"
+    ]
+  },
+  {
+    "id": 3584,
+    "name": "Bandırmaspor",
+    "zh_name": "班德尔马体育",
+    "country": "Turkey",
+    "aliases": [
+      "班德尔马体育",
+      "Bandırmaspor"
+    ]
+  },
+  {
     "id": 3669,
     "name": "Da Nang",
     "zh_name": "岘港",
@@ -24605,6 +24625,16 @@ const TEAMS_DATA = [
     "aliases": [
       "阿尔巴尼亚U21",
       "Albania U21"
+    ]
+  },
+  {
+    "id": 8504,
+    "name": "Sloga Doboj",
+    "zh_name": "多博伊斯洛加",
+    "country": "Bosnia",
+    "aliases": [
+      "多博伊斯洛加",
+      "Sloga Doboj"
     ]
   },
   {
@@ -26108,26 +26138,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3577,
-    "name": "Ümraniyespor",
-    "zh_name": "乌姆拉尼耶体育",
-    "country": "Turkey",
-    "aliases": [
-      "乌姆拉尼耶体育",
-      "Ümraniyespor"
-    ]
-  },
-  {
-    "id": 3584,
-    "name": "Bandırmaspor",
-    "zh_name": "班德尔马体育",
-    "country": "Turkey",
-    "aliases": [
-      "班德尔马体育",
-      "Bandırmaspor"
-    ]
-  },
-  {
     "id": 3613,
     "name": "Şanlıurfaspor",
     "zh_name": "尚勒乌尔法体育",
@@ -26566,16 +26576,6 @@ const TEAMS_DATA = [
     "aliases": [
       "科米利亚斯",
       "Comillas"
-    ]
-  },
-  {
-    "id": 8504,
-    "name": "Sloga Doboj",
-    "zh_name": "多博伊斯洛加",
-    "country": "Bosnia",
-    "aliases": [
-      "多博伊斯洛加",
-      "Sloga Doboj"
     ]
   },
   {
@@ -27604,6 +27604,16 @@ const TEAMS_DATA = [
     "aliases": [
       "马尼拉挖掘者",
       "Manila Digger"
+    ]
+  },
+  {
+    "id": 21736,
+    "name": "BSK Banja Luka",
+    "zh_name": "巴尼亚卢卡BSK",
+    "country": "Bosnia",
+    "aliases": [
+      "巴尼亚卢卡BSK",
+      "BSK Banja Luka"
     ]
   },
   {
@@ -29291,16 +29301,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 21736,
-    "name": "BSK Banja Luka",
-    "zh_name": "巴尼亚卢卡BSK",
-    "country": "Bosnia",
-    "aliases": [
-      "巴尼亚卢卡BSK",
-      "BSK Banja Luka"
-    ]
-  },
-  {
     "id": 22089,
     "name": "AD Marco 09",
     "zh_name": "马尔科09",
@@ -30089,6 +30089,16 @@ const TEAMS_DATA = [
     "aliases": [
       "苏莱比哈特",
       "Al Sulaibikhat"
+    ]
+  },
+  {
+    "id": 3589,
+    "name": "Fatih Karagümrük",
+    "zh_name": "卡拉古鲁克",
+    "country": "Turkey",
+    "aliases": [
+      "卡拉古鲁克",
+      "Fatih Karagümrük"
     ]
   },
   {
@@ -31623,6 +31633,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 1003,
+    "name": "Bursaspor",
+    "zh_name": "布尔萨体育",
+    "country": "Turkey",
+    "aliases": [
+      "布尔萨体育",
+      "Bursaspor"
+    ]
+  },
+  {
     "id": 1036,
     "name": "Pyramids FC",
     "zh_name": "金字塔",
@@ -32313,13 +32333,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3589,
-    "name": "Fatih Karagümrük",
-    "zh_name": "卡拉古鲁克",
+    "id": 3595,
+    "name": "Keçiörengücü",
+    "zh_name": "安卡拉凯乔伦力量",
     "country": "Turkey",
     "aliases": [
-      "卡拉古鲁克",
-      "Fatih Karagümrük"
+      "安卡拉凯乔伦力量",
+      "Keçiörengücü"
     ]
   },
   {
@@ -34455,13 +34475,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 1003,
-    "name": "Bursaspor",
-    "zh_name": "布尔萨体育",
+    "id": 1005,
+    "name": "Antalyaspor",
+    "zh_name": "安塔利亚体育",
     "country": "Turkey",
     "aliases": [
-      "布尔萨体育",
-      "Bursaspor"
+      "安塔利亚体育",
+      "Antalyaspor"
     ]
   },
   {
@@ -35475,6 +35495,26 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 3568,
+    "name": "Balıkesirspor",
+    "zh_name": "巴勒克埃瑟尔体育",
+    "country": "Turkey",
+    "aliases": [
+      "巴勒克埃瑟尔体育",
+      "Balıkesirspor"
+    ]
+  },
+  {
+    "id": 3572,
+    "name": "Eskişehirspor",
+    "zh_name": "埃斯基谢希尔体育",
+    "country": "Turkey",
+    "aliases": [
+      "埃斯基谢希尔体育",
+      "Eskişehirspor"
+    ]
+  },
+  {
     "id": 3583,
     "name": "Bodrum FK",
     "zh_name": "博德鲁姆体育",
@@ -35482,16 +35522,6 @@ const TEAMS_DATA = [
     "aliases": [
       "博德鲁姆体育",
       "Bodrum FK"
-    ]
-  },
-  {
-    "id": 3595,
-    "name": "Keçiörengücü",
-    "zh_name": "安卡拉凯乔伦力量",
-    "country": "Turkey",
-    "aliases": [
-      "安卡拉凯乔伦力量",
-      "Keçiörengücü"
     ]
   },
   {
@@ -35955,6 +35985,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 6340,
+    "name": "1461 Trabzon FK",
+    "zh_name": "1461特拉布宗",
+    "country": "Turkey",
+    "aliases": [
+      "1461特拉布宗",
+      "1461 Trabzon FK"
+    ]
+  },
+  {
     "id": 6457,
     "name": "Holyhead Hotspur",
     "zh_name": "霍利黑德热刺",
@@ -35972,6 +36012,26 @@ const TEAMS_DATA = [
     "aliases": [
       "马尔丁1969",
       "Mardin 1969"
+    ]
+  },
+  {
+    "id": 6536,
+    "name": "Muş Sport Klübü",
+    "zh_name": "穆什体育",
+    "country": "Turkey",
+    "aliases": [
+      "穆什体育",
+      "Muş Sport Klübü"
+    ]
+  },
+  {
+    "id": 6541,
+    "name": "Yeşilyurt Belediyespor",
+    "zh_name": "耶希尔尤尔特",
+    "country": "Turkey",
+    "aliases": [
+      "耶希尔尤尔特",
+      "Yeşilyurt Belediyespor"
     ]
   },
   {
@@ -36262,6 +36322,16 @@ const TEAMS_DATA = [
     "aliases": [
       "亚克斯利",
       "Yaxley"
+    ]
+  },
+  {
+    "id": 7392,
+    "name": "24 Erzincanspor",
+    "zh_name": "24埃尔津詹体育",
+    "country": "Turkey",
+    "aliases": [
+      "24埃尔津詹体育",
+      "24 Erzincanspor"
     ]
   },
   {
@@ -38716,6 +38786,26 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 22009,
+    "name": "Adana 01 FK",
+    "zh_name": "阿达纳01",
+    "country": "Turkey",
+    "aliases": [
+      "阿达纳01",
+      "Adana 01 FK"
+    ]
+  },
+  {
+    "id": 22010,
+    "name": "Sebat Gençlikspor",
+    "zh_name": "塞巴特青年",
+    "country": "Turkey",
+    "aliases": [
+      "塞巴特青年",
+      "Sebat Gençlikspor"
+    ]
+  },
+  {
     "id": 22038,
     "name": "Neuilly sur Marne",
     "zh_name": "马恩河畔讷伊",
@@ -39803,16 +39893,6 @@ const TEAMS_DATA = [
     "aliases": [
       "开塞利体育",
       "Kayserispor"
-    ]
-  },
-  {
-    "id": 1005,
-    "name": "Antalyaspor",
-    "zh_name": "安塔利亚体育",
-    "country": "Turkey",
-    "aliases": [
-      "安塔利亚体育",
-      "Antalyaspor"
     ]
   },
   {
@@ -40916,16 +40996,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3568,
-    "name": "Balıkesirspor",
-    "zh_name": "巴勒克埃瑟尔体育",
-    "country": "Turkey",
-    "aliases": [
-      "巴勒克埃瑟尔体育",
-      "Balıkesirspor"
-    ]
-  },
-  {
     "id": 3569,
     "name": "Boluspor",
     "zh_name": "博卢体育",
@@ -40933,16 +41003,6 @@ const TEAMS_DATA = [
     "aliases": [
       "博卢体育",
       "Boluspor"
-    ]
-  },
-  {
-    "id": 3572,
-    "name": "Eskişehirspor",
-    "zh_name": "埃斯基谢希尔体育",
-    "country": "Turkey",
-    "aliases": [
-      "埃斯基谢希尔体育",
-      "Eskişehirspor"
     ]
   },
   {
@@ -41273,6 +41333,16 @@ const TEAMS_DATA = [
     "aliases": [
       "斯卡拉",
       "Skála"
+    ]
+  },
+  {
+    "id": 4232,
+    "name": "PSBS Biak Numfor",
+    "zh_name": "比亚克农福尔",
+    "country": "Indonesia",
+    "aliases": [
+      "比亚克农福尔",
+      "PSBS Biak Numfor"
     ]
   },
   {
@@ -41726,16 +41796,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 6340,
-    "name": "1461 Trabzon FK",
-    "zh_name": "1461特拉布宗",
-    "country": "Turkey",
-    "aliases": [
-      "1461特拉布宗",
-      "1461 Trabzon FK"
-    ]
-  },
-  {
     "id": 6348,
     "name": "Alcochetense",
     "zh_name": "阿尔科谢滕塞",
@@ -41823,26 +41883,6 @@ const TEAMS_DATA = [
     "aliases": [
       "伊斯帕尔塔32",
       "Isparta 32 Spor"
-    ]
-  },
-  {
-    "id": 6536,
-    "name": "Muş Sport Klübü",
-    "zh_name": "穆什体育",
-    "country": "Turkey",
-    "aliases": [
-      "穆什体育",
-      "Muş Sport Klübü"
-    ]
-  },
-  {
-    "id": 6541,
-    "name": "Yeşilyurt Belediyespor",
-    "zh_name": "耶希尔尤尔特",
-    "country": "Turkey",
-    "aliases": [
-      "耶希尔尤尔特",
-      "Yeşilyurt Belediyespor"
     ]
   },
   {
@@ -42433,16 +42473,6 @@ const TEAMS_DATA = [
     "aliases": [
       "弗塞廷",
       "Vsetín"
-    ]
-  },
-  {
-    "id": 7392,
-    "name": "24 Erzincanspor",
-    "zh_name": "24埃尔津詹体育",
-    "country": "Turkey",
-    "aliases": [
-      "24埃尔津詹体育",
-      "24 Erzincanspor"
     ]
   },
   {
@@ -46566,26 +46596,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 22009,
-    "name": "Adana 01 FK",
-    "zh_name": "阿达纳01",
-    "country": "Turkey",
-    "aliases": [
-      "阿达纳01",
-      "Adana 01 FK"
-    ]
-  },
-  {
-    "id": 22010,
-    "name": "Sebat Gençlikspor",
-    "zh_name": "塞巴特青年",
-    "country": "Turkey",
-    "aliases": [
-      "塞巴特青年",
-      "Sebat Gençlikspor"
-    ]
-  },
-  {
     "id": 22030,
     "name": "Fos",
     "zh_name": "滨海福斯",
@@ -49263,16 +49273,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿吉尔AB",
       "AB"
-    ]
-  },
-  {
-    "id": 4232,
-    "name": "PSBS Biak Numfor",
-    "zh_name": "比亚克农福尔",
-    "country": "Indonesia",
-    "aliases": [
-      "比亚克农福尔",
-      "PSBS Biak Numfor"
     ]
   },
   {
