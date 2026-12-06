@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-06 07:08:49 UTC (264 leagues / 5133 clubs)
+ * Synced At: 2026-12-06 07:47:41 UTC (264 leagues / 5133 clubs)
  */
 
 const LEAGUES_DATA = [
