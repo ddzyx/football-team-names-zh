@@ -1,7 +1,7 @@
 """
 全球主流足球俱乐部与赛事联赛中英文规范数据字典
 数据来源：球小策足球大数据中心 (https://www.qiuxiaoce.com)
-同步时间：2026-12-06 20:30:52 UTC（264 项赛事 / 5133 支俱乐部）
+同步时间：2026-12-07 20:30:56 UTC（264 项赛事 / 5133 支俱乐部）
 """
 
 LEAGUES_DATA = [
@@ -2556,11 +2556,12 @@ LEAGUES_DATA = [
     {
         "id": 1168,
         "name": "FIFA Intercontinental Cup",
-        "zh_name": "FIFA洲际杯",
+        "zh_name": "洲际杯",
         "country": "World",
         "aliases": [
-            "FIFA洲际杯",
-            "FIFA Intercontinental Cup"
+            "洲际杯",
+            "FIFA Intercontinental Cup",
+            "FIFA洲际杯"
         ]
     },
     {
@@ -3162,6 +3163,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 1603,
+        "name": "Vancouver Whitecaps",
+        "zh_name": "温哥华白浪",
+        "country": "Canada",
+        "aliases": [
+            "温哥华白浪",
+            "Vancouver Whitecaps",
+            "温哥华"
+        ]
+    },
+    {
         "id": 548,
         "name": "Real Sociedad",
         "zh_name": "皇家社会",
@@ -3268,17 +3280,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1603,
-        "name": "Vancouver Whitecaps",
-        "zh_name": "温哥华白浪",
-        "country": "Canada",
-        "aliases": [
-            "温哥华白浪",
-            "Vancouver Whitecaps",
-            "温哥华"
-        ]
-    },
-    {
         "id": 2768,
         "name": "Gimcheon Sangmu FC",
         "zh_name": "金泉尚武",
@@ -3357,6 +3358,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 435,
+        "name": "River Plate",
+        "zh_name": "河床",
+        "country": "Argentina",
+        "aliases": [
+            "河床",
+            "River Plate"
+        ]
+    },
+    {
         "id": 2242,
         "name": "FC Cincinnati",
         "zh_name": "FC辛辛那提",
@@ -3389,13 +3400,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 435,
-        "name": "River Plate",
-        "zh_name": "河床",
-        "country": "Argentina",
+        "id": 18310,
+        "name": "Charlotte",
+        "zh_name": "夏洛特FC",
+        "country": "USA",
         "aliases": [
-            "河床",
-            "River Plate"
+            "夏洛特FC",
+            "Charlotte"
         ]
     },
     {
@@ -3459,16 +3470,6 @@ TEAMS_DATA = [
         "aliases": [
             "纽约城",
             "New York City FC"
-        ]
-    },
-    {
-        "id": 18310,
-        "name": "Charlotte",
-        "zh_name": "夏洛特FC",
-        "country": "USA",
-        "aliases": [
-            "夏洛特FC",
-            "Charlotte"
         ]
     },
     {
@@ -3720,6 +3721,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 1609,
+        "name": "New England Revolution",
+        "zh_name": "新英格兰革命",
+        "country": "USA",
+        "aliases": [
+            "新英格兰革命",
+            "New England Revolution",
+            "新英格兰"
+        ]
+    },
+    {
         "id": 1607,
         "name": "Chicago Fire",
         "zh_name": "芝加哥火焰",
@@ -3759,6 +3771,17 @@ TEAMS_DATA = [
         "aliases": [
             "克鲁塞罗",
             "Cruzeiro"
+        ]
+    },
+    {
+        "id": 20787,
+        "name": "St. Louis City",
+        "zh_name": "圣路易斯城",
+        "country": "USA",
+        "aliases": [
+            "圣路易斯城",
+            "St. Louis City",
+            "圣路易斯"
         ]
     },
     {
@@ -3822,28 +3845,6 @@ TEAMS_DATA = [
         "aliases": [
             "马尔默",
             "Malmo FF"
-        ]
-    },
-    {
-        "id": 1609,
-        "name": "New England Revolution",
-        "zh_name": "新英格兰革命",
-        "country": "USA",
-        "aliases": [
-            "新英格兰革命",
-            "New England Revolution",
-            "新英格兰"
-        ]
-    },
-    {
-        "id": 20787,
-        "name": "St. Louis City",
-        "zh_name": "圣路易斯城",
-        "country": "USA",
-        "aliases": [
-            "圣路易斯城",
-            "St. Louis City",
-            "圣路易斯"
         ]
     },
     {
@@ -4278,6 +4279,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 437,
+        "name": "Rosario Central",
+        "zh_name": "罗萨里奥中央",
+        "country": "Argentina",
+        "aliases": [
+            "罗萨里奥中央",
+            "Rosario Central",
+            "罗萨里奥"
+        ]
+    },
+    {
         "id": 289,
         "name": "Vissel Kobe",
         "zh_name": "神户胜利船",
@@ -4514,17 +4526,6 @@ TEAMS_DATA = [
             "町田泽维亚",
             "Machida Zelvia",
             "町田泽维"
-        ]
-    },
-    {
-        "id": 437,
-        "name": "Rosario Central",
-        "zh_name": "罗萨里奥中央",
-        "country": "Argentina",
-        "aliases": [
-            "罗萨里奥中央",
-            "Rosario Central",
-            "罗萨里奥"
         ]
     },
     {
@@ -12880,6 +12881,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 6489,
+        "name": "Kryvbas KR",
+        "zh_name": "克里夫巴斯",
+        "country": "Ukraine",
+        "aliases": [
+            "克里夫巴斯",
+            "Kryvbas KR"
+        ]
+    },
+    {
         "id": 11238,
         "name": "Araz",
         "zh_name": "阿拉斯",
@@ -12897,16 +12908,6 @@ TEAMS_DATA = [
         "aliases": [
             "费耶尔瓦",
             "Fehérvár FC"
-        ]
-    },
-    {
-        "id": 6489,
-        "name": "Kryvbas KR",
-        "zh_name": "克里夫巴斯",
-        "country": "Ukraine",
-        "aliases": [
-            "克里夫巴斯",
-            "Kryvbas KR"
         ]
     },
     {
@@ -15854,6 +15855,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 599,
+        "name": "Zorya Luhansk",
+        "zh_name": "卢甘斯克索尔亚",
+        "country": "Ukraine",
+        "aliases": [
+            "卢甘斯克索尔亚",
+            "Zorya Luhansk"
+        ]
+    },
+    {
         "id": 1339,
         "name": "Rochdale",
         "zh_name": "罗奇代尔",
@@ -15893,16 +15904,6 @@ TEAMS_DATA = [
         "aliases": [
             "巴西雷加塔斯",
             "CRB"
-        ]
-    },
-    {
-        "id": 599,
-        "name": "Zorya Luhansk",
-        "zh_name": "卢甘斯克索尔亚",
-        "country": "Ukraine",
-        "aliases": [
-            "卢甘斯克索尔亚",
-            "Zorya Luhansk"
         ]
     },
     {
@@ -17363,6 +17364,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 7504,
+        "name": "Al Seeb",
+        "zh_name": "锡卜",
+        "country": "Oman",
+        "aliases": [
+            "锡卜",
+            "Al Seeb"
+        ]
+    },
+    {
         "id": 7741,
         "name": "Redditch United",
         "zh_name": "雷迪奇",
@@ -17655,6 +17666,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 5327,
+        "name": "Al-Nahda",
+        "zh_name": "阿曼纳达",
+        "country": "World",
+        "aliases": [
+            "阿曼纳达",
+            "Al-Nahda"
+        ]
+    },
+    {
         "id": 5931,
         "name": "Sporting Hasselt",
         "zh_name": "哈瑟尔特",
@@ -17703,16 +17724,6 @@ TEAMS_DATA = [
         "aliases": [
             "弗罗姆",
             "Frome Town"
-        ]
-    },
-    {
-        "id": 7504,
-        "name": "Al Seeb",
-        "zh_name": "锡卜",
-        "country": "Oman",
-        "aliases": [
-            "锡卜",
-            "Al Seeb"
         ]
     },
     {
@@ -18065,16 +18076,6 @@ TEAMS_DATA = [
         "aliases": [
             "圣安德鲁",
             "Sant Andreu"
-        ]
-    },
-    {
-        "id": 5327,
-        "name": "Al-Nahda",
-        "zh_name": "阿曼纳达",
-        "country": "World",
-        "aliases": [
-            "阿曼纳达",
-            "Al-Nahda"
         ]
     },
     {
@@ -19503,6 +19504,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 1824,
+        "name": "Guiseley AFC",
+        "zh_name": "京斯利",
+        "country": "England",
+        "aliases": [
+            "京斯利",
+            "Guiseley AFC"
+        ]
+    },
+    {
         "id": 1843,
         "name": "Havant & Wville",
         "zh_name": "哈万特",
@@ -19770,6 +19781,16 @@ TEAMS_DATA = [
         "aliases": [
             "安集延",
             "Andijan"
+        ]
+    },
+    {
+        "id": 4225,
+        "name": "Surkhon",
+        "zh_name": "泰尔梅兹苏尔汉",
+        "country": "Uzbekistan",
+        "aliases": [
+            "泰尔梅兹苏尔汉",
+            "Surkhon"
         ]
     },
     {
@@ -20760,6 +20781,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 3628,
+        "name": "FC Kharkiv",
+        "zh_name": "哈尔科夫",
+        "country": "Ukraine",
+        "aliases": [
+            "哈尔科夫",
+            "FC Kharkiv"
+        ]
+    },
+    {
         "id": 3671,
         "name": "Hai Phong",
         "zh_name": "海防",
@@ -20790,13 +20821,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 4225,
-        "name": "Surkhon",
-        "zh_name": "泰尔梅兹苏尔汉",
+        "id": 4210,
+        "name": "Bunyodkor",
+        "zh_name": "本尤德科",
         "country": "Uzbekistan",
         "aliases": [
-            "泰尔梅兹苏尔汉",
-            "Surkhon"
+            "本尤德科",
+            "Bunyodkor"
         ]
     },
     {
@@ -21681,16 +21712,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 3628,
-        "name": "FC Kharkiv",
-        "zh_name": "哈尔科夫",
-        "country": "Ukraine",
-        "aliases": [
-            "哈尔科夫",
-            "FC Kharkiv"
-        ]
-    },
-    {
         "id": 3682,
         "name": "Ararat",
         "zh_name": "埃里温阿拉拉特",
@@ -21698,16 +21719,6 @@ TEAMS_DATA = [
         "aliases": [
             "埃里温阿拉拉特",
             "Ararat"
-        ]
-    },
-    {
-        "id": 4210,
-        "name": "Bunyodkor",
-        "zh_name": "本尤德科",
-        "country": "Uzbekistan",
-        "aliases": [
-            "本尤德科",
-            "Bunyodkor"
         ]
     },
     {
@@ -21818,6 +21829,16 @@ TEAMS_DATA = [
         "aliases": [
             "穆蒂尔维拉",
             "Mutilvera"
+        ]
+    },
+    {
+        "id": 5336,
+        "name": "Sohar",
+        "zh_name": "苏哈尔",
+        "country": "Oman",
+        "aliases": [
+            "苏哈尔",
+            "Sohar"
         ]
     },
     {
@@ -22378,6 +22399,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 21953,
+        "name": "Kudrivka",
+        "zh_name": "库德里夫卡",
+        "country": "Ukraine",
+        "aliases": [
+            "库德里夫卡",
+            "Kudrivka"
+        ]
+    },
+    {
         "id": 22039,
         "name": "Thionville Lusitanos",
         "zh_name": "蒂永维尔",
@@ -22708,16 +22739,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1824,
-        "name": "Guiseley AFC",
-        "zh_name": "京斯利",
-        "country": "England",
-        "aliases": [
-            "京斯利",
-            "Guiseley AFC"
-        ]
-    },
-    {
         "id": 2094,
         "name": "Anagennisi Karditsas",
         "zh_name": "卡尔迪萨复兴",
@@ -22905,6 +22926,16 @@ TEAMS_DATA = [
         "aliases": [
             "萨尔联盟",
             "Sarre Union"
+        ]
+    },
+    {
+        "id": 3617,
+        "name": "Karpaty",
+        "zh_name": "喀尔巴阡",
+        "country": "Ukraine",
+        "aliases": [
+            "喀尔巴阡",
+            "Karpaty"
         ]
     },
     {
@@ -24326,6 +24357,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 3630,
+        "name": "Obolon'-Brovar",
+        "zh_name": "奥博隆",
+        "country": "Ukraine",
+        "aliases": [
+            "奥博隆",
+            "Obolon'-Brovar"
+        ]
+    },
+    {
         "id": 3669,
         "name": "Da Nang",
         "zh_name": "岘港",
@@ -24456,13 +24497,23 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 5336,
-        "name": "Sohar",
-        "zh_name": "苏哈尔",
+        "id": 5335,
+        "name": "Saham",
+        "zh_name": "萨哈姆",
         "country": "Oman",
         "aliases": [
-            "苏哈尔",
-            "Sohar"
+            "萨哈姆",
+            "Saham"
+        ]
+    },
+    {
+        "id": 5337,
+        "name": "Sur",
+        "zh_name": "苏尔",
+        "country": "Oman",
+        "aliases": [
+            "苏尔",
+            "Sur"
         ]
     },
     {
@@ -24513,6 +24564,16 @@ TEAMS_DATA = [
         "aliases": [
             "科尔温湾",
             "Colwyn Bay"
+        ]
+    },
+    {
+        "id": 6486,
+        "name": "Bukovyna",
+        "zh_name": "布科维纳",
+        "country": "Ukraine",
+        "aliases": [
+            "布科维纳",
+            "Bukovyna"
         ]
     },
     {
@@ -25233,6 +25294,16 @@ TEAMS_DATA = [
         "aliases": [
             "阿劳里诺",
             "Alhaurino"
+        ]
+    },
+    {
+        "id": 15960,
+        "name": "Ibri",
+        "zh_name": "伊卜里",
+        "country": "Oman",
+        "aliases": [
+            "伊卜里",
+            "Ibri"
         ]
     },
     {
@@ -25976,6 +26047,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2878,
+        "name": "Al Nasr",
+        "zh_name": "塞拉莱纳斯尔",
+        "country": "Oman",
+        "aliases": [
+            "塞拉莱纳斯尔",
+            "Al Nasr"
+        ]
+    },
+    {
         "id": 2899,
         "name": "UMM Salal",
         "zh_name": "乌姆沙拉尔",
@@ -26146,23 +26227,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 3617,
-        "name": "Karpaty",
-        "zh_name": "喀尔巴阡",
+        "id": 3615,
+        "name": "Chornomorets",
+        "zh_name": "敖德萨黑海人",
         "country": "Ukraine",
         "aliases": [
-            "喀尔巴阡",
-            "Karpaty"
-        ]
-    },
-    {
-        "id": 3630,
-        "name": "Obolon'-Brovar",
-        "zh_name": "奥博隆",
-        "country": "Ukraine",
-        "aliases": [
-            "奥博隆",
-            "Obolon'-Brovar"
+            "敖德萨黑海人",
+            "Chornomorets"
         ]
     },
     {
@@ -26416,6 +26487,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 5334,
+        "name": "Oman Club",
+        "zh_name": "阿曼FC",
+        "country": "Oman",
+        "aliases": [
+            "阿曼FC",
+            "Oman Club"
+        ]
+    },
+    {
         "id": 5385,
         "name": "Angkor Tiger",
         "zh_name": "吴哥老虎",
@@ -26496,16 +26577,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 6486,
-        "name": "Bukovyna",
-        "zh_name": "布科维纳",
-        "country": "Ukraine",
-        "aliases": [
-            "布科维纳",
-            "Bukovyna"
-        ]
-    },
-    {
         "id": 6501,
         "name": "Veres Rivne",
         "zh_name": "维勒斯",
@@ -26523,6 +26594,16 @@ TEAMS_DATA = [
         "aliases": [
             "三重十四",
             "Veertien Mie"
+        ]
+    },
+    {
+        "id": 7505,
+        "name": "Bahla",
+        "zh_name": "巴赫拉",
+        "country": "Oman",
+        "aliases": [
+            "巴赫拉",
+            "Bahla"
         ]
     },
     {
@@ -27235,6 +27316,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 14434,
+        "name": "Epitsentr Dunayivtsi",
+        "zh_name": "埃皮森特尔",
+        "country": "Ukraine",
+        "aliases": [
+            "埃皮森特尔",
+            "Epitsentr Dunayivtsi"
+        ]
+    },
+    {
         "id": 14462,
         "name": "Myanmar W",
         "zh_name": "缅甸女足",
@@ -27612,16 +27703,6 @@ TEAMS_DATA = [
         "aliases": [
             "巴尼亚卢卡BSK",
             "BSK Banja Luka"
-        ]
-    },
-    {
-        "id": 21953,
-        "name": "Kudrivka",
-        "zh_name": "库德里夫卡",
-        "country": "Ukraine",
-        "aliases": [
-            "库德里夫卡",
-            "Kudrivka"
         ]
     },
     {
@@ -28385,16 +28466,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 3615,
-        "name": "Chornomorets",
-        "zh_name": "敖德萨黑海人",
-        "country": "Ukraine",
-        "aliases": [
-            "敖德萨黑海人",
-            "Chornomorets"
-        ]
-    },
-    {
         "id": 3748,
         "name": "Jezero",
         "zh_name": "耶泽罗",
@@ -28485,23 +28556,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 5335,
-        "name": "Saham",
-        "zh_name": "萨哈姆",
+        "id": 5329,
+        "name": "Al-Shabab",
+        "zh_name": "阿曼青年",
         "country": "Oman",
         "aliases": [
-            "萨哈姆",
-            "Saham"
-        ]
-    },
-    {
-        "id": 5337,
-        "name": "Sur",
-        "zh_name": "苏尔",
-        "country": "Oman",
-        "aliases": [
-            "苏尔",
-            "Sur"
+            "阿曼青年",
+            "Al-Shabab"
         ]
     },
     {
@@ -28572,6 +28633,16 @@ TEAMS_DATA = [
         "aliases": [
             "鲁斯顿钻石",
             "AFC Rushden & Diamonds"
+        ]
+    },
+    {
+        "id": 7693,
+        "name": "Ashton United",
+        "zh_name": "阿什顿联",
+        "country": "England",
+        "aliases": [
+            "阿什顿联",
+            "Ashton United"
         ]
     },
     {
@@ -28857,6 +28928,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 11384,
+        "name": "Al Musannah",
+        "zh_name": "穆萨纳",
+        "country": "Oman",
+        "aliases": [
+            "穆萨纳",
+            "Al Musannah"
+        ]
+    },
+    {
         "id": 11446,
         "name": "Japan Soccer College",
         "zh_name": "日本足球学院",
@@ -28977,16 +29058,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 14434,
-        "name": "Epitsentr Dunayivtsi",
-        "zh_name": "埃皮森特尔",
-        "country": "Ukraine",
-        "aliases": [
-            "埃皮森特尔",
-            "Epitsentr Dunayivtsi"
-        ]
-    },
-    {
         "id": 14726,
         "name": "Mecklenburg Schwerin",
         "zh_name": "梅克伦堡什未林",
@@ -29017,13 +29088,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 15960,
-        "name": "Ibri",
-        "zh_name": "伊卜里",
+        "id": 15962,
+        "name": "Smail",
+        "zh_name": "萨迈伊尔",
         "country": "Oman",
         "aliases": [
-            "伊卜里",
-            "Ibri"
+            "萨迈伊尔",
+            "Smail"
         ]
     },
     {
@@ -29810,16 +29881,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 2878,
-        "name": "Al Nasr",
-        "zh_name": "塞拉莱纳斯尔",
-        "country": "Oman",
-        "aliases": [
-            "塞拉莱纳斯尔",
-            "Al Nasr"
-        ]
-    },
-    {
         "id": 3007,
         "name": "AG Caennaise",
         "zh_name": "卡昂前锋",
@@ -30260,23 +30321,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 5329,
-        "name": "Al-Shabab",
-        "zh_name": "阿曼青年",
+        "id": 5330,
+        "name": "Dhofar",
+        "zh_name": "佐法尔",
         "country": "Oman",
         "aliases": [
-            "阿曼青年",
-            "Al-Shabab"
-        ]
-    },
-    {
-        "id": 5334,
-        "name": "Oman Club",
-        "zh_name": "阿曼FC",
-        "country": "Oman",
-        "aliases": [
-            "阿曼FC",
-            "Oman Club"
+            "佐法尔",
+            "Dhofar"
         ]
     },
     {
@@ -30410,6 +30461,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 7239,
+        "name": "Leek Town",
+        "zh_name": "利克",
+        "country": "England",
+        "aliases": [
+            "利克",
+            "Leek Town"
+        ]
+    },
+    {
         "id": 7259,
         "name": "Waltham Abbey",
         "zh_name": "沃尔瑟姆",
@@ -30430,13 +30491,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 7505,
-        "name": "Bahla",
-        "zh_name": "巴赫拉",
+        "id": 7506,
+        "name": "Fanja",
+        "zh_name": "范贾",
         "country": "Oman",
         "aliases": [
-            "巴赫拉",
-            "Bahla"
+            "范贾",
+            "Fanja"
         ]
     },
     {
@@ -30477,16 +30538,6 @@ TEAMS_DATA = [
         "aliases": [
             "霍恩彻奇",
             "AFC Hornchurch"
-        ]
-    },
-    {
-        "id": 7693,
-        "name": "Ashton United",
-        "zh_name": "阿什顿联",
-        "country": "England",
-        "aliases": [
-            "阿什顿联",
-            "Ashton United"
         ]
     },
     {
@@ -30880,16 +30931,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 11384,
-        "name": "Al Musannah",
-        "zh_name": "穆萨纳",
-        "country": "Oman",
-        "aliases": [
-            "穆萨纳",
-            "Al Musannah"
-        ]
-    },
-    {
         "id": 11406,
         "name": "Ococias Kyoto",
         "zh_name": "京都欢迎光临",
@@ -31037,16 +31078,6 @@ TEAMS_DATA = [
         "aliases": [
             "塞库胡内联",
             "Sekhukhune United"
-        ]
-    },
-    {
-        "id": 15962,
-        "name": "Smail",
-        "zh_name": "萨迈伊尔",
-        "country": "Oman",
-        "aliases": [
-            "萨迈伊尔",
-            "Smail"
         ]
     },
     {
@@ -32411,16 +32442,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 5330,
-        "name": "Dhofar",
-        "zh_name": "佐法尔",
-        "country": "Oman",
-        "aliases": [
-            "佐法尔",
-            "Dhofar"
-        ]
-    },
-    {
         "id": 5375,
         "name": "Dacia-Buiucani",
         "zh_name": "达西亚布尤卡尼",
@@ -32548,16 +32569,6 @@ TEAMS_DATA = [
         "aliases": [
             "剑桥城",
             "Cambridge City"
-        ]
-    },
-    {
-        "id": 7239,
-        "name": "Leek Town",
-        "zh_name": "利克",
-        "country": "England",
-        "aliases": [
-            "利克",
-            "Leek Town"
         ]
     },
     {
@@ -32828,6 +32839,16 @@ TEAMS_DATA = [
         "aliases": [
             "帕格姆",
             "Pagham"
+        ]
+    },
+    {
+        "id": 8918,
+        "name": "Rylands",
+        "zh_name": "赖兰兹",
+        "country": "England",
+        "aliases": [
+            "赖兰兹",
+            "Rylands"
         ]
     },
     {
@@ -36343,16 +36364,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 7506,
-        "name": "Fanja",
-        "zh_name": "范贾",
-        "country": "Oman",
-        "aliases": [
-            "范贾",
-            "Fanja"
-        ]
-    },
-    {
         "id": 7524,
         "name": "Melilla CD",
         "zh_name": "梅利利亚CD",
@@ -36780,16 +36791,6 @@ TEAMS_DATA = [
         "aliases": [
             "阔恩",
             "Quorn"
-        ]
-    },
-    {
-        "id": 8918,
-        "name": "Rylands",
-        "zh_name": "赖兰兹",
-        "country": "England",
-        "aliases": [
-            "赖兰兹",
-            "Rylands"
         ]
     },
     {
