@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-08 20:30:52 UTC (264 leagues / 5133 clubs)
+ * Synced At: 2026-12-09 20:30:55 UTC (264 leagues / 5133 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -16529,6 +16529,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 5488,
+    "name": "Muharraq",
+    "zh_name": "慕哈瑞克",
+    "country": "Bahrain",
+    "aliases": [
+      "慕哈瑞克",
+      "Muharraq"
+    ]
+  },
+  {
     "id": 7191,
     "name": "Brighton U21",
     "zh_name": "布莱顿 U21",
@@ -16622,16 +16632,6 @@ const TEAMS_DATA = [
     "aliases": [
       "金边皇冠",
       "Phnom Penh Crown"
-    ]
-  },
-  {
-    "id": 5488,
-    "name": "Muharraq",
-    "zh_name": "慕哈瑞克",
-    "country": "Bahrain",
-    "aliases": [
-      "慕哈瑞克",
-      "Muharraq"
     ]
   },
   {
@@ -18717,6 +18717,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 26645,
+    "name": "Garudayaksa",
+    "zh_name": "加鲁达亚克萨",
+    "country": "Indonesia",
+    "aliases": [
+      "加鲁达亚克萨",
+      "Garudayaksa"
+    ]
+  },
+  {
     "id": 714,
     "name": "Gimnastic",
     "zh_name": "塔拉戈纳",
@@ -18924,6 +18934,16 @@ const TEAMS_DATA = [
     "aliases": [
       "AEL利马索尔",
       "AEL"
+    ]
+  },
+  {
+    "id": 3882,
+    "name": "PSS Sleman",
+    "zh_name": "斯莱曼",
+    "country": "Indonesia",
+    "aliases": [
+      "斯莱曼",
+      "PSS Sleman"
     ]
   },
   {
@@ -19376,16 +19396,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 26645,
-    "name": "Garudayaksa",
-    "zh_name": "加鲁达亚克萨",
-    "country": "Indonesia",
-    "aliases": [
-      "加鲁达亚克萨",
-      "Garudayaksa"
-    ]
-  },
-  {
     "id": 28223,
     "name": "Ghaz Al Shamal",
     "zh_name": "北方天然气",
@@ -19786,16 +19796,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3882,
-    "name": "PSS Sleman",
-    "zh_name": "斯莱曼",
-    "country": "Indonesia",
-    "aliases": [
-      "斯莱曼",
-      "PSS Sleman"
-    ]
-  },
-  {
     "id": 4209,
     "name": "Andijan",
     "zh_name": "安集延",
@@ -19813,6 +19813,16 @@ const TEAMS_DATA = [
     "aliases": [
       "泰尔梅兹苏尔汉",
       "Surkhon"
+    ]
+  },
+  {
+    "id": 4235,
+    "name": "PSIM Yogyakarta",
+    "zh_name": "日惹",
+    "country": "Indonesia",
+    "aliases": [
+      "日惹",
+      "PSIM Yogyakarta"
     ]
   },
   {
@@ -20340,6 +20350,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 17902,
+    "name": "Dewa United",
+    "zh_name": "德瓦联",
+    "country": "Indonesia",
+    "aliases": [
+      "德瓦联",
+      "Dewa United"
+    ]
+  },
+  {
     "id": 17942,
     "name": "Belgium U17",
     "zh_name": "比利时U17",
@@ -20623,6 +20643,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2443,
+    "name": "Bhayangkara FC",
+    "zh_name": "隐形部队",
+    "country": "Indonesia",
+    "aliases": [
+      "隐形部队",
+      "Bhayangkara FC"
+    ]
+  },
+  {
     "id": 2504,
     "name": "Penang",
     "zh_name": "槟城",
@@ -20860,16 +20890,6 @@ const TEAMS_DATA = [
     "aliases": [
       "本尤德科",
       "Bunyodkor"
-    ]
-  },
-  {
-    "id": 4235,
-    "name": "PSIM Yogyakarta",
-    "zh_name": "日惹",
-    "country": "Indonesia",
-    "aliases": [
-      "日惹",
-      "PSIM Yogyakarta"
     ]
   },
   {
@@ -22371,16 +22391,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 17902,
-    "name": "Dewa United",
-    "zh_name": "德瓦联",
-    "country": "Indonesia",
-    "aliases": [
-      "德瓦联",
-      "Dewa United"
-    ]
-  },
-  {
     "id": 17971,
     "name": "Portugal U17",
     "zh_name": "葡萄牙U17",
@@ -22888,16 +22898,6 @@ const TEAMS_DATA = [
     "aliases": [
       "佐洛埃格塞格",
       "Zalaegerszegi TE"
-    ]
-  },
-  {
-    "id": 2443,
-    "name": "Bhayangkara FC",
-    "zh_name": "隐形部队",
-    "country": "Indonesia",
-    "aliases": [
-      "隐形部队",
-      "Bhayangkara FC"
     ]
   },
   {
@@ -28868,6 +28868,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 10238,
+    "name": "Sitra",
+    "zh_name": "锡特拉",
+    "country": "Bahrain",
+    "aliases": [
+      "锡特拉",
+      "Sitra"
+    ]
+  },
+  {
     "id": 10293,
     "name": "Mexico U20",
     "zh_name": "墨西哥U20",
@@ -30790,16 +30800,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿尔及利亚U23",
       "Algeria U23"
-    ]
-  },
-  {
-    "id": 10238,
-    "name": "Sitra",
-    "zh_name": "锡特拉",
-    "country": "Bahrain",
-    "aliases": [
-      "锡特拉",
-      "Sitra"
     ]
   },
   {
@@ -40497,6 +40497,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2456,
+    "name": "Semen Padang",
+    "zh_name": "巴东水泥",
+    "country": "Indonesia",
+    "aliases": [
+      "巴东水泥",
+      "Semen Padang"
+    ]
+  },
+  {
     "id": 2616,
     "name": "CSM Ramnicu Valcea",
     "zh_name": "勒姆尼库沃尔恰",
@@ -49164,16 +49174,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿雷格里港圣若泽",
       "Sao Jose"
-    ]
-  },
-  {
-    "id": 2456,
-    "name": "Semen Padang",
-    "zh_name": "巴东水泥",
-    "country": "Indonesia",
-    "aliases": [
-      "巴东水泥",
-      "Semen Padang"
     ]
   },
   {
