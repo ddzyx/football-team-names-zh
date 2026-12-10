@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-09 20:30:55 UTC (264 leagues / 5133 clubs)
+ * Synced At: 2026-12-10 20:30:53 UTC (264 leagues / 5134 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -2837,8 +2837,8 @@ const TEAMS_DATA = [
     "aliases": [
       "圣吉罗斯",
       "Union St. Gilloise",
-      "圣吉罗斯联合",
-      "圣吉联合"
+      "圣吉联合",
+      "圣吉罗斯联合"
     ]
   },
   {
@@ -9955,16 +9955,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3,
-    "name": "Croatia",
-    "zh_name": "克罗地亚",
-    "country": "Croatia",
-    "aliases": [
-      "克罗地亚",
-      "Croatia"
-    ]
-  },
-  {
     "id": 573,
     "name": "FK Partizan",
     "zh_name": "贝尔格莱德游击",
@@ -9972,6 +9962,16 @@ const TEAMS_DATA = [
     "aliases": [
       "贝尔格莱德游击",
       "FK Partizan"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Croatia",
+    "zh_name": "克罗地亚",
+    "country": "Croatia",
+    "aliases": [
+      "克罗地亚",
+      "Croatia"
     ]
   },
   {
@@ -11596,16 +11596,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 17760,
-    "name": "San Antonio Bulo Bulo",
-    "zh_name": "圣安东尼奥布洛",
-    "country": "Bolivia",
-    "aliases": [
-      "圣安东尼奥布洛",
-      "San Antonio Bulo Bulo"
-    ]
-  },
-  {
     "id": 1131,
     "name": "Bucaramanga",
     "zh_name": "布卡拉曼加",
@@ -11613,6 +11603,16 @@ const TEAMS_DATA = [
     "aliases": [
       "布卡拉曼加",
       "Bucaramanga"
+    ]
+  },
+  {
+    "id": 17760,
+    "name": "San Antonio Bulo Bulo",
+    "zh_name": "圣安东尼奥布洛",
+    "country": "Bolivia",
+    "aliases": [
+      "圣安东尼奥布洛",
+      "San Antonio Bulo Bulo"
     ]
   },
   {
@@ -17274,6 +17274,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 3475,
+    "name": "Goa",
+    "zh_name": "果阿",
+    "country": "India",
+    "aliases": [
+      "果阿",
+      "Goa",
+      "果阿FC"
+    ]
+  },
+  {
     "id": 3681,
     "name": "Viettel",
     "zh_name": "越南电信",
@@ -17556,6 +17567,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2699,
+    "name": "Mamelodi Sundowns",
+    "zh_name": "马梅洛迪日落",
+    "country": "South-Africa",
+    "aliases": [
+      "马梅洛迪日落",
+      "Mamelodi Sundowns"
+    ]
+  },
+  {
     "id": 2818,
     "name": "Estudiantes de Merida FC",
     "zh_name": "梅里达大学生",
@@ -17573,17 +17594,6 @@ const TEAMS_DATA = [
     "aliases": [
       "多哈阿拉伯人",
       "Al-Arabi SC"
-    ]
-  },
-  {
-    "id": 3475,
-    "name": "Goa",
-    "zh_name": "果阿",
-    "country": "India",
-    "aliases": [
-      "果阿",
-      "Goa",
-      "果阿FC"
     ]
   },
   {
@@ -17968,16 +17978,6 @@ const TEAMS_DATA = [
       "FC Ryukyu",
       "琉球FC",
       "琉球"
-    ]
-  },
-  {
-    "id": 2699,
-    "name": "Mamelodi Sundowns",
-    "zh_name": "马梅洛迪日落",
-    "country": "South-Africa",
-    "aliases": [
-      "马梅洛迪日落",
-      "Mamelodi Sundowns"
     ]
   },
   {
@@ -18957,6 +18957,26 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 4209,
+    "name": "Andijan",
+    "zh_name": "安集延",
+    "country": "Uzbekistan",
+    "aliases": [
+      "安集延",
+      "Andijan"
+    ]
+  },
+  {
+    "id": 4225,
+    "name": "Surkhon",
+    "zh_name": "泰尔梅兹苏尔汉",
+    "country": "Uzbekistan",
+    "aliases": [
+      "泰尔梅兹苏尔汉",
+      "Surkhon"
+    ]
+  },
+  {
     "id": 4241,
     "name": "Persik Kediri",
     "zh_name": "佩斯克谏义里",
@@ -19104,6 +19124,16 @@ const TEAMS_DATA = [
     "aliases": [
       "彼得伯勒体育",
       "Peterborough Sports"
+    ]
+  },
+  {
+    "id": 8015,
+    "name": "Shan United",
+    "zh_name": "掸联",
+    "country": "World",
+    "aliases": [
+      "掸联",
+      "Shan United"
     ]
   },
   {
@@ -19786,6 +19816,26 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 3478,
+    "name": "Mumbai City",
+    "zh_name": "孟买城",
+    "country": "India",
+    "aliases": [
+      "孟买城",
+      "Mumbai City"
+    ]
+  },
+  {
+    "id": 3479,
+    "name": "NorthEast United",
+    "zh_name": "东北联",
+    "country": "India",
+    "aliases": [
+      "东北联",
+      "NorthEast United"
+    ]
+  },
+  {
     "id": 3548,
     "name": "Podbrezová",
     "zh_name": "波德布雷佐瓦",
@@ -19796,26 +19846,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 4209,
-    "name": "Andijan",
-    "zh_name": "安集延",
-    "country": "Uzbekistan",
-    "aliases": [
-      "安集延",
-      "Andijan"
-    ]
-  },
-  {
-    "id": 4225,
-    "name": "Surkhon",
-    "zh_name": "泰尔梅兹苏尔汉",
-    "country": "Uzbekistan",
-    "aliases": [
-      "泰尔梅兹苏尔汉",
-      "Surkhon"
-    ]
-  },
-  {
     "id": 4235,
     "name": "PSIM Yogyakarta",
     "zh_name": "日惹",
@@ -19823,6 +19853,16 @@ const TEAMS_DATA = [
     "aliases": [
       "日惹",
       "PSIM Yogyakarta"
+    ]
+  },
+  {
+    "id": 4244,
+    "name": "Persita",
+    "zh_name": "佩斯塔坦格朗",
+    "country": "Indonesia",
+    "aliases": [
+      "佩斯塔坦格朗",
+      "Persita"
     ]
   },
   {
@@ -20833,16 +20873,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3479,
-    "name": "NorthEast United",
-    "zh_name": "东北联",
-    "country": "India",
-    "aliases": [
-      "东北联",
-      "NorthEast United"
-    ]
-  },
-  {
     "id": 3628,
     "name": "FC Kharkiv",
     "zh_name": "哈尔科夫",
@@ -20890,16 +20920,6 @@ const TEAMS_DATA = [
     "aliases": [
       "本尤德科",
       "Bunyodkor"
-    ]
-  },
-  {
-    "id": 4244,
-    "name": "Persita",
-    "zh_name": "佩斯塔坦格朗",
-    "country": "Indonesia",
-    "aliases": [
-      "佩斯塔坦格朗",
-      "Persita"
     ]
   },
   {
@@ -21344,6 +21364,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 19075,
+    "name": "Turkey U18",
+    "zh_name": "土耳其U18",
+    "country": "Turkey",
+    "aliases": [
+      "土耳其U18",
+      "Turkey U18"
+    ]
+  },
+  {
     "id": 20000,
     "name": "AFC Bournemouth U21",
     "zh_name": "伯恩茅斯U21",
@@ -21351,6 +21381,16 @@ const TEAMS_DATA = [
     "aliases": [
       "伯恩茅斯U21",
       "AFC Bournemouth U21"
+    ]
+  },
+  {
+    "id": 20463,
+    "name": "Duhok",
+    "zh_name": "杜胡克",
+    "country": "Iraq",
+    "aliases": [
+      "杜胡克",
+      "Duhok"
     ]
   },
   {
@@ -21754,13 +21794,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3478,
-    "name": "Mumbai City",
-    "zh_name": "孟买城",
+    "id": 3477,
+    "name": "Kerala Blasters",
+    "zh_name": "喀拉拉爆破手",
     "country": "India",
     "aliases": [
-      "孟买城",
-      "Mumbai City"
+      "喀拉拉爆破手",
+      "Kerala Blasters"
     ]
   },
   {
@@ -21771,6 +21811,26 @@ const TEAMS_DATA = [
     "aliases": [
       "埃里温阿拉拉特",
       "Ararat"
+    ]
+  },
+  {
+    "id": 3695,
+    "name": "Lokomotiv",
+    "zh_name": "塔什干火车头",
+    "country": "Uzbekistan",
+    "aliases": [
+      "塔什干火车头",
+      "Lokomotiv"
+    ]
+  },
+  {
+    "id": 4216,
+    "name": "Navbahor",
+    "zh_name": "纳曼干纳弗巴霍",
+    "country": "Uzbekistan",
+    "aliases": [
+      "纳曼干纳弗巴霍",
+      "Navbahor"
     ]
   },
   {
@@ -22401,16 +22461,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 19075,
-    "name": "Turkey U18",
-    "zh_name": "土耳其U18",
-    "country": "Turkey",
-    "aliases": [
-      "土耳其U18",
-      "Turkey U18"
-    ]
-  },
-  {
     "id": 20299,
     "name": "Chadormalu SC",
     "zh_name": "查多马卢",
@@ -22418,16 +22468,6 @@ const TEAMS_DATA = [
     "aliases": [
       "查多马卢",
       "Chadormalu SC"
-    ]
-  },
-  {
-    "id": 20463,
-    "name": "Duhok",
-    "zh_name": "杜胡克",
-    "country": "Iraq",
-    "aliases": [
-      "杜胡克",
-      "Duhok"
     ]
   },
   {
@@ -22901,6 +22941,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2637,
+    "name": "Macva",
+    "zh_name": "马奇瓦",
+    "country": "Serbia",
+    "aliases": [
+      "马奇瓦",
+      "Macva"
+    ]
+  },
+  {
     "id": 2738,
     "name": "ZOB Ahan",
     "zh_name": "佐布阿汉",
@@ -23082,13 +23132,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 4216,
-    "name": "Navbahor",
-    "zh_name": "纳曼干纳弗巴霍",
+    "id": 4219,
+    "name": "Olmaliq",
+    "zh_name": "阿尔马利克",
     "country": "Uzbekistan",
     "aliases": [
-      "纳曼干纳弗巴霍",
-      "Navbahor"
+      "阿尔马利克",
+      "Olmaliq"
     ]
   },
   {
@@ -23299,16 +23349,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿尔瓦布",
       "Al Waab"
-    ]
-  },
-  {
-    "id": 8015,
-    "name": "Shan United",
-    "zh_name": "掸联",
-    "country": "World",
-    "aliases": [
-      "掸联",
-      "Shan United"
     ]
   },
   {
@@ -24029,6 +24069,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 26598,
+    "name": "Mosul",
+    "zh_name": "摩苏尔",
+    "country": "Iraq",
+    "aliases": [
+      "摩苏尔",
+      "Mosul"
+    ]
+  },
+  {
     "id": 26600,
     "name": "Gharraf",
     "zh_name": "加拉夫",
@@ -24036,6 +24086,16 @@ const TEAMS_DATA = [
     "aliases": [
       "加拉夫",
       "Gharraf"
+    ]
+  },
+  {
+    "id": 26963,
+    "name": "SC Delhi",
+    "zh_name": "德里",
+    "country": "India",
+    "aliases": [
+      "德里",
+      "SC Delhi"
     ]
   },
   {
@@ -24066,6 +24126,16 @@ const TEAMS_DATA = [
     "aliases": [
       "贝蒂斯C队",
       "Betis C"
+    ]
+  },
+  {
+    "id": 28222,
+    "name": "Al-Jolan SC",
+    "zh_name": "费卢杰戈兰",
+    "country": "Iraq",
+    "aliases": [
+      "费卢杰戈兰",
+      "Al-Jolan SC"
     ]
   },
   {
@@ -24379,16 +24449,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2637,
-    "name": "Macva",
-    "zh_name": "马奇瓦",
-    "country": "Serbia",
-    "aliases": [
-      "马奇瓦",
-      "Macva"
-    ]
-  },
-  {
     "id": 2700,
     "name": "Orlando Pirates",
     "zh_name": "奥兰多海盗",
@@ -24559,16 +24619,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3695,
-    "name": "Lokomotiv",
-    "zh_name": "塔什干火车头",
-    "country": "Uzbekistan",
-    "aliases": [
-      "塔什干火车头",
-      "Lokomotiv"
-    ]
-  },
-  {
     "id": 3742,
     "name": "Arsenal Tivat",
     "zh_name": "蒂瓦特阿森纳",
@@ -24586,16 +24636,6 @@ const TEAMS_DATA = [
     "aliases": [
       "图库姆斯",
       "Tukums"
-    ]
-  },
-  {
-    "id": 4219,
-    "name": "Olmaliq",
-    "zh_name": "阿尔马利克",
-    "country": "Uzbekistan",
-    "aliases": [
-      "阿尔马利克",
-      "Olmaliq"
     ]
   },
   {
@@ -25539,6 +25579,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 21472,
+    "name": "North Macedonia U18",
+    "zh_name": "北马其顿U18",
+    "country": "Macedonia",
+    "aliases": [
+      "北马其顿U18",
+      "North Macedonia U18"
+    ]
+  },
+  {
     "id": 21735,
     "name": "Dangkor Senchey",
     "zh_name": "丹科森切",
@@ -25756,16 +25806,6 @@ const TEAMS_DATA = [
     "aliases": [
       "波图恩塞",
       "Portuense"
-    ]
-  },
-  {
-    "id": 28222,
-    "name": "Al-Jolan SC",
-    "zh_name": "费卢杰戈兰",
-    "country": "Iraq",
-    "aliases": [
-      "费卢杰戈兰",
-      "Al-Jolan SC"
     ]
   },
   {
@@ -26209,13 +26249,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3477,
-    "name": "Kerala Blasters",
-    "zh_name": "喀拉拉爆破手",
+    "id": 3473,
+    "name": "Chennaiyin",
+    "zh_name": "清奈",
     "country": "India",
     "aliases": [
-      "喀拉拉爆破手",
-      "Kerala Blasters"
+      "清奈",
+      "Chennaiyin"
     ]
   },
   {
@@ -26316,6 +26356,16 @@ const TEAMS_DATA = [
     "aliases": [
       "芽笼国际",
       "Geylang International"
+    ]
+  },
+  {
+    "id": 4221,
+    "name": "Qizilqum",
+    "zh_name": "克孜勒库姆",
+    "country": "Uzbekistan",
+    "aliases": [
+      "克孜勒库姆",
+      "Qizilqum"
     ]
   },
   {
@@ -27918,16 +27968,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 26598,
-    "name": "Mosul",
-    "zh_name": "摩苏尔",
-    "country": "Iraq",
-    "aliases": [
-      "摩苏尔",
-      "Mosul"
-    ]
-  },
-  {
     "id": 26601,
     "name": "Bắc Ninh",
     "zh_name": "北宁",
@@ -27935,16 +27975,6 @@ const TEAMS_DATA = [
     "aliases": [
       "北宁",
       "Bắc Ninh"
-    ]
-  },
-  {
-    "id": 26963,
-    "name": "SC Delhi",
-    "zh_name": "德里",
-    "country": "India",
-    "aliases": [
-      "德里",
-      "SC Delhi"
     ]
   },
   {
@@ -28468,16 +28498,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 3473,
-    "name": "Chennaiyin",
-    "zh_name": "清奈",
-    "country": "India",
-    "aliases": [
-      "清奈",
-      "Chennaiyin"
-    ]
-  },
-  {
     "id": 3532,
     "name": "Al Arabi",
     "zh_name": "科威特阿拉比",
@@ -28535,16 +28555,6 @@ const TEAMS_DATA = [
     "aliases": [
       "后港联",
       "Hougang United"
-    ]
-  },
-  {
-    "id": 4221,
-    "name": "Qizilqum",
-    "zh_name": "克孜勒库姆",
-    "country": "Uzbekistan",
-    "aliases": [
-      "克孜勒库姆",
-      "Qizilqum"
     ]
   },
   {
@@ -29422,6 +29432,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 22437,
+    "name": "Serbia U18",
+    "zh_name": "塞尔维亚U18",
+    "country": "Serbia",
+    "aliases": [
+      "塞尔维亚U18",
+      "Serbia U18"
+    ]
+  },
+  {
     "id": 22912,
     "name": "Union Klosterfelde",
     "zh_name": "克洛斯特费尔德联",
@@ -29579,6 +29599,16 @@ const TEAMS_DATA = [
     "aliases": [
       "瓜亚基尔城",
       "Guayaquil City FC"
+    ]
+  },
+  {
+    "id": 1207,
+    "name": "ASA",
+    "zh_name": "阿拉皮拉卡ASA",
+    "country": "Brazil",
+    "aliases": [
+      "阿拉皮拉卡ASA",
+      "ASA"
     ]
   },
   {
@@ -31324,16 +31354,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 21472,
-    "name": "North Macedonia U18",
-    "zh_name": "北马其顿U18",
-    "country": "Macedonia",
-    "aliases": [
-      "北马其顿U18",
-      "North Macedonia U18"
-    ]
-  },
-  {
     "id": 21476,
     "name": "Poland U18",
     "zh_name": "波兰U18",
@@ -31341,6 +31361,16 @@ const TEAMS_DATA = [
     "aliases": [
       "波兰U18",
       "Poland U18"
+    ]
+  },
+  {
+    "id": 21477,
+    "name": "Romania U18",
+    "zh_name": "罗马尼亚U18",
+    "country": "Romania",
+    "aliases": [
+      "罗马尼亚U18",
+      "Romania U18"
     ]
   },
   {
@@ -31391,16 +31421,6 @@ const TEAMS_DATA = [
     "aliases": [
       "克罗地亚U18",
       "Croatia U18"
-    ]
-  },
-  {
-    "id": 22437,
-    "name": "Serbia U18",
-    "zh_name": "塞尔维亚U18",
-    "country": "Serbia",
-    "aliases": [
-      "塞尔维亚U18",
-      "Serbia U18"
     ]
   },
   {
@@ -31584,6 +31604,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 27263,
+    "name": "Montenegro U18",
+    "zh_name": "黑山U18",
+    "country": "Montenegro",
+    "aliases": [
+      "黑山U18",
+      "Montenegro U18"
+    ]
+  },
+  {
     "id": 27343,
     "name": "Casa de Portugal",
     "zh_name": "葡萄牙之家",
@@ -31711,6 +31741,16 @@ const TEAMS_DATA = [
     "aliases": [
       "葡萄牙人",
       "Portuguesa"
+    ]
+  },
+  {
+    "id": 1222,
+    "name": "Gama",
+    "zh_name": "加马",
+    "country": "Brazil",
+    "aliases": [
+      "加马",
+      "Gama"
     ]
   },
   {
@@ -33936,16 +33976,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 21477,
-    "name": "Romania U18",
-    "zh_name": "罗马尼亚U18",
-    "country": "Romania",
-    "aliases": [
-      "罗马尼亚U18",
-      "Romania U18"
-    ]
-  },
-  {
     "id": 22040,
     "name": "ASPTT Dijon",
     "zh_name": "ASPTT第戎",
@@ -34553,16 +34583,6 @@ const TEAMS_DATA = [
     "aliases": [
       "伊皮兰加",
       "Ypiranga-RS"
-    ]
-  },
-  {
-    "id": 1222,
-    "name": "Gama",
-    "zh_name": "加马",
-    "country": "Brazil",
-    "aliases": [
-      "加马",
-      "Gama"
     ]
   },
   {
@@ -39487,16 +39507,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 27263,
-    "name": "Montenegro U18",
-    "zh_name": "黑山U18",
-    "country": "Montenegro",
-    "aliases": [
-      "黑山U18",
-      "Montenegro U18"
-    ]
-  },
-  {
     "id": 27383,
     "name": "Vanuatu United",
     "zh_name": "瓦努阿图联",
@@ -39997,16 +40007,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 1207,
-    "name": "ASA",
-    "zh_name": "阿拉皮拉卡ASA",
-    "country": "Brazil",
-    "aliases": [
-      "阿拉皮拉卡ASA",
-      "ASA"
-    ]
-  },
-  {
     "id": 1224,
     "name": "Juazeirense",
     "zh_name": "茹阿泽伦塞",
@@ -40374,6 +40374,16 @@ const TEAMS_DATA = [
     "aliases": [
       "罗斯基勒",
       "Roskilde"
+    ]
+  },
+  {
+    "id": 2076,
+    "name": "Kooteepee",
+    "zh_name": "科特卡",
+    "country": "Finland",
+    "aliases": [
+      "科特卡",
+      "Kooteepee"
     ]
   },
   {
@@ -48737,6 +48747,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 668,
+    "name": "Ballymena United",
+    "zh_name": "意大利",
+    "country": "Northern-Ireland",
+    "aliases": [
+      "意大利",
+      "Ballymena United"
+    ]
+  },
+  {
     "id": 815,
     "name": "CS Herediano",
     "zh_name": "埃雷迪亚诺",
@@ -49094,16 +49114,6 @@ const TEAMS_DATA = [
     "aliases": [
       "朝鲜",
       "North Korea"
-    ]
-  },
-  {
-    "id": 2076,
-    "name": "Kooteepee",
-    "zh_name": "科特卡",
-    "country": "Finland",
-    "aliases": [
-      "科特卡",
-      "Kooteepee"
     ]
   },
   {
