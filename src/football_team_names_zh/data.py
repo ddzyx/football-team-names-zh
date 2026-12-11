@@ -1,7 +1,7 @@
 """
 全球主流足球俱乐部与赛事联赛中英文规范数据字典
 数据来源：球小策足球大数据中心 (https://www.qiuxiaoce.com)
-同步时间：2026-12-10 20:30:53 UTC（264 项赛事 / 5134 支俱乐部）
+同步时间：2026-12-11 20:30:55 UTC（264 项赛事 / 5134 支俱乐部）
 """
 
 LEAGUES_DATA = [
@@ -16823,6 +16823,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 12507,
+        "name": "France U17",
+        "zh_name": "法国U17",
+        "country": "France",
+        "aliases": [
+            "法国U17",
+            "France U17"
+        ]
+    },
+    {
         "id": 4,
         "name": "Russia",
         "zh_name": "俄罗斯",
@@ -17002,16 +17012,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 12507,
-        "name": "France U17",
-        "zh_name": "法国U17",
-        "country": "France",
-        "aliases": [
-            "法国U17",
-            "France U17"
-        ]
-    },
-    {
         "id": 14430,
         "name": "Leeds United U21",
         "zh_name": "利兹联 U21",
@@ -17159,6 +17159,16 @@ TEAMS_DATA = [
         "aliases": [
             "萨莫拉",
             "Zamora"
+        ]
+    },
+    {
+        "id": 12510,
+        "name": "Italy U17",
+        "zh_name": "意大利U17",
+        "country": "Italy",
+        "aliases": [
+            "意大利U17",
+            "Italy U17"
         ]
     },
     {
@@ -17452,16 +17462,6 @@ TEAMS_DATA = [
         "aliases": [
             "奥伦塞CF",
             "Ourense CF"
-        ]
-    },
-    {
-        "id": 12510,
-        "name": "Italy U17",
-        "zh_name": "意大利U17",
-        "country": "Italy",
-        "aliases": [
-            "意大利U17",
-            "Italy U17"
         ]
     },
     {
@@ -18283,6 +18283,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 12520,
+        "name": "Spain U17",
+        "zh_name": "西班牙U17",
+        "country": "Spain",
+        "aliases": [
+            "西班牙U17",
+            "Spain U17"
+        ]
+    },
+    {
         "id": 17892,
         "name": "Philippines W",
         "zh_name": "菲律宾女足",
@@ -18662,16 +18672,6 @@ TEAMS_DATA = [
         "aliases": [
             "安瓦尔",
             "Al Anwar"
-        ]
-    },
-    {
-        "id": 12520,
-        "name": "Spain U17",
-        "zh_name": "西班牙U17",
-        "country": "Spain",
-        "aliases": [
-            "西班牙U17",
-            "Spain U17"
         ]
     },
     {
@@ -21271,6 +21271,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 12518,
+        "name": "Senegal U17",
+        "zh_name": "塞内加尔U17",
+        "country": "World",
+        "aliases": [
+            "塞内加尔U17",
+            "Senegal U17"
+        ]
+    },
+    {
         "id": 12786,
         "name": "Hertha Zehlendorf",
         "zh_name": "采伦多夫赫塔",
@@ -22369,16 +22379,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 12518,
-        "name": "Senegal U17",
-        "zh_name": "塞内加尔U17",
-        "country": "World",
-        "aliases": [
-            "塞内加尔U17",
-            "Senegal U17"
-        ]
-    },
-    {
         "id": 12867,
         "name": "Stuttgart II",
         "zh_name": "斯图加特B队",
@@ -22936,6 +22936,16 @@ TEAMS_DATA = [
         "aliases": [
             "佐洛埃格塞格",
             "Zalaegerszegi TE"
+        ]
+    },
+    {
+        "id": 2502,
+        "name": "Negeri Sembilan",
+        "zh_name": "森美兰",
+        "country": "Malaysia",
+        "aliases": [
+            "森美兰",
+            "Negeri Sembilan"
         ]
     },
     {
@@ -24417,13 +24427,23 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 2502,
-        "name": "Negeri Sembilan",
-        "zh_name": "森美兰",
+        "id": 2505,
+        "name": "Sabah FA",
+        "zh_name": "沙巴",
         "country": "Malaysia",
         "aliases": [
-            "森美兰",
-            "Negeri Sembilan"
+            "沙巴",
+            "Sabah FA"
+        ]
+    },
+    {
+        "id": 2518,
+        "name": "Terengganu",
+        "zh_name": "登嘉楼",
+        "country": "Malaysia",
+        "aliases": [
+            "登嘉楼",
+            "Terengganu"
         ]
     },
     {
@@ -26064,16 +26084,6 @@ TEAMS_DATA = [
         "aliases": [
             "尼赖吉哈佐",
             "Nyiregyhaza"
-        ]
-    },
-    {
-        "id": 2518,
-        "name": "Terengganu",
-        "zh_name": "登嘉楼",
-        "country": "Malaysia",
-        "aliases": [
-            "登嘉楼",
-            "Terengganu"
         ]
     },
     {
@@ -28273,16 +28283,6 @@ TEAMS_DATA = [
         "aliases": [
             "科皮亚波",
             "Deportes Copiapo"
-        ]
-    },
-    {
-        "id": 2505,
-        "name": "Sabah FA",
-        "zh_name": "沙巴",
-        "country": "Malaysia",
-        "aliases": [
-            "沙巴",
-            "Sabah FA"
         ]
     },
     {
