@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-11 20:30:55 UTC (264 leagues / 5134 clubs)
+ * Synced At: 2026-12-12 20:31:42 UTC (264 leagues / 5134 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -15733,6 +15733,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2903,
+    "name": "Al-Gharafa",
+    "zh_name": "加拉法",
+    "country": "Qatar",
+    "aliases": [
+      "加拉法",
+      "Al-Gharafa",
+      "赖扬加拉法"
+    ]
+  },
+  {
     "id": 4206,
     "name": "Tampines Rovers",
     "zh_name": "淡宾尼士",
@@ -15792,17 +15803,6 @@ const TEAMS_DATA = [
     "aliases": [
       "萨德",
       "Al Sadd"
-    ]
-  },
-  {
-    "id": 2903,
-    "name": "Al-Gharafa",
-    "zh_name": "加拉法",
-    "country": "Qatar",
-    "aliases": [
-      "加拉法",
-      "Al-Gharafa",
-      "赖扬加拉法"
     ]
   },
   {
@@ -16096,6 +16096,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2904,
+    "name": "Al-Duhail SC",
+    "zh_name": "杜海勒",
+    "country": "Qatar",
+    "aliases": [
+      "杜海勒",
+      "Al-Duhail SC"
+    ]
+  },
+  {
     "id": 4457,
     "name": "Wofoo Tai Po",
     "zh_name": "大埔",
@@ -16173,16 +16183,6 @@ const TEAMS_DATA = [
     "aliases": [
       "哈维德夫",
       "Hvidovre"
-    ]
-  },
-  {
-    "id": 2904,
-    "name": "Al-Duhail SC",
-    "zh_name": "杜海勒",
-    "country": "Qatar",
-    "aliases": [
-      "杜海勒",
-      "Al-Duhail SC"
     ]
   },
   {
@@ -16508,6 +16508,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2896,
+    "name": "Al Ahli Doha",
+    "zh_name": "多哈国民",
+    "country": "Qatar",
+    "aliases": [
+      "多哈国民",
+      "Al Ahli Doha",
+      "多哈阿赫利"
+    ]
+  },
+  {
     "id": 4318,
     "name": "Fukushima United",
     "zh_name": "福岛联",
@@ -16591,17 +16602,6 @@ const TEAMS_DATA = [
     "aliases": [
       "金泽",
       "Kanazawa"
-    ]
-  },
-  {
-    "id": 2896,
-    "name": "Al Ahli Doha",
-    "zh_name": "多哈国民",
-    "country": "Qatar",
-    "aliases": [
-      "多哈国民",
-      "Al Ahli Doha",
-      "多哈阿赫利"
     ]
   },
   {
@@ -16726,6 +16726,17 @@ const TEAMS_DATA = [
     "aliases": [
       "阿诺索西斯",
       "Anorthosis"
+    ]
+  },
+  {
+    "id": 2699,
+    "name": "Mamelodi Sundowns",
+    "zh_name": "马梅洛迪日落",
+    "country": "South-Africa",
+    "aliases": [
+      "马梅洛迪日落",
+      "Mamelodi Sundowns",
+      "马姆洛迪"
     ]
   },
   {
@@ -17084,6 +17095,26 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2897,
+    "name": "Al-Rayyan SC",
+    "zh_name": "赖扬",
+    "country": "Qatar",
+    "aliases": [
+      "赖扬",
+      "Al-Rayyan SC"
+    ]
+  },
+  {
+    "id": 2916,
+    "name": "Al Shamal",
+    "zh_name": "阿尔沙马尔",
+    "country": "Qatar",
+    "aliases": [
+      "阿尔沙马尔",
+      "Al Shamal"
+    ]
+  },
+  {
     "id": 4268,
     "name": "Waldhof Mannheim",
     "zh_name": "曼海姆",
@@ -17254,23 +17285,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2897,
-    "name": "Al-Rayyan SC",
-    "zh_name": "赖扬",
+    "id": 2905,
+    "name": "Al-Arabi SC",
+    "zh_name": "多哈阿拉伯人",
     "country": "Qatar",
     "aliases": [
-      "赖扬",
-      "Al-Rayyan SC"
-    ]
-  },
-  {
-    "id": 2916,
-    "name": "Al Shamal",
-    "zh_name": "阿尔沙马尔",
-    "country": "Qatar",
-    "aliases": [
-      "阿尔沙马尔",
-      "Al Shamal"
+      "多哈阿拉伯人",
+      "Al-Arabi SC"
     ]
   },
   {
@@ -17567,16 +17588,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2699,
-    "name": "Mamelodi Sundowns",
-    "zh_name": "马梅洛迪日落",
-    "country": "South-Africa",
-    "aliases": [
-      "马梅洛迪日落",
-      "Mamelodi Sundowns"
-    ]
-  },
-  {
     "id": 2818,
     "name": "Estudiantes de Merida FC",
     "zh_name": "梅里达大学生",
@@ -17584,16 +17595,6 @@ const TEAMS_DATA = [
     "aliases": [
       "梅里达大学生",
       "Estudiantes de Merida FC"
-    ]
-  },
-  {
-    "id": 2905,
-    "name": "Al-Arabi SC",
-    "zh_name": "多哈阿拉伯人",
-    "country": "Qatar",
-    "aliases": [
-      "多哈阿拉伯人",
-      "Al-Arabi SC"
     ]
   },
   {
@@ -18121,6 +18122,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 7527,
+    "name": "Lusail City",
+    "zh_name": "卢赛尔体育",
+    "country": "Qatar",
+    "aliases": [
+      "卢赛尔体育",
+      "Lusail City"
+    ]
+  },
+  {
     "id": 7619,
     "name": "Bracknell Town",
     "zh_name": "布拉克内尔",
@@ -18464,16 +18475,6 @@ const TEAMS_DATA = [
     "aliases": [
       "利物浦 U21",
       "Liverpool U21"
-    ]
-  },
-  {
-    "id": 7527,
-    "name": "Lusail City",
-    "zh_name": "卢赛尔体育",
-    "country": "Qatar",
-    "aliases": [
-      "卢赛尔体育",
-      "Lusail City"
     ]
   },
   {
@@ -18887,6 +18888,36 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2898,
+    "name": "Al-Sailiya",
+    "zh_name": "赛利扬",
+    "country": "Qatar",
+    "aliases": [
+      "赛利扬",
+      "Al-Sailiya"
+    ]
+  },
+  {
+    "id": 2900,
+    "name": "Al Wakrah",
+    "zh_name": "阿尔瓦克拉",
+    "country": "Qatar",
+    "aliases": [
+      "阿尔瓦克拉",
+      "Al Wakrah"
+    ]
+  },
+  {
+    "id": 2907,
+    "name": "Qatar SC",
+    "zh_name": "卡塔尔SC",
+    "country": "Qatar",
+    "aliases": [
+      "卡塔尔SC",
+      "Qatar SC"
+    ]
+  },
+  {
     "id": 2937,
     "name": "Al Wehda Club",
     "zh_name": "麦加统一",
@@ -19130,7 +19161,7 @@ const TEAMS_DATA = [
     "id": 8015,
     "name": "Shan United",
     "zh_name": "掸联",
-    "country": "World",
+    "country": "Myanmar",
     "aliases": [
       "掸联",
       "Shan United"
@@ -19716,33 +19747,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2898,
-    "name": "Al-Sailiya",
-    "zh_name": "赛利扬",
+    "id": 2915,
+    "name": "Al Mesaimeer",
+    "zh_name": "梅赛梅尔",
     "country": "Qatar",
     "aliases": [
-      "赛利扬",
-      "Al-Sailiya"
-    ]
-  },
-  {
-    "id": 2900,
-    "name": "Al Wakrah",
-    "zh_name": "阿尔瓦克拉",
-    "country": "Qatar",
-    "aliases": [
-      "阿尔瓦克拉",
-      "Al Wakrah"
-    ]
-  },
-  {
-    "id": 2907,
-    "name": "Qatar SC",
-    "zh_name": "卡塔尔SC",
-    "country": "Qatar",
-    "aliases": [
-      "卡塔尔SC",
-      "Qatar SC"
+      "梅赛梅尔",
+      "Al Mesaimeer"
     ]
   },
   {
@@ -20773,16 +20784,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2915,
-    "name": "Al Mesaimeer",
-    "zh_name": "梅赛梅尔",
-    "country": "Qatar",
-    "aliases": [
-      "梅赛梅尔",
-      "Al Mesaimeer"
-    ]
-  },
-  {
     "id": 2955,
     "name": "Al Jeel",
     "zh_name": "阿尔吉尔",
@@ -21634,6 +21635,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2253,
+    "name": "Hapoel Haifa",
+    "zh_name": "海法工人",
+    "country": "Israel",
+    "aliases": [
+      "海法工人",
+      "Hapoel Haifa"
+    ]
+  },
+  {
     "id": 2265,
     "name": "Shkupi 1927",
     "zh_name": "斯库皮",
@@ -21884,6 +21895,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 4510,
+    "name": "Ironi Kiryat Shmona",
+    "zh_name": "谢莫纳城钢铁工人",
+    "country": "Israel",
+    "aliases": [
+      "谢莫纳城钢铁工人",
+      "Ironi Kiryat Shmona"
+    ]
+  },
+  {
     "id": 4872,
     "name": "Atlético CP",
     "zh_name": "葡萄牙竞技",
@@ -22051,6 +22072,16 @@ const TEAMS_DATA = [
     "aliases": [
       "奥迪萨",
       "Odisha"
+    ]
+  },
+  {
+    "id": 7577,
+    "name": "Al Waab",
+    "zh_name": "阿尔瓦布",
+    "country": "Qatar",
+    "aliases": [
+      "阿尔瓦布",
+      "Al Waab"
     ]
   },
   {
@@ -22881,16 +22912,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2253,
-    "name": "Hapoel Haifa",
-    "zh_name": "海法工人",
-    "country": "Israel",
-    "aliases": [
-      "海法工人",
-      "Hapoel Haifa"
-    ]
-  },
-  {
     "id": 2256,
     "name": "Laci",
     "zh_name": "拉奇",
@@ -22968,6 +22989,16 @@ const TEAMS_DATA = [
     "aliases": [
       "佐布阿汉",
       "ZOB Ahan"
+    ]
+  },
+  {
+    "id": 2894,
+    "name": "Al Kharaitiyat",
+    "zh_name": "阿尔哈赖提亚特",
+    "country": "Qatar",
+    "aliases": [
+      "阿尔哈赖提亚特",
+      "Al Kharaitiyat"
     ]
   },
   {
@@ -23349,16 +23380,6 @@ const TEAMS_DATA = [
     "aliases": [
       "波尔库纳竞技",
       "Atlético Porcuna"
-    ]
-  },
-  {
-    "id": 7577,
-    "name": "Al Waab",
-    "zh_name": "阿尔瓦布",
-    "country": "Qatar",
-    "aliases": [
-      "阿尔瓦布",
-      "Al Waab"
     ]
   },
   {
@@ -24469,6 +24490,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2691,
+    "name": "Kaizer Chiefs",
+    "zh_name": "凯泽酋长",
+    "country": "South-Africa",
+    "aliases": [
+      "凯泽酋长",
+      "Kaizer Chiefs"
+    ]
+  },
+  {
     "id": 2700,
     "name": "Orlando Pirates",
     "zh_name": "奥兰多海盗",
@@ -24489,13 +24520,43 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2894,
-    "name": "Al Kharaitiyat",
-    "zh_name": "阿尔哈赖提亚特",
+    "id": 2899,
+    "name": "UMM Salal",
+    "zh_name": "乌姆沙拉尔",
     "country": "Qatar",
     "aliases": [
-      "阿尔哈赖提亚特",
-      "Al Kharaitiyat"
+      "乌姆沙拉尔",
+      "UMM Salal"
+    ]
+  },
+  {
+    "id": 2901,
+    "name": "Al-Khor",
+    "zh_name": "阿尔豪尔",
+    "country": "Qatar",
+    "aliases": [
+      "阿尔豪尔",
+      "Al-Khor"
+    ]
+  },
+  {
+    "id": 2902,
+    "name": "Muaither SC",
+    "zh_name": "穆艾德尔",
+    "country": "Qatar",
+    "aliases": [
+      "穆艾德尔",
+      "Muaither SC"
+    ]
+  },
+  {
+    "id": 2925,
+    "name": "Al Bidda SC",
+    "zh_name": "阿尔比达",
+    "country": "Qatar",
+    "aliases": [
+      "阿尔比达",
+      "Al Bidda SC"
     ]
   },
   {
@@ -24686,16 +24747,6 @@ const TEAMS_DATA = [
     "aliases": [
       "佩塔提克瓦工人",
       "Hapoel Petah Tikva"
-    ]
-  },
-  {
-    "id": 4510,
-    "name": "Ironi Kiryat Shmona",
-    "zh_name": "谢莫纳城钢铁工人",
-    "country": "Israel",
-    "aliases": [
-      "谢莫纳城钢铁工人",
-      "Ironi Kiryat Shmona"
     ]
   },
   {
@@ -26089,13 +26140,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2691,
-    "name": "Kaizer Chiefs",
-    "zh_name": "凯泽酋长",
+    "id": 2690,
+    "name": "Golden Arrows",
+    "zh_name": "金箭",
     "country": "South-Africa",
     "aliases": [
-      "凯泽酋长",
-      "Kaizer Chiefs"
+      "金箭",
+      "Golden Arrows"
     ]
   },
   {
@@ -26119,43 +26170,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2899,
-    "name": "UMM Salal",
-    "zh_name": "乌姆沙拉尔",
+    "id": 2893,
+    "name": "Al Shahaniya",
+    "zh_name": "沙赫尼亚",
     "country": "Qatar",
     "aliases": [
-      "乌姆沙拉尔",
-      "UMM Salal"
-    ]
-  },
-  {
-    "id": 2901,
-    "name": "Al-Khor",
-    "zh_name": "阿尔豪尔",
-    "country": "Qatar",
-    "aliases": [
-      "阿尔豪尔",
-      "Al-Khor"
-    ]
-  },
-  {
-    "id": 2902,
-    "name": "Muaither SC",
-    "zh_name": "穆艾德尔",
-    "country": "Qatar",
-    "aliases": [
-      "穆艾德尔",
-      "Muaither SC"
-    ]
-  },
-  {
-    "id": 2925,
-    "name": "Al Bidda SC",
-    "zh_name": "阿尔比达",
-    "country": "Qatar",
-    "aliases": [
-      "阿尔比达",
-      "Al Bidda SC"
+      "沙赫尼亚",
+      "Al Shahaniya"
     ]
   },
   {
@@ -28318,16 +28339,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2690,
-    "name": "Golden Arrows",
-    "zh_name": "金箭",
-    "country": "South-Africa",
-    "aliases": [
-      "金箭",
-      "Golden Arrows"
-    ]
-  },
-  {
     "id": 2698,
     "name": "Chippa United",
     "zh_name": "奇帕联",
@@ -28335,16 +28346,6 @@ const TEAMS_DATA = [
     "aliases": [
       "奇帕联",
       "Chippa United"
-    ]
-  },
-  {
-    "id": 2893,
-    "name": "Al Shahaniya",
-    "zh_name": "沙赫尼亚",
-    "country": "Qatar",
-    "aliases": [
-      "沙赫尼亚",
-      "Al Shahaniya"
     ]
   },
   {
@@ -29449,6 +29450,16 @@ const TEAMS_DATA = [
     "aliases": [
       "克洛斯特费尔德联",
       "Union Klosterfelde"
+    ]
+  },
+  {
+    "id": 24757,
+    "name": "Durban City",
+    "zh_name": "德班城",
+    "country": "South-Africa",
+    "aliases": [
+      "德班城",
+      "Durban City"
     ]
   },
   {
@@ -31461,16 +31472,6 @@ const TEAMS_DATA = [
     "aliases": [
       "奥克帕姆",
       "OCPAM"
-    ]
-  },
-  {
-    "id": 24757,
-    "name": "Durban City",
-    "zh_name": "德班城",
-    "country": "South-Africa",
-    "aliases": [
-      "德班城",
-      "Durban City"
     ]
   },
   {
@@ -48749,10 +48750,10 @@ const TEAMS_DATA = [
   {
     "id": 668,
     "name": "Ballymena United",
-    "zh_name": "意大利",
+    "zh_name": "巴利米纳联",
     "country": "Northern-Ireland",
     "aliases": [
-      "意大利",
+      "巴利米纳联",
       "Ballymena United"
     ]
   },
