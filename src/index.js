@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-13 11:40:24 UTC (264 leagues / 5134 clubs)
+ * Synced At: 2026-12-13 20:32:17 UTC (264 leagues / 5134 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -3113,6 +3113,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 1603,
+    "name": "Vancouver Whitecaps",
+    "zh_name": "温哥华白浪",
+    "country": "Canada",
+    "aliases": [
+      "温哥华白浪",
+      "Vancouver Whitecaps",
+      "温哥华"
+    ]
+  },
+  {
     "id": 2759,
     "name": "Gwangju FC",
     "zh_name": "光州FC",
@@ -3162,17 +3173,6 @@ const TEAMS_DATA = [
       "塞尔塔",
       "Celta Vigo",
       "维戈塞尔塔"
-    ]
-  },
-  {
-    "id": 1603,
-    "name": "Vancouver Whitecaps",
-    "zh_name": "温哥华白浪",
-    "country": "Canada",
-    "aliases": [
-      "温哥华白浪",
-      "Vancouver Whitecaps",
-      "温哥华"
     ]
   },
   {
@@ -3700,6 +3700,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 1609,
+    "name": "New England Revolution",
+    "zh_name": "新英格兰革命",
+    "country": "USA",
+    "aliases": [
+      "新英格兰革命",
+      "New England Revolution",
+      "新英格兰"
+    ]
+  },
+  {
     "id": 1597,
     "name": "FC Dallas",
     "zh_name": "FC达拉斯",
@@ -3720,17 +3731,6 @@ const TEAMS_DATA = [
       "亚特兰大联",
       "Atlanta United FC",
       "亚特联"
-    ]
-  },
-  {
-    "id": 1609,
-    "name": "New England Revolution",
-    "zh_name": "新英格兰革命",
-    "country": "USA",
-    "aliases": [
-      "新英格兰革命",
-      "New England Revolution",
-      "新英格兰"
     ]
   },
   {
@@ -16605,6 +16605,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2699,
+    "name": "Mamelodi Sundowns",
+    "zh_name": "马梅洛迪日落",
+    "country": "South-Africa",
+    "aliases": [
+      "马梅洛迪日落",
+      "Mamelodi Sundowns",
+      "马姆洛迪"
+    ]
+  },
+  {
     "id": 4725,
     "name": "Amarante",
     "zh_name": "阿马兰特",
@@ -16726,17 +16737,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿诺索西斯",
       "Anorthosis"
-    ]
-  },
-  {
-    "id": 2699,
-    "name": "Mamelodi Sundowns",
-    "zh_name": "马梅洛迪日落",
-    "country": "South-Africa",
-    "aliases": [
-      "马梅洛迪日落",
-      "Mamelodi Sundowns",
-      "马姆洛迪"
     ]
   },
   {
@@ -21374,6 +21374,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 17743,
+    "name": "ABB",
+    "zh_name": "玻利维亚ABB",
+    "country": "Bolivia",
+    "aliases": [
+      "玻利维亚ABB",
+      "ABB"
+    ]
+  },
+  {
     "id": 17895,
     "name": "Vietnam W",
     "zh_name": "越南女",
@@ -23996,16 +24006,6 @@ const TEAMS_DATA = [
     "aliases": [
       "休达B队",
       "Ceuta II"
-    ]
-  },
-  {
-    "id": 17743,
-    "name": "ABB",
-    "zh_name": "玻利维亚ABB",
-    "country": "Bolivia",
-    "aliases": [
-      "玻利维亚ABB",
-      "ABB"
     ]
   },
   {
