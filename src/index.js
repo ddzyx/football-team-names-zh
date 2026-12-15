@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-14 20:30:56 UTC (264 leagues / 5134 clubs)
+ * Synced At: 2026-12-15 20:30:54 UTC (264 leagues / 5134 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -18408,6 +18408,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2950,
+    "name": "Al-Adalah",
+    "zh_name": "阿达拉",
+    "country": "Saudi-Arabia",
+    "aliases": [
+      "阿达拉",
+      "Al-Adalah"
+    ]
+  },
+  {
     "id": 3030,
     "name": "Canet Roussillon",
     "zh_name": "卡内鲁西永",
@@ -19008,13 +19018,23 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2950,
-    "name": "Al-Adalah",
-    "zh_name": "阿达拉",
+    "id": 2958,
+    "name": "Al Jabalain",
+    "zh_name": "贾巴莱因",
     "country": "Saudi-Arabia",
     "aliases": [
-      "阿达拉",
-      "Al-Adalah"
+      "贾巴莱因",
+      "Al Jabalain"
+    ]
+  },
+  {
+    "id": 2966,
+    "name": "Al Bukayriyah",
+    "zh_name": "布凯里耶",
+    "country": "Saudi-Arabia",
+    "aliases": [
+      "布凯里耶",
+      "Al Bukayriyah"
     ]
   },
   {
@@ -19807,16 +19827,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2958,
-    "name": "Al Jabalain",
-    "zh_name": "贾巴莱因",
-    "country": "Saudi-Arabia",
-    "aliases": [
-      "贾巴莱因",
-      "Al Jabalain"
-    ]
-  },
-  {
     "id": 2961,
     "name": "Al Orubah",
     "zh_name": "欧鲁巴赫",
@@ -19824,16 +19834,6 @@ const TEAMS_DATA = [
     "aliases": [
       "欧鲁巴赫",
       "Al Orubah"
-    ]
-  },
-  {
-    "id": 2966,
-    "name": "Al Bukayriyah",
-    "zh_name": "布凯里耶",
-    "country": "Saudi-Arabia",
-    "aliases": [
-      "布凯里耶",
-      "Al Bukayriyah"
     ]
   },
   {
@@ -20854,6 +20854,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2947,
+    "name": "Jeddah Club",
+    "zh_name": "吉达FC",
+    "country": "Saudi-Arabia",
+    "aliases": [
+      "吉达FC",
+      "Jeddah Club"
+    ]
+  },
+  {
     "id": 2955,
     "name": "Al Jeel",
     "zh_name": "阿尔吉尔",
@@ -21812,16 +21822,6 @@ const TEAMS_DATA = [
     "aliases": [
       "赖扬B队",
       "Al Rayyan SC B"
-    ]
-  },
-  {
-    "id": 2947,
-    "name": "Jeddah Club",
-    "zh_name": "吉达FC",
-    "country": "Saudi-Arabia",
-    "aliases": [
-      "吉达FC",
-      "Jeddah Club"
     ]
   },
   {
@@ -27969,6 +27969,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 22431,
+    "name": "Japan U18",
+    "zh_name": "日本U18",
+    "country": "Japan",
+    "aliases": [
+      "日本U18",
+      "Japan U18"
+    ]
+  },
+  {
     "id": 22435,
     "name": "Netherlands U18",
     "zh_name": "荷兰U18",
@@ -29231,6 +29241,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 16201,
+    "name": "Chile U20",
+    "zh_name": "智利U20",
+    "country": "Chile",
+    "aliases": [
+      "智利U20",
+      "Chile U20"
+    ]
+  },
+  {
     "id": 16229,
     "name": "Rana",
     "zh_name": "拉纳",
@@ -29483,16 +29503,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 22431,
-    "name": "Japan U18",
-    "zh_name": "日本U18",
-    "country": "Japan",
-    "aliases": [
-      "日本U18",
-      "Japan U18"
-    ]
-  },
-  {
     "id": 22437,
     "name": "Serbia U18",
     "zh_name": "塞尔维亚U18",
@@ -29670,6 +29680,16 @@ const TEAMS_DATA = [
     "aliases": [
       "阿拉皮拉卡ASA",
       "ASA"
+    ]
+  },
+  {
+    "id": 1222,
+    "name": "Gama",
+    "zh_name": "加马",
+    "country": "Brazil",
+    "aliases": [
+      "加马",
+      "Gama"
     ]
   },
   {
@@ -31144,16 +31164,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 16201,
-    "name": "Chile U20",
-    "zh_name": "智利U20",
-    "country": "Chile",
-    "aliases": [
-      "智利U20",
-      "Chile U20"
-    ]
-  },
-  {
     "id": 16202,
     "name": "Paraguay U20",
     "zh_name": "巴拉圭U20",
@@ -31752,16 +31762,6 @@ const TEAMS_DATA = [
     "aliases": [
       "葡萄牙人",
       "Portuguesa"
-    ]
-  },
-  {
-    "id": 1222,
-    "name": "Gama",
-    "zh_name": "加马",
-    "country": "Brazil",
-    "aliases": [
-      "加马",
-      "Gama"
     ]
   },
   {
@@ -33185,6 +33185,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 10307,
+    "name": "Uruguay U20",
+    "zh_name": "乌拉圭U20",
+    "country": "World",
+    "aliases": [
+      "乌拉圭U20",
+      "Uruguay U20"
+    ]
+  },
+  {
     "id": 10326,
     "name": "Austria U19",
     "zh_name": "奥地利U19",
@@ -34574,6 +34584,16 @@ const TEAMS_DATA = [
     "aliases": [
       "博亚卡奇科",
       "Chico"
+    ]
+  },
+  {
+    "id": 1197,
+    "name": "Botafogo PB",
+    "zh_name": "博塔弗戈PB",
+    "country": "Brazil",
+    "aliases": [
+      "博塔弗戈PB",
+      "Botafogo PB"
     ]
   },
   {
@@ -36577,6 +36597,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 7770,
+    "name": "Caxias",
+    "zh_name": "卡西亚斯",
+    "country": "Brazil",
+    "aliases": [
+      "卡西亚斯",
+      "Caxias"
+    ]
+  },
+  {
     "id": 7832,
     "name": "Maranhão",
     "zh_name": "马拉尼昂",
@@ -37324,16 +37354,6 @@ const TEAMS_DATA = [
     "aliases": [
       "沙特阿拉伯U20",
       "Saudi Arabia U20"
-    ]
-  },
-  {
-    "id": 10307,
-    "name": "Uruguay U20",
-    "zh_name": "乌拉圭U20",
-    "country": "World",
-    "aliases": [
-      "乌拉圭U20",
-      "Uruguay U20"
     ]
   },
   {
@@ -38938,6 +38958,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 22592,
+    "name": "South Korea U18",
+    "zh_name": "韩国U18",
+    "country": "South-Korea",
+    "aliases": [
+      "韩国U18",
+      "South Korea U18"
+    ]
+  },
+  {
     "id": 22728,
     "name": "Blériot-Plage",
     "zh_name": "布莱里奥海滩",
@@ -39985,16 +40015,6 @@ const TEAMS_DATA = [
     "aliases": [
       "西亚诺特",
       "Cianorte"
-    ]
-  },
-  {
-    "id": 1197,
-    "name": "Botafogo PB",
-    "zh_name": "博塔弗戈PB",
-    "country": "Brazil",
-    "aliases": [
-      "博塔弗戈PB",
-      "Botafogo PB"
     ]
   },
   {
@@ -42715,16 +42735,6 @@ const TEAMS_DATA = [
     "aliases": [
       "惠特比",
       "Whitby Town"
-    ]
-  },
-  {
-    "id": 7770,
-    "name": "Caxias",
-    "zh_name": "卡西亚斯",
-    "country": "Brazil",
-    "aliases": [
-      "卡西亚斯",
-      "Caxias"
     ]
   },
   {
@@ -46775,16 +46785,6 @@ const TEAMS_DATA = [
     "aliases": [
       "西劳基",
       "Zirauki"
-    ]
-  },
-  {
-    "id": 22592,
-    "name": "South Korea U18",
-    "zh_name": "韩国U18",
-    "country": "South-Korea",
-    "aliases": [
-      "韩国U18",
-      "South Korea U18"
     ]
   },
   {
