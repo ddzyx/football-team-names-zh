@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-16 20:31:33 UTC (264 leagues / 5134 clubs)
+ * Synced At: 2026-12-17 20:30:57 UTC (264 leagues / 5135 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -6734,16 +6734,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2289,
-    "name": "Leon",
-    "zh_name": "莱昂",
-    "country": "Mexico",
-    "aliases": [
-      "莱昂",
-      "Leon"
-    ]
-  },
-  {
     "id": 2290,
     "name": "Club Queretaro",
     "zh_name": "克雷塔罗",
@@ -6751,6 +6741,16 @@ const TEAMS_DATA = [
     "aliases": [
       "克雷塔罗",
       "Club Queretaro"
+    ]
+  },
+  {
+    "id": 2289,
+    "name": "Leon",
+    "zh_name": "莱昂",
+    "country": "Mexico",
+    "aliases": [
+      "莱昂",
+      "Leon"
     ]
   },
   {
@@ -7251,16 +7251,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2285,
-    "name": "Santos Laguna",
-    "zh_name": "桑托斯拉古纳",
-    "country": "Mexico",
-    "aliases": [
-      "桑托斯拉古纳",
-      "Santos Laguna"
-    ]
-  },
-  {
     "id": 2291,
     "name": "Puebla",
     "zh_name": "普埃布拉",
@@ -7268,6 +7258,16 @@ const TEAMS_DATA = [
     "aliases": [
       "普埃布拉",
       "Puebla"
+    ]
+  },
+  {
+    "id": 2285,
+    "name": "Santos Laguna",
+    "zh_name": "桑托斯拉古纳",
+    "country": "Mexico",
+    "aliases": [
+      "桑托斯拉古纳",
+      "Santos Laguna"
     ]
   },
   {
@@ -8598,8 +8598,8 @@ const TEAMS_DATA = [
     "aliases": [
       "林肯红魔",
       "Lincoln Red Imps FC",
-      "林肯红色小鬼",
-      "红色小鬼"
+      "红色小鬼",
+      "林肯红色小鬼"
     ]
   },
   {
@@ -8859,16 +8859,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 461,
-    "name": "San Martin S.J.",
-    "zh_name": "圣胡安圣马丁",
-    "country": "Argentina",
-    "aliases": [
-      "圣胡安圣马丁",
-      "San Martin S.J."
-    ]
-  },
-  {
     "id": 2142,
     "name": "Bryne",
     "zh_name": "布莱尼",
@@ -8876,6 +8866,16 @@ const TEAMS_DATA = [
     "aliases": [
       "布莱尼",
       "Bryne"
+    ]
+  },
+  {
+    "id": 461,
+    "name": "San Martin S.J.",
+    "zh_name": "圣胡安圣马丁",
+    "country": "Argentina",
+    "aliases": [
+      "圣胡安圣马丁",
+      "San Martin S.J."
     ]
   },
   {
@@ -9567,8 +9567,8 @@ const TEAMS_DATA = [
     "aliases": [
       "哈伊杜克",
       "HNK Hajduk Split",
-      "斯普利特哈伊杜克",
-      "斯海杜克"
+      "斯海杜克",
+      "斯普利特哈伊杜克"
     ]
   },
   {
@@ -10131,16 +10131,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2359,
-    "name": "Racing Montevideo",
-    "zh_name": "蒙得维的亚竞技",
-    "country": "Uruguay",
-    "aliases": [
-      "蒙得维的亚竞技",
-      "Racing Montevideo"
-    ]
-  },
-  {
     "id": 2312,
     "name": "Atlante FC",
     "zh_name": "亚特兰特",
@@ -10148,6 +10138,16 @@ const TEAMS_DATA = [
     "aliases": [
       "亚特兰特",
       "Atlante FC"
+    ]
+  },
+  {
+    "id": 2359,
+    "name": "Racing Montevideo",
+    "zh_name": "蒙得维的亚竞技",
+    "country": "Uruguay",
+    "aliases": [
+      "蒙得维的亚竞技",
+      "Racing Montevideo"
     ]
   },
   {
@@ -13688,6 +13688,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2144,
+    "name": "Kongsvinger",
+    "zh_name": "孔斯温厄尔",
+    "country": "Norway",
+    "aliases": [
+      "孔斯温厄尔",
+      "Kongsvinger"
+    ]
+  },
+  {
     "id": 3741,
     "name": "Petrovac",
     "zh_name": "彼得罗瓦茨",
@@ -15234,6 +15244,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 125,
+    "name": "America Mineiro",
+    "zh_name": "米内罗美洲",
+    "country": "Brazil",
+    "aliases": [
+      "米内罗美洲",
+      "America Mineiro"
+    ]
+  },
+  {
     "id": 1319,
     "name": "SV Wehen",
     "zh_name": "韦恩",
@@ -15252,16 +15272,6 @@ const TEAMS_DATA = [
       "费尔盖拉斯",
       "Felgueiras 1932",
       "飞格拉斯1932"
-    ]
-  },
-  {
-    "id": 125,
-    "name": "America Mineiro",
-    "zh_name": "米内罗美洲",
-    "country": "Brazil",
-    "aliases": [
-      "米内罗美洲",
-      "America Mineiro"
     ]
   },
   {
@@ -15837,6 +15847,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 146,
+    "name": "CRB",
+    "zh_name": "巴西雷加塔斯",
+    "country": "Brazil",
+    "aliases": [
+      "巴西雷加塔斯",
+      "CRB"
+    ]
+  },
+  {
     "id": 271,
     "name": "KR Reykjavik",
     "zh_name": "KR雷克雅未克",
@@ -15896,16 +15916,6 @@ const TEAMS_DATA = [
       "泰港",
       "Port FC",
       "曼谷港务"
-    ]
-  },
-  {
-    "id": 146,
-    "name": "CRB",
-    "zh_name": "巴西雷加塔斯",
-    "country": "Brazil",
-    "aliases": [
-      "巴西雷加塔斯",
-      "CRB"
     ]
   },
   {
@@ -30694,6 +30704,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 7770,
+    "name": "Caxias",
+    "zh_name": "卡西亚斯",
+    "country": "Brazil",
+    "aliases": [
+      "卡西亚斯",
+      "Caxias"
+    ]
+  },
+  {
     "id": 7772,
     "name": "Confiança",
     "zh_name": "康菲安卡",
@@ -31692,6 +31712,16 @@ const TEAMS_DATA = [
     "aliases": [
       "索利戈尔斯克矿工",
       "Shakhter Soligorsk"
+    ]
+  },
+  {
+    "id": 754,
+    "name": "ABC",
+    "zh_name": "ABC纳塔尔",
+    "country": "Brazil",
+    "aliases": [
+      "ABC纳塔尔",
+      "ABC"
     ]
   },
   {
@@ -32745,6 +32775,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 7852,
+    "name": "Anápolis",
+    "zh_name": "阿纳波利斯",
+    "country": "Brazil",
+    "aliases": [
+      "阿纳波利斯",
+      "Anápolis"
+    ]
+  },
+  {
     "id": 7879,
     "name": "Águia de Marabá",
     "zh_name": "马拉巴老鹰",
@@ -33413,6 +33453,16 @@ const TEAMS_DATA = [
     "aliases": [
       "尼日利亚U17",
       "Nigeria U17"
+    ]
+  },
+  {
+    "id": 13098,
+    "name": "Retrô",
+    "zh_name": "雷特罗",
+    "country": "Brazil",
+    "aliases": [
+      "雷特罗",
+      "Retrô"
     ]
   },
   {
@@ -34444,6 +34494,16 @@ const TEAMS_DATA = [
     "aliases": [
       "文茨皮尔斯",
       "FK Ventspils"
+    ]
+  },
+  {
+    "id": 758,
+    "name": "Sogndal",
+    "zh_name": "松达尔",
+    "country": "Norway",
+    "aliases": [
+      "松达尔",
+      "Sogndal"
     ]
   },
   {
@@ -36597,16 +36657,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 7770,
-    "name": "Caxias",
-    "zh_name": "卡西亚斯",
-    "country": "Brazil",
-    "aliases": [
-      "卡西亚斯",
-      "Caxias"
-    ]
-  },
-  {
     "id": 7832,
     "name": "Maranhão",
     "zh_name": "马拉尼昂",
@@ -36624,16 +36674,6 @@ const TEAMS_DATA = [
     "aliases": [
       "里约葡萄牙人",
       "Portuguesa RJ"
-    ]
-  },
-  {
-    "id": 7852,
-    "name": "Anápolis",
-    "zh_name": "阿纳波利斯",
-    "country": "Brazil",
-    "aliases": [
-      "阿纳波利斯",
-      "Anápolis"
     ]
   },
   {
@@ -39038,6 +39078,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 22822,
+    "name": "Penedense",
+    "zh_name": "佩内登塞",
+    "country": "Brazil",
+    "aliases": [
+      "佩内登塞",
+      "Penedense"
+    ]
+  },
+  {
     "id": 22825,
     "name": "Primavera MG",
     "zh_name": "普里马韦拉MG",
@@ -39835,26 +39885,6 @@ const TEAMS_DATA = [
     "aliases": [
       "圣克鲁斯",
       "Santa Cruz"
-    ]
-  },
-  {
-    "id": 754,
-    "name": "ABC",
-    "zh_name": "ABC纳塔尔",
-    "country": "Brazil",
-    "aliases": [
-      "ABC纳塔尔",
-      "ABC"
-    ]
-  },
-  {
-    "id": 758,
-    "name": "Sogndal",
-    "zh_name": "松达尔",
-    "country": "Norway",
-    "aliases": [
-      "松达尔",
-      "Sogndal"
     ]
   },
   {
@@ -44418,16 +44448,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 13098,
-    "name": "Retrô",
-    "zh_name": "雷特罗",
-    "country": "Brazil",
-    "aliases": [
-      "雷特罗",
-      "Retrô"
-    ]
-  },
-  {
     "id": 13115,
     "name": "Sampaio Corrêa RJ",
     "zh_name": "里约桑帕约科雷亚",
@@ -46488,6 +46508,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 21233,
+    "name": "Monsoon",
+    "zh_name": "阿雷格里港蒙松",
+    "country": "Brazil",
+    "aliases": [
+      "阿雷格里港蒙松",
+      "Monsoon"
+    ]
+  },
+  {
     "id": 21300,
     "name": "South Africa U17",
     "zh_name": "南非U17",
@@ -46995,16 +47025,6 @@ const TEAMS_DATA = [
     "aliases": [
       "拉韦尔诺斯",
       "Lavernose Lherm"
-    ]
-  },
-  {
-    "id": 22822,
-    "name": "Penedense",
-    "zh_name": "佩内登塞",
-    "country": "Brazil",
-    "aliases": [
-      "佩内登塞",
-      "Penedense"
     ]
   },
   {
@@ -53647,16 +53667,6 @@ const TEAMS_DATA = [
     "aliases": [
       "越南U22",
       "Vietnam U22"
-    ]
-  },
-  {
-    "id": 21233,
-    "name": "Monsoon",
-    "zh_name": "阿雷格里港蒙松",
-    "country": "Brazil",
-    "aliases": [
-      "阿雷格里港蒙松",
-      "Monsoon"
     ]
   },
   {
