@@ -1,7 +1,7 @@
 """
 全球主流足球俱乐部与赛事联赛中英文规范数据字典
 数据来源：球小策足球大数据中心 (https://www.qiuxiaoce.com)
-同步时间：2026-12-17 20:30:57 UTC（264 项赛事 / 5135 支俱乐部）
+同步时间：2026-12-18 20:30:56 UTC（264 项赛事 / 5135 支俱乐部）
 """
 
 LEAGUES_DATA = [
@@ -7249,16 +7249,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 2291,
-        "name": "Puebla",
-        "zh_name": "普埃布拉",
-        "country": "Mexico",
-        "aliases": [
-            "普埃布拉",
-            "Puebla"
-        ]
-    },
-    {
         "id": 2285,
         "name": "Santos Laguna",
         "zh_name": "桑托斯拉古纳",
@@ -7266,6 +7256,16 @@ TEAMS_DATA = [
         "aliases": [
             "桑托斯拉古纳",
             "Santos Laguna"
+        ]
+    },
+    {
+        "id": 2291,
+        "name": "Puebla",
+        "zh_name": "普埃布拉",
+        "country": "Mexico",
+        "aliases": [
+            "普埃布拉",
+            "Puebla"
         ]
     },
     {
@@ -7453,16 +7453,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 326,
-        "name": "Valerenga",
-        "zh_name": "瓦勒伦加",
-        "country": "Norway",
-        "aliases": [
-            "瓦勒伦加",
-            "Valerenga"
-        ]
-    },
-    {
         "id": 73,
         "name": "Rotherham",
         "zh_name": "罗瑟汉姆",
@@ -7471,6 +7461,16 @@ TEAMS_DATA = [
             "罗瑟汉姆",
             "Rotherham",
             "罗瑟汉姆联"
+        ]
+    },
+    {
+        "id": 326,
+        "name": "Valerenga",
+        "zh_name": "瓦勒伦加",
+        "country": "Norway",
+        "aliases": [
+            "瓦勒伦加",
+            "Valerenga"
         ]
     },
     {
@@ -7636,6 +7636,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 1364,
+        "name": "Exeter City",
+        "zh_name": "埃克塞特城",
+        "country": "England",
+        "aliases": [
+            "埃克塞特城",
+            "Exeter City",
+            "埃克塞特"
+        ]
+    },
+    {
         "id": 321,
         "name": "Lillestrom",
         "zh_name": "利勒斯特",
@@ -7655,17 +7666,6 @@ TEAMS_DATA = [
         "aliases": [
             "达马克",
             "Damac"
-        ]
-    },
-    {
-        "id": 1364,
-        "name": "Exeter City",
-        "zh_name": "埃克塞特",
-        "country": "England",
-        "aliases": [
-            "埃克塞特",
-            "Exeter City",
-            "埃克塞特城"
         ]
     },
     {
@@ -7692,12 +7692,12 @@ TEAMS_DATA = [
     {
         "id": 1337,
         "name": "Northampton",
-        "zh_name": "北安普敦",
+        "zh_name": "北安普顿",
         "country": "England",
         "aliases": [
-            "北安普敦",
+            "北安普顿",
             "Northampton",
-            "北安普顿"
+            "北安普敦"
         ]
     },
     {
@@ -12699,6 +12699,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 357,
+        "name": "GAP Connah S Quay FC",
+        "zh_name": "康纳码头",
+        "country": "Wales",
+        "aliases": [
+            "康纳码头",
+            "GAP Connah S Quay FC"
+        ]
+    },
+    {
         "id": 602,
         "name": "Apollon Limassol",
         "zh_name": "利马索尔阿波罗",
@@ -12716,16 +12726,6 @@ TEAMS_DATA = [
         "aliases": [
             "澳大利亚",
             "Australia"
-        ]
-    },
-    {
-        "id": 357,
-        "name": "GAP Connah S Quay FC",
-        "zh_name": "康纳码头",
-        "country": "Wales",
-        "aliases": [
-            "康纳码头",
-            "GAP Connah S Quay FC"
         ]
     },
     {
@@ -13311,16 +13311,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 2177,
-        "name": "FC Aarau",
-        "zh_name": "阿劳",
-        "country": "Switzerland",
-        "aliases": [
-            "阿劳",
-            "FC Aarau"
-        ]
-    },
-    {
         "id": 1362,
         "name": "Crawley Town",
         "zh_name": "克劳利",
@@ -13331,13 +13321,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 810,
-        "name": "Vizela",
-        "zh_name": "维泽拉",
-        "country": "Portugal",
+        "id": 2177,
+        "name": "FC Aarau",
+        "zh_name": "阿劳",
+        "country": "Switzerland",
         "aliases": [
-            "维泽拉",
-            "Vizela"
+            "阿劳",
+            "FC Aarau"
         ]
     },
     {
@@ -13348,6 +13338,16 @@ TEAMS_DATA = [
         "aliases": [
             "什鲁斯伯里",
             "Shrewsbury"
+        ]
+    },
+    {
+        "id": 810,
+        "name": "Vizela",
+        "zh_name": "维泽拉",
+        "country": "Portugal",
+        "aliases": [
+            "维泽拉",
+            "Vizela"
         ]
     },
     {
@@ -14126,6 +14126,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 1353,
+        "name": "Swindon Town",
+        "zh_name": "斯文登",
+        "country": "England",
+        "aliases": [
+            "斯文登",
+            "Swindon Town",
+            "斯温登"
+        ]
+    },
+    {
         "id": 2758,
         "name": "Ansan Greeners",
         "zh_name": "安山绿人",
@@ -14133,6 +14144,38 @@ TEAMS_DATA = [
         "aliases": [
             "安山绿人",
             "Ansan Greeners"
+        ]
+    },
+    {
+        "id": 1361,
+        "name": "Colchester",
+        "zh_name": "科尔切斯特",
+        "country": "England",
+        "aliases": [
+            "科尔切斯特",
+            "Colchester",
+            "科尔切斯特联"
+        ]
+    },
+    {
+        "id": 1360,
+        "name": "Accrington ST",
+        "zh_name": "阿克灵顿",
+        "country": "England",
+        "aliases": [
+            "阿克灵顿",
+            "Accrington ST",
+            "阿克宁顿"
+        ]
+    },
+    {
+        "id": 1367,
+        "name": "Newport County",
+        "zh_name": "纽波特郡",
+        "country": "Wales",
+        "aliases": [
+            "纽波特郡",
+            "Newport County"
         ]
     },
     {
@@ -14156,14 +14199,23 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1353,
-        "name": "Swindon Town",
-        "zh_name": "斯文登",
+        "id": 1342,
+        "name": "Walsall",
+        "zh_name": "沃尔索尔",
         "country": "England",
         "aliases": [
-            "斯文登",
-            "Swindon Town",
-            "斯温登"
+            "沃尔索尔",
+            "Walsall"
+        ]
+    },
+    {
+        "id": 1336,
+        "name": "Fleetwood Town",
+        "zh_name": "弗利特伍德",
+        "country": "England",
+        "aliases": [
+            "弗利特伍德",
+            "Fleetwood Town"
         ]
     },
     {
@@ -14197,14 +14249,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1361,
-        "name": "Colchester",
-        "zh_name": "科尔切斯特",
+        "id": 1347,
+        "name": "Gillingham",
+        "zh_name": "吉林汉姆",
         "country": "England",
         "aliases": [
-            "科尔切斯特",
-            "Colchester",
-            "科尔切斯特联"
+            "吉林汉姆",
+            "Gillingham"
         ]
     },
     {
@@ -14228,14 +14279,14 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1360,
-        "name": "Accrington ST",
-        "zh_name": "阿克灵顿",
+        "id": 1334,
+        "name": "Bristol Rovers",
+        "zh_name": "布里斯托尔流浪者",
         "country": "England",
         "aliases": [
-            "阿克灵顿",
-            "Accrington ST",
-            "阿克宁顿"
+            "布里斯托尔流浪者",
+            "Bristol Rovers",
+            "布里斯托尔流浪"
         ]
     },
     {
@@ -14250,16 +14301,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1367,
-        "name": "Newport County",
-        "zh_name": "纽波特郡",
-        "country": "Wales",
-        "aliases": [
-            "纽波特郡",
-            "Newport County"
-        ]
-    },
-    {
         "id": 216,
         "name": "Portimonense",
         "zh_name": "波尔蒂芒斯",
@@ -14268,6 +14309,17 @@ TEAMS_DATA = [
             "波尔蒂芒斯",
             "Portimonense",
             "波尔蒂芒人"
+        ]
+    },
+    {
+        "id": 1365,
+        "name": "Grimsby",
+        "zh_name": "格里姆斯比",
+        "country": "England",
+        "aliases": [
+            "格里姆斯比",
+            "Grimsby",
+            "格里姆"
         ]
     },
     {
@@ -14302,6 +14354,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 1372,
+        "name": "Cheltenham",
+        "zh_name": "切尔滕汉姆",
+        "country": "England",
+        "aliases": [
+            "切尔滕汉姆",
+            "Cheltenham"
+        ]
+    },
+    {
         "id": 425,
         "name": "Jong Ajax",
         "zh_name": "阿贾克斯青年队",
@@ -14322,23 +14384,14 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1342,
-        "name": "Walsall",
-        "zh_name": "沃尔索尔",
+        "id": 1349,
+        "name": "Oldham",
+        "zh_name": "奥尔德姆",
         "country": "England",
         "aliases": [
-            "沃尔索尔",
-            "Walsall"
-        ]
-    },
-    {
-        "id": 1336,
-        "name": "Fleetwood Town",
-        "zh_name": "弗利特伍德",
-        "country": "England",
-        "aliases": [
-            "弗利特伍德",
-            "Fleetwood Town"
+            "奥尔德姆",
+            "Oldham",
+            "奥德汉姆"
         ]
     },
     {
@@ -14349,6 +14402,16 @@ TEAMS_DATA = [
         "aliases": [
             "博托沙尼",
             "FC Botosani"
+        ]
+    },
+    {
+        "id": 1363,
+        "name": "Crewe",
+        "zh_name": "克鲁",
+        "country": "England",
+        "aliases": [
+            "克鲁",
+            "Crewe"
         ]
     },
     {
@@ -14363,16 +14426,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1347,
-        "name": "Gillingham",
-        "zh_name": "吉林汉姆",
-        "country": "England",
-        "aliases": [
-            "吉林汉姆",
-            "Gillingham"
-        ]
-    },
-    {
         "id": 635,
         "name": "Dinamo Bucuresti",
         "zh_name": "布加勒斯特迪纳摩",
@@ -14383,14 +14436,14 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1334,
-        "name": "Bristol Rovers",
-        "zh_name": "布里斯托尔流浪",
+        "id": 1844,
+        "name": "Salford City",
+        "zh_name": "索尔福德城",
         "country": "England",
         "aliases": [
-            "布里斯托尔流浪",
-            "Bristol Rovers",
-            "布里斯托尔流浪者"
+            "索尔福德城",
+            "Salford City",
+            "萨尔福德城"
         ]
     },
     {
@@ -14414,14 +14467,14 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1365,
-        "name": "Grimsby",
-        "zh_name": "格里姆斯比",
+        "id": 1381,
+        "name": "Tranmere",
+        "zh_name": "特兰米尔",
         "country": "England",
         "aliases": [
-            "格里姆斯比",
-            "Grimsby",
-            "格里姆"
+            "特兰米尔",
+            "Tranmere",
+            "特兰米尔流浪者"
         ]
     },
     {
@@ -14459,13 +14512,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1372,
-        "name": "Cheltenham",
-        "zh_name": "切尔滕汉姆",
+        "id": 1345,
+        "name": "Chesterfield",
+        "zh_name": "切斯特菲尔德",
         "country": "England",
         "aliases": [
-            "切尔滕汉姆",
-            "Cheltenham"
+            "切斯特菲尔德",
+            "Chesterfield"
         ]
     },
     {
@@ -14487,6 +14540,16 @@ TEAMS_DATA = [
             "沙维什",
             "Chaves",
             "查维斯"
+        ]
+    },
+    {
+        "id": 1369,
+        "name": "Barnet",
+        "zh_name": "巴尼特",
+        "country": "England",
+        "aliases": [
+            "巴尼特",
+            "Barnet"
         ]
     },
     {
@@ -14547,17 +14610,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1349,
-        "name": "Oldham",
-        "zh_name": "奥尔德姆",
-        "country": "England",
-        "aliases": [
-            "奥尔德姆",
-            "Oldham",
-            "奥德汉姆"
-        ]
-    },
-    {
         "id": 243,
         "name": "FC Porto B",
         "zh_name": "波尔图B队",
@@ -14565,16 +14617,6 @@ TEAMS_DATA = [
         "aliases": [
             "波尔图B队",
             "FC Porto B"
-        ]
-    },
-    {
-        "id": 1363,
-        "name": "Crewe",
-        "zh_name": "克鲁",
-        "country": "England",
-        "aliases": [
-            "克鲁",
-            "Crewe"
         ]
     },
     {
@@ -14598,17 +14640,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1844,
-        "name": "Salford City",
-        "zh_name": "索尔福德城",
-        "country": "England",
-        "aliases": [
-            "索尔福德城",
-            "Salford City",
-            "萨尔福德城"
-        ]
-    },
-    {
         "id": 1385,
         "name": "Raith Rovers",
         "zh_name": "拉茨流浪者",
@@ -14617,17 +14648,6 @@ TEAMS_DATA = [
             "拉茨流浪者",
             "Raith Rovers",
             "雷斯流浪"
-        ]
-    },
-    {
-        "id": 1381,
-        "name": "Tranmere",
-        "zh_name": "特兰米尔",
-        "country": "England",
-        "aliases": [
-            "特兰米尔",
-            "Tranmere",
-            "特兰米尔流浪者"
         ]
     },
     {
@@ -14640,26 +14660,6 @@ TEAMS_DATA = [
             "Vejle",
             "维埃勒",
             "维杰里"
-        ]
-    },
-    {
-        "id": 1345,
-        "name": "Chesterfield",
-        "zh_name": "切斯特菲尔德",
-        "country": "England",
-        "aliases": [
-            "切斯特菲尔德",
-            "Chesterfield"
-        ]
-    },
-    {
-        "id": 1369,
-        "name": "Barnet",
-        "zh_name": "巴尼特",
-        "country": "England",
-        "aliases": [
-            "巴尼特",
-            "Barnet"
         ]
     },
     {
@@ -15158,6 +15158,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 1828,
+        "name": "York",
+        "zh_name": "约克城",
+        "country": "England",
+        "aliases": [
+            "约克城",
+            "York"
+        ]
+    },
+    {
         "id": 19046,
         "name": "RSC Anderlecht II",
         "zh_name": "安德莱赫特B队",
@@ -15218,6 +15228,16 @@ TEAMS_DATA = [
         "aliases": [
             "佩纳菲耶尔",
             "Penafiel"
+        ]
+    },
+    {
+        "id": 1339,
+        "name": "Rochdale",
+        "zh_name": "罗奇代尔",
+        "country": "England",
+        "aliases": [
+            "罗奇代尔",
+            "Rochdale"
         ]
     },
     {
@@ -15784,16 +15804,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1828,
-        "name": "York",
-        "zh_name": "约克城",
-        "country": "England",
-        "aliases": [
-            "约克城",
-            "York"
-        ]
-    },
-    {
         "id": 2737,
         "name": "Tractor Sazi",
         "zh_name": "大不里士拖拉机",
@@ -15882,16 +15892,6 @@ TEAMS_DATA = [
         "aliases": [
             "卢甘斯克索尔亚",
             "Zorya Luhansk"
-        ]
-    },
-    {
-        "id": 1339,
-        "name": "Rochdale",
-        "zh_name": "罗奇代尔",
-        "country": "England",
-        "aliases": [
-            "罗奇代尔",
-            "Rochdale"
         ]
     },
     {
@@ -16154,6 +16154,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 139,
+        "name": "Ponte Preta",
+        "zh_name": "庞特普雷塔",
+        "country": "Brazil",
+        "aliases": [
+            "庞特普雷塔",
+            "Ponte Preta"
+        ]
+    },
+    {
         "id": 318,
         "name": "Ehime FC",
         "zh_name": "爱媛FC",
@@ -16252,16 +16262,6 @@ TEAMS_DATA = [
             "哈利迪亚",
             "Khalidiya",
             "哈马德永恒"
-        ]
-    },
-    {
-        "id": 139,
-        "name": "Ponte Preta",
-        "zh_name": "庞特普雷塔",
-        "country": "Brazil",
-        "aliases": [
-            "庞特普雷塔",
-            "Ponte Preta"
         ]
     },
     {
@@ -22183,6 +22183,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 6459,
+        "name": "Holywell",
+        "zh_name": "霍利韦尔",
+        "country": "Wales",
+        "aliases": [
+            "霍利韦尔",
+            "Holywell"
+        ]
+    },
+    {
         "id": 6572,
         "name": "Lamphun Warrior",
         "zh_name": "南奔战士",
@@ -23488,16 +23498,6 @@ TEAMS_DATA = [
         "aliases": [
             "伊罗尼太巴列",
             "Ironi Tiberias"
-        ]
-    },
-    {
-        "id": 6459,
-        "name": "Holywell",
-        "zh_name": "霍利韦尔",
-        "country": "Wales",
-        "aliases": [
-            "霍利韦尔",
-            "Holywell"
         ]
     },
     {
@@ -24935,6 +24935,16 @@ TEAMS_DATA = [
         "aliases": [
             "洪都拉斯",
             "Honduras"
+        ]
+    },
+    {
+        "id": 4909,
+        "name": "Airbus UK",
+        "zh_name": "空中巴士",
+        "country": "Wales",
+        "aliases": [
+            "空中巴士",
+            "Airbus UK"
         ]
     },
     {
@@ -26665,16 +26675,6 @@ TEAMS_DATA = [
         "aliases": [
             "富恩拉夫拉达",
             "Fuenlabrada"
-        ]
-    },
-    {
-        "id": 4909,
-        "name": "Airbus UK",
-        "zh_name": "空中巴士",
-        "country": "Wales",
-        "aliases": [
-            "空中巴士",
-            "Airbus UK"
         ]
     },
     {
@@ -29731,6 +29731,26 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 1196,
+        "name": "Uberlandia",
+        "zh_name": "乌贝兰迪亚",
+        "country": "Brazil",
+        "aliases": [
+            "乌贝兰迪亚",
+            "Uberlandia"
+        ]
+    },
+    {
+        "id": 1197,
+        "name": "Botafogo PB",
+        "zh_name": "博塔弗戈PB",
+        "country": "Brazil",
+        "aliases": [
+            "博塔弗戈PB",
+            "Botafogo PB"
+        ]
+    },
+    {
         "id": 1207,
         "name": "ASA",
         "zh_name": "阿拉皮拉卡ASA",
@@ -31770,16 +31790,6 @@ TEAMS_DATA = [
         "aliases": [
             "金字塔",
             "Pyramids FC"
-        ]
-    },
-    {
-        "id": 1196,
-        "name": "Uberlandia",
-        "zh_name": "乌贝兰迪亚",
-        "country": "Brazil",
-        "aliases": [
-            "乌贝兰迪亚",
-            "Uberlandia"
         ]
     },
     {
@@ -34642,16 +34652,6 @@ TEAMS_DATA = [
         "aliases": [
             "博亚卡奇科",
             "Chico"
-        ]
-    },
-    {
-        "id": 1197,
-        "name": "Botafogo PB",
-        "zh_name": "博塔弗戈PB",
-        "country": "Brazil",
-        "aliases": [
-            "博塔弗戈PB",
-            "Botafogo PB"
         ]
     },
     {
