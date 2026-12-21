@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-19 20:31:17 UTC (264 leagues / 5136 clubs)
+ * Synced At: 2026-12-21 20:31:01 UTC (264 leagues / 5136 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -7262,16 +7262,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2285,
-    "name": "Santos Laguna",
-    "zh_name": "桑托斯拉古纳",
-    "country": "Mexico",
-    "aliases": [
-      "桑托斯拉古纳",
-      "Santos Laguna"
-    ]
-  },
-  {
     "id": 2291,
     "name": "Puebla",
     "zh_name": "普埃布拉",
@@ -7279,6 +7269,16 @@ const TEAMS_DATA = [
     "aliases": [
       "普埃布拉",
       "Puebla"
+    ]
+  },
+  {
+    "id": 2285,
+    "name": "Santos Laguna",
+    "zh_name": "桑托斯拉古纳",
+    "country": "Mexico",
+    "aliases": [
+      "桑托斯拉古纳",
+      "Santos Laguna"
     ]
   },
   {
@@ -13668,6 +13668,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2144,
+    "name": "Kongsvinger",
+    "zh_name": "孔斯温厄尔",
+    "country": "Norway",
+    "aliases": [
+      "孔斯温厄尔",
+      "Kongsvinger"
+    ]
+  },
+  {
     "id": 3623,
     "name": "Dnipro-1",
     "zh_name": "第聂伯罗第一",
@@ -13705,16 +13715,6 @@ const TEAMS_DATA = [
     "aliases": [
       "奥伦塞",
       "Orense SC"
-    ]
-  },
-  {
-    "id": 2144,
-    "name": "Kongsvinger",
-    "zh_name": "孔斯温厄尔",
-    "country": "Norway",
-    "aliases": [
-      "孔斯温厄尔",
-      "Kongsvinger"
     ]
   },
   {
@@ -30894,6 +30894,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 7833,
+    "name": "Maringá",
+    "zh_name": "马林加",
+    "country": "Brazil",
+    "aliases": [
+      "马林加",
+      "Maringá"
+    ]
+  },
+  {
     "id": 8074,
     "name": "TS Galaxy",
     "zh_name": "TS银河",
@@ -32922,16 +32932,6 @@ const TEAMS_DATA = [
     "aliases": [
       "沃尔塔雷东达",
       "Volta Redonda"
-    ]
-  },
-  {
-    "id": 7833,
-    "name": "Maringá",
-    "zh_name": "马林加",
-    "country": "Brazil",
-    "aliases": [
-      "马林加",
-      "Maringá"
     ]
   },
   {
