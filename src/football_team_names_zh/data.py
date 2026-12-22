@@ -1,7 +1,7 @@
 """
 全球主流足球俱乐部与赛事联赛中英文规范数据字典
 数据来源：球小策足球大数据中心 (https://www.qiuxiaoce.com)
-同步时间：2026-12-21 20:31:01 UTC（264 项赛事 / 5136 支俱乐部）
+同步时间：2026-12-22 20:31:04 UTC（264 项赛事 / 5136 支俱乐部）
 """
 
 LEAGUES_DATA = [
@@ -3798,12 +3798,12 @@ TEAMS_DATA = [
     {
         "id": 46,
         "name": "Leicester",
-        "zh_name": "莱切斯特",
+        "zh_name": "莱斯特城",
         "country": "England",
         "aliases": [
-            "莱切斯特",
+            "莱斯特城",
             "Leicester",
-            "莱斯特城"
+            "莱切斯特"
         ]
     },
     {
@@ -6688,6 +6688,19 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 21595,
+        "name": "AVS",
+        "zh_name": "阿维斯",
+        "country": "Portugal",
+        "aliases": [
+            "阿维斯",
+            "AVS",
+            "阿维斯SAD",
+            "A F S",
+            "AFS"
+        ]
+    },
+    {
         "id": 474,
         "name": "Sarmiento Junin",
         "zh_name": "萨米恩托",
@@ -6705,19 +6718,6 @@ TEAMS_DATA = [
         "aliases": [
             "俄斯特拉发",
             "Baník Ostrava"
-        ]
-    },
-    {
-        "id": 21595,
-        "name": "AVS",
-        "zh_name": "阿维斯",
-        "country": "Portugal",
-        "aliases": [
-            "阿维斯",
-            "AVS",
-            "阿维斯SAD",
-            "A F S",
-            "AFS"
         ]
     },
     {
@@ -7051,12 +7051,12 @@ TEAMS_DATA = [
     {
         "id": 553,
         "name": "Olympiakos Piraeus",
-        "zh_name": "奥林匹亚",
+        "zh_name": "奥林匹亚科斯",
         "country": "Greece",
         "aliases": [
-            "奥林匹亚",
+            "奥林匹亚科斯",
             "Olympiakos Piraeus",
-            "奥林匹亚科斯"
+            "奥林匹亚"
         ]
     },
     {
@@ -11311,16 +11311,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 552,
-        "name": "Maribor",
-        "zh_name": "马里博尔",
-        "country": "Slovenia",
-        "aliases": [
-            "马里博尔",
-            "Maribor"
-        ]
-    },
-    {
         "id": 4799,
         "name": "Torreense",
         "zh_name": "托里什恩斯",
@@ -11329,6 +11319,16 @@ TEAMS_DATA = [
             "托里什恩斯",
             "Torreense",
             "托林斯"
+        ]
+    },
+    {
+        "id": 552,
+        "name": "Maribor",
+        "zh_name": "马里博尔",
+        "country": "Slovenia",
+        "aliases": [
+            "马里博尔",
+            "Maribor"
         ]
     },
     {
@@ -13331,16 +13331,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 1352,
-        "name": "Shrewsbury",
-        "zh_name": "什鲁斯伯里",
-        "country": "England",
-        "aliases": [
-            "什鲁斯伯里",
-            "Shrewsbury"
-        ]
-    },
-    {
         "id": 810,
         "name": "Vizela",
         "zh_name": "维泽拉",
@@ -13348,6 +13338,16 @@ TEAMS_DATA = [
         "aliases": [
             "维泽拉",
             "Vizela"
+        ]
+    },
+    {
+        "id": 1352,
+        "name": "Shrewsbury",
+        "zh_name": "什鲁斯伯里",
+        "country": "England",
+        "aliases": [
+            "什鲁斯伯里",
+            "Shrewsbury"
         ]
     },
     {
@@ -14219,6 +14219,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 216,
+        "name": "Portimonense",
+        "zh_name": "波尔蒂芒斯",
+        "country": "Portugal",
+        "aliases": [
+            "波尔蒂芒斯",
+            "Portimonense",
+            "波尔蒂芒人"
+        ]
+    },
+    {
         "id": 2760,
         "name": "Jeonnam Dragons",
         "zh_name": "全南天龙",
@@ -14362,17 +14373,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 216,
-        "name": "Portimonense",
-        "zh_name": "波尔蒂芒斯",
-        "country": "Portugal",
-        "aliases": [
-            "波尔蒂芒斯",
-            "Portimonense",
-            "波尔蒂芒人"
-        ]
-    },
-    {
         "id": 1365,
         "name": "Grimsby",
         "zh_name": "格里姆斯比",
@@ -14434,6 +14434,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 223,
+        "name": "Chaves",
+        "zh_name": "沙维什",
+        "country": "Portugal",
+        "aliases": [
+            "沙维什",
+            "Chaves",
+            "查维斯"
+        ]
+    },
+    {
         "id": 1349,
         "name": "Oldham",
         "zh_name": "奥尔德姆",
@@ -14483,6 +14494,16 @@ TEAMS_DATA = [
         "aliases": [
             "布加勒斯特迪纳摩",
             "Dinamo Bucuresti"
+        ]
+    },
+    {
+        "id": 243,
+        "name": "FC Porto B",
+        "zh_name": "波尔图B队",
+        "country": "Portugal",
+        "aliases": [
+            "波尔图B队",
+            "FC Porto B"
         ]
     },
     {
@@ -14582,17 +14603,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 223,
-        "name": "Chaves",
-        "zh_name": "沙维什",
-        "country": "Portugal",
-        "aliases": [
-            "沙维什",
-            "Chaves",
-            "查维斯"
-        ]
-    },
-    {
         "id": 1369,
         "name": "Barnet",
         "zh_name": "巴尼特",
@@ -14660,16 +14670,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 243,
-        "name": "FC Porto B",
-        "zh_name": "波尔图B队",
-        "country": "Portugal",
-        "aliases": [
-            "波尔图B队",
-            "FC Porto B"
-        ]
-    },
-    {
         "id": 493,
         "name": "SPAL",
         "zh_name": "斯帕尔",
@@ -14708,6 +14708,26 @@ TEAMS_DATA = [
             "拉茨流浪者",
             "Raith Rovers",
             "雷斯流浪"
+        ]
+    },
+    {
+        "id": 244,
+        "name": "Leixoes",
+        "zh_name": "雷克索斯",
+        "country": "Portugal",
+        "aliases": [
+            "雷克索斯",
+            "Leixoes"
+        ]
+    },
+    {
+        "id": 213,
+        "name": "Feirense",
+        "zh_name": "CD费伦斯",
+        "country": "Portugal",
+        "aliases": [
+            "CD费伦斯",
+            "Feirense"
         ]
     },
     {
@@ -14818,26 +14838,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 244,
-        "name": "Leixoes",
-        "zh_name": "雷克索斯",
-        "country": "Portugal",
-        "aliases": [
-            "雷克索斯",
-            "Leixoes"
-        ]
-    },
-    {
-        "id": 213,
-        "name": "Feirense",
-        "zh_name": "CD费伦斯",
-        "country": "Portugal",
-        "aliases": [
-            "CD费伦斯",
-            "Feirense"
-        ]
-    },
-    {
         "id": 346,
         "name": "Korona Kielce",
         "zh_name": "凯尔采科罗纳",
@@ -14856,6 +14856,16 @@ TEAMS_DATA = [
         "aliases": [
             "女王公园",
             "Queen's Park"
+        ]
+    },
+    {
+        "id": 229,
+        "name": "Benfica B",
+        "zh_name": "本菲卡B队",
+        "country": "Portugal",
+        "aliases": [
+            "本菲卡B队",
+            "Benfica B"
         ]
     },
     {
@@ -15049,6 +15059,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 4662,
+        "name": "União de Leiria",
+        "zh_name": "莱里亚",
+        "country": "Portugal",
+        "aliases": [
+            "莱里亚",
+            "União de Leiria"
+        ]
+    },
+    {
         "id": 189,
         "name": "SV Sandhausen",
         "zh_name": "桑德豪森",
@@ -15070,6 +15090,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 761,
+        "name": "Sporting CP B",
+        "zh_name": "葡萄牙体育B队",
+        "country": "Portugal",
+        "aliases": [
+            "葡萄牙体育B队",
+            "Sporting CP B"
+        ]
+    },
+    {
         "id": 6962,
         "name": "Widzew Łódź",
         "zh_name": "罗兹维德祖",
@@ -15078,16 +15108,6 @@ TEAMS_DATA = [
             "罗兹维德祖",
             "Widzew Łódź",
             "罗兹维泽夫"
-        ]
-    },
-    {
-        "id": 229,
-        "name": "Benfica B",
-        "zh_name": "本菲卡B队",
-        "country": "Portugal",
-        "aliases": [
-            "本菲卡B队",
-            "Benfica B"
         ]
     },
     {
@@ -15109,6 +15129,27 @@ TEAMS_DATA = [
             "艾尔德里人",
             "Airdrie United",
             "艾尔德里"
+        ]
+    },
+    {
+        "id": 235,
+        "name": "Penafiel",
+        "zh_name": "佩纳菲耶尔",
+        "country": "Portugal",
+        "aliases": [
+            "佩纳菲耶尔",
+            "Penafiel"
+        ]
+    },
+    {
+        "id": 4744,
+        "name": "Felgueiras 1932",
+        "zh_name": "费尔盖拉斯",
+        "country": "Portugal",
+        "aliases": [
+            "费尔盖拉斯",
+            "Felgueiras 1932",
+            "飞格拉斯1932"
         ]
     },
     {
@@ -15154,6 +15195,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 6358,
+        "name": "Lusitânia Lourosa",
+        "zh_name": "洛罗萨卢西塔尼亚",
+        "country": "Portugal",
+        "aliases": [
+            "洛罗萨卢西塔尼亚",
+            "Lusitânia Lourosa",
+            "路西塔尼亚"
+        ]
+    },
+    {
         "id": 596,
         "name": "Zenit",
         "zh_name": "圣彼得堡泽尼特",
@@ -15196,16 +15248,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 4662,
-        "name": "União de Leiria",
-        "zh_name": "莱里亚",
-        "country": "Portugal",
-        "aliases": [
-            "莱里亚",
-            "União de Leiria"
-        ]
-    },
-    {
         "id": 19045,
         "name": "KRC Genk II",
         "zh_name": "亨克B队",
@@ -15225,16 +15267,6 @@ TEAMS_DATA = [
             "卢布林莫托",
             "Motor Lublin",
             "卢布林摩托"
-        ]
-    },
-    {
-        "id": 761,
-        "name": "Sporting CP B",
-        "zh_name": "葡萄牙体育B队",
-        "country": "Portugal",
-        "aliases": [
-            "葡萄牙体育B队",
-            "Sporting CP B"
         ]
     },
     {
@@ -15301,16 +15333,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 235,
-        "name": "Penafiel",
-        "zh_name": "佩纳菲耶尔",
-        "country": "Portugal",
-        "aliases": [
-            "佩纳菲耶尔",
-            "Penafiel"
-        ]
-    },
-    {
         "id": 1339,
         "name": "Rochdale",
         "zh_name": "罗奇代尔",
@@ -15359,17 +15381,6 @@ TEAMS_DATA = [
         "aliases": [
             "韦恩",
             "SV Wehen"
-        ]
-    },
-    {
-        "id": 4744,
-        "name": "Felgueiras 1932",
-        "zh_name": "费尔盖拉斯",
-        "country": "Portugal",
-        "aliases": [
-            "费尔盖拉斯",
-            "Felgueiras 1932",
-            "飞格拉斯1932"
         ]
     },
     {
@@ -15452,17 +15463,6 @@ TEAMS_DATA = [
         "aliases": [
             "阿斯隆城",
             "Athlone Town"
-        ]
-    },
-    {
-        "id": 6358,
-        "name": "Lusitânia Lourosa",
-        "zh_name": "洛罗萨卢西塔尼亚",
-        "country": "Portugal",
-        "aliases": [
-            "洛罗萨卢西塔尼亚",
-            "Lusitânia Lourosa",
-            "路西塔尼亚"
         ]
     },
     {
@@ -15603,6 +15603,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 239,
+        "name": "Academica",
+        "zh_name": "科英布拉大学",
+        "country": "Portugal",
+        "aliases": [
+            "科英布拉大学",
+            "Academica"
+        ]
+    },
+    {
         "id": 248,
         "name": "Hamilton Academical",
         "zh_name": "汉密尔顿",
@@ -15692,6 +15702,16 @@ TEAMS_DATA = [
             "叻丕府",
             "Ratchaburi",
             "叻武里"
+        ]
+    },
+    {
+        "id": 4725,
+        "name": "Amarante",
+        "zh_name": "阿马兰特",
+        "country": "Portugal",
+        "aliases": [
+            "阿马兰特",
+            "Amarante"
         ]
     },
     {
@@ -16637,16 +16657,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 239,
-        "name": "Academica",
-        "zh_name": "科英布拉大学",
-        "country": "Portugal",
-        "aliases": [
-            "科英布拉大学",
-            "Academica"
-        ]
-    },
-    {
         "id": 297,
         "name": "FC Gifu",
         "zh_name": "FC岐阜",
@@ -16781,16 +16791,6 @@ TEAMS_DATA = [
         "aliases": [
             "AEL利马索尔",
             "AEL"
-        ]
-    },
-    {
-        "id": 4725,
-        "name": "Amarante",
-        "zh_name": "阿马兰特",
-        "country": "Portugal",
-        "aliases": [
-            "阿马兰特",
-            "Amarante"
         ]
     },
     {
@@ -28437,6 +28437,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 1222,
+        "name": "Gama",
+        "zh_name": "加马",
+        "country": "Brazil",
+        "aliases": [
+            "加马",
+            "Gama"
+        ]
+    },
+    {
         "id": 1325,
         "name": "FC Carl Zeiss Jena",
         "zh_name": "耶拿",
@@ -29938,16 +29948,6 @@ TEAMS_DATA = [
         "aliases": [
             "阿拉皮拉卡ASA",
             "ASA"
-        ]
-    },
-    {
-        "id": 1222,
-        "name": "Gama",
-        "zh_name": "加马",
-        "country": "Brazil",
-        "aliases": [
-            "加马",
-            "Gama"
         ]
     },
     {
