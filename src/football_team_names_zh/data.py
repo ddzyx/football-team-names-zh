@@ -1,7 +1,7 @@
 """
 全球主流足球俱乐部与赛事联赛中英文规范数据字典
 数据来源：球小策足球大数据中心 (https://www.qiuxiaoce.com)
-同步时间：2026-12-22 20:31:04 UTC（264 项赛事 / 5136 支俱乐部）
+同步时间：2026-12-23 20:30:58 UTC（264 项赛事 / 5136 支俱乐部）
 """
 
 LEAGUES_DATA = [
@@ -16354,6 +16354,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 903,
+        "name": "Inverness CT",
+        "zh_name": "因弗内斯",
+        "country": "Scotland",
+        "aliases": [
+            "因弗内斯",
+            "Inverness CT"
+        ]
+    },
+    {
         "id": 1148,
         "name": "Emelec",
         "zh_name": "埃梅莱克",
@@ -16523,16 +16533,6 @@ TEAMS_DATA = [
             "灵比",
             "Lyngby",
             "林比"
-        ]
-    },
-    {
-        "id": 903,
-        "name": "Inverness CT",
-        "zh_name": "因弗内斯",
-        "country": "Scotland",
-        "aliases": [
-            "因弗内斯",
-            "Inverness CT"
         ]
     },
     {
@@ -20045,6 +20045,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2879,
+        "name": "Ajman",
+        "zh_name": "阿治曼",
+        "country": "United-Arab-Emirates",
+        "aliases": [
+            "阿治曼",
+            "Ajman"
+        ]
+    },
+    {
         "id": 2915,
         "name": "Al Mesaimeer",
         "zh_name": "梅赛梅尔",
@@ -21079,16 +21089,6 @@ TEAMS_DATA = [
         "aliases": [
             "阿拉瓜",
             "Aragua FC"
-        ]
-    },
-    {
-        "id": 2879,
-        "name": "Ajman",
-        "zh_name": "阿治曼",
-        "country": "United-Arab-Emirates",
-        "aliases": [
-            "阿治曼",
-            "Ajman"
         ]
     },
     {
@@ -22790,6 +22790,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 11070,
+        "name": "Erbil",
+        "zh_name": "埃尔比勒",
+        "country": "Iraq",
+        "aliases": [
+            "埃尔比勒",
+            "Erbil"
+        ]
+    },
+    {
         "id": 11134,
         "name": "Hồng Lĩnh Hà Tĩnh",
         "zh_name": "河静洪领",
@@ -24154,16 +24164,6 @@ TEAMS_DATA = [
             "中国香港亚运男足",
             "中国香港亚",
             "香港亚运男足"
-        ]
-    },
-    {
-        "id": 11070,
-        "name": "Erbil",
-        "zh_name": "埃尔比勒",
-        "country": "Iraq",
-        "aliases": [
-            "埃尔比勒",
-            "Erbil"
         ]
     },
     {
