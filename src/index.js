@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-23 20:30:58 UTC (264 leagues / 5136 clubs)
+ * Synced At: 2026-12-24 20:30:57 UTC (264 leagues / 5136 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -15933,6 +15933,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2895,
+    "name": "Al Sadd",
+    "zh_name": "萨德",
+    "country": "Qatar",
+    "aliases": [
+      "萨德",
+      "Al Sadd"
+    ]
+  },
+  {
     "id": 2903,
     "name": "Al-Gharafa",
     "zh_name": "加拉法",
@@ -15983,16 +15993,6 @@ const TEAMS_DATA = [
     "aliases": [
       "大不里士拖拉机",
       "Tractor Sazi"
-    ]
-  },
-  {
-    "id": 2895,
-    "name": "Al Sadd",
-    "zh_name": "萨德",
-    "country": "Qatar",
-    "aliases": [
-      "萨德",
-      "Al Sadd"
     ]
   },
   {
@@ -16180,6 +16180,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2865,
+    "name": "Al Ain",
+    "zh_name": "艾因",
+    "country": "United-Arab-Emirates",
+    "aliases": [
+      "艾因",
+      "Al Ain",
+      "阿尔艾因"
+    ]
+  },
+  {
     "id": 4215,
     "name": "Nasaf",
     "zh_name": "纳萨夫",
@@ -16207,17 +16218,6 @@ const TEAMS_DATA = [
     "aliases": [
       "沃伦塔里",
       "FC Voluntari"
-    ]
-  },
-  {
-    "id": 2865,
-    "name": "Al Ain",
-    "zh_name": "艾因",
-    "country": "United-Arab-Emirates",
-    "aliases": [
-      "艾因",
-      "Al Ain",
-      "阿尔艾因"
     ]
   },
   {
@@ -18628,6 +18628,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2907,
+    "name": "Qatar SC",
+    "zh_name": "卡塔尔SC",
+    "country": "Qatar",
+    "aliases": [
+      "卡塔尔SC",
+      "Qatar SC"
+    ]
+  },
+  {
     "id": 2950,
     "name": "Al-Adalah",
     "zh_name": "阿达拉",
@@ -19178,6 +19188,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2772,
+    "name": "Chonburi FC",
+    "zh_name": "春武里",
+    "country": "Thailand",
+    "aliases": [
+      "春武里",
+      "Chonburi FC"
+    ]
+  },
+  {
     "id": 2783,
     "name": "Sukhothai FC",
     "zh_name": "素可泰",
@@ -19205,16 +19225,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿尔瓦克拉",
       "Al Wakrah"
-    ]
-  },
-  {
-    "id": 2907,
-    "name": "Qatar SC",
-    "zh_name": "卡塔尔SC",
-    "country": "Qatar",
-    "aliases": [
-      "卡塔尔SC",
-      "Qatar SC"
     ]
   },
   {
@@ -19365,6 +19375,16 @@ const TEAMS_DATA = [
     "aliases": [
       "汤顿",
       "Taunton Town"
+    ]
+  },
+  {
+    "id": 6582,
+    "name": "Pattani",
+    "zh_name": "北大年",
+    "country": "Thailand",
+    "aliases": [
+      "北大年",
+      "Pattani"
     ]
   },
   {
@@ -19635,6 +19655,16 @@ const TEAMS_DATA = [
     "aliases": [
       "乌泰他尼",
       "Uthai Thani"
+    ]
+  },
+  {
+    "id": 10155,
+    "name": "Al Nasr",
+    "zh_name": "阿尔纳斯尔",
+    "country": "United-Arab-Emirates",
+    "aliases": [
+      "阿尔纳斯尔",
+      "Al Nasr"
     ]
   },
   {
@@ -20017,16 +20047,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2772,
-    "name": "Chonburi FC",
-    "zh_name": "春武里",
-    "country": "Thailand",
-    "aliases": [
-      "春武里",
-      "Chonburi FC"
-    ]
-  },
-  {
     "id": 2873,
     "name": "Al-Dhafra",
     "zh_name": "阿尔达弗拉",
@@ -20227,6 +20247,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 4912,
+    "name": "Khorfakkan",
+    "zh_name": "豪尔费坎",
+    "country": "United-Arab-Emirates",
+    "aliases": [
+      "豪尔费坎",
+      "Khorfakkan"
+    ]
+  },
+  {
     "id": 5161,
     "name": "Guatemala",
     "zh_name": "危地马拉",
@@ -20304,16 +20334,6 @@ const TEAMS_DATA = [
     "aliases": [
       "里森精英31",
       "Excelsior '31"
-    ]
-  },
-  {
-    "id": 6582,
-    "name": "Pattani",
-    "zh_name": "北大年",
-    "country": "Thailand",
-    "aliases": [
-      "北大年",
-      "Pattani"
     ]
   },
   {
@@ -21284,16 +21304,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 4912,
-    "name": "Khorfakkan",
-    "zh_name": "豪尔费坎",
-    "country": "United-Arab-Emirates",
-    "aliases": [
-      "豪尔费坎",
-      "Khorfakkan"
-    ]
-  },
-  {
     "id": 5261,
     "name": "Ebro",
     "zh_name": "埃布罗",
@@ -21321,6 +21331,16 @@ const TEAMS_DATA = [
     "aliases": [
       "托武兹图兰",
       "Turan"
+    ]
+  },
+  {
+    "id": 6572,
+    "name": "Lamphun Warrior",
+    "zh_name": "南奔战士",
+    "country": "Thailand",
+    "aliases": [
+      "南奔战士",
+      "Lamphun Warrior"
     ]
   },
   {
@@ -21571,16 +21591,6 @@ const TEAMS_DATA = [
     "aliases": [
       "莫诺波利",
       "SS Monopoli"
-    ]
-  },
-  {
-    "id": 10155,
-    "name": "Al Nasr",
-    "zh_name": "阿尔纳斯尔",
-    "country": "United-Arab-Emirates",
-    "aliases": [
-      "阿尔纳斯尔",
-      "Al Nasr"
     ]
   },
   {
@@ -22432,16 +22442,6 @@ const TEAMS_DATA = [
     "aliases": [
       "霍利韦尔",
       "Holywell"
-    ]
-  },
-  {
-    "id": 6572,
-    "name": "Lamphun Warrior",
-    "zh_name": "南奔战士",
-    "country": "Thailand",
-    "aliases": [
-      "南奔战士",
-      "Lamphun Warrior"
     ]
   },
   {
@@ -23713,6 +23713,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 5482,
+    "name": "Al Riffa",
+    "zh_name": "阿尔里法",
+    "country": "Bahrain",
+    "aliases": [
+      "阿尔里法",
+      "Al Riffa"
+    ]
+  },
+  {
     "id": 5570,
     "name": "Imisli FK",
     "zh_name": "伊米斯利",
@@ -24860,6 +24870,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2869,
+    "name": "Hatta SC",
+    "zh_name": "哈塔",
+    "country": "United-Arab-Emirates",
+    "aliases": [
+      "哈塔",
+      "Hatta SC"
+    ]
+  },
+  {
     "id": 2877,
     "name": "Baniyas SC",
     "zh_name": "巴尼亚斯",
@@ -25157,16 +25177,6 @@ const TEAMS_DATA = [
     "aliases": [
       "巴林内泽默",
       "Al Najma"
-    ]
-  },
-  {
-    "id": 5482,
-    "name": "Al Riffa",
-    "zh_name": "阿尔里法",
-    "country": "Bahrain",
-    "aliases": [
-      "阿尔里法",
-      "Al Riffa"
     ]
   },
   {
@@ -26497,16 +26507,6 @@ const TEAMS_DATA = [
     "aliases": [
       "金箭",
       "Golden Arrows"
-    ]
-  },
-  {
-    "id": 2869,
-    "name": "Hatta SC",
-    "zh_name": "哈塔",
-    "country": "United-Arab-Emirates",
-    "aliases": [
-      "哈塔",
-      "Hatta SC"
     ]
   },
   {
@@ -38488,6 +38488,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 17914,
+    "name": "Phichit United",
+    "zh_name": "披集联",
+    "country": "Thailand",
+    "aliases": [
+      "披集联",
+      "Phichit United"
+    ]
+  },
+  {
     "id": 17943,
     "name": "Bosnia-Herzegovina U17",
     "zh_name": "波黑U17",
@@ -40655,6 +40665,16 @@ const TEAMS_DATA = [
     "aliases": [
       "警察特罗",
       "Police Tero"
+    ]
+  },
+  {
+    "id": 2786,
+    "name": "Muangthong United",
+    "zh_name": "蒙通联",
+    "country": "Thailand",
+    "aliases": [
+      "蒙通联",
+      "Muangthong United"
     ]
   },
   {
@@ -45718,16 +45738,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 17914,
-    "name": "Phichit United",
-    "zh_name": "披集联",
-    "country": "Thailand",
-    "aliases": [
-      "披集联",
-      "Phichit United"
-    ]
-  },
-  {
     "id": 17941,
     "name": "Belarus U17",
     "zh_name": "白俄罗斯U17",
@@ -49245,16 +49255,6 @@ const TEAMS_DATA = [
     "aliases": [
       "呵叻",
       "Nakhon Ratchasima FC"
-    ]
-  },
-  {
-    "id": 2786,
-    "name": "Muangthong United",
-    "zh_name": "蒙通联",
-    "country": "Thailand",
-    "aliases": [
-      "蒙通联",
-      "Muangthong United"
     ]
   },
   {
