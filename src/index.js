@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-24 20:30:57 UTC (264 leagues / 5136 clubs)
+ * Synced At: 2026-12-25 20:30:57 UTC (264 leagues / 5136 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -15509,6 +15509,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2870,
+    "name": "Shabab Al Ahli Dubai",
+    "zh_name": "迪拜国民青年",
+    "country": "United-Arab-Emirates",
+    "aliases": [
+      "迪拜国民青年",
+      "Shabab Al Ahli Dubai",
+      "迪拜青年国民"
+    ]
+  },
+  {
     "id": 270,
     "name": "FH hafnarfjordur",
     "zh_name": "FH哈夫纳夫约杜尔",
@@ -15527,17 +15538,6 @@ const TEAMS_DATA = [
       "柔佛",
       "Johor Darul Takzim FC",
       "柔佛新山"
-    ]
-  },
-  {
-    "id": 2870,
-    "name": "Shabab Al Ahli Dubai",
-    "zh_name": "迪拜国民青年",
-    "country": "United-Arab-Emirates",
-    "aliases": [
-      "迪拜国民青年",
-      "Shabab Al Ahli Dubai",
-      "迪拜青年国民"
     ]
   },
   {
@@ -15903,6 +15903,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2903,
+    "name": "Al-Gharafa",
+    "zh_name": "加拉法",
+    "country": "Qatar",
+    "aliases": [
+      "加拉法",
+      "Al-Gharafa",
+      "赖扬加拉法"
+    ]
+  },
+  {
     "id": 5635,
     "name": "Concepción",
     "zh_name": "康塞普西翁",
@@ -15940,17 +15951,6 @@ const TEAMS_DATA = [
     "aliases": [
       "萨德",
       "Al Sadd"
-    ]
-  },
-  {
-    "id": 2903,
-    "name": "Al-Gharafa",
-    "zh_name": "加拉法",
-    "country": "Qatar",
-    "aliases": [
-      "加拉法",
-      "Al-Gharafa",
-      "赖扬加拉法"
     ]
   },
   {
@@ -16191,6 +16191,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2875,
+    "name": "Al Wahda FC",
+    "zh_name": "阿尔瓦赫达",
+    "country": "United-Arab-Emirates",
+    "aliases": [
+      "阿尔瓦赫达",
+      "Al Wahda FC",
+      "阿布扎比联"
+    ]
+  },
+  {
     "id": 4215,
     "name": "Nasaf",
     "zh_name": "纳萨夫",
@@ -16218,17 +16229,6 @@ const TEAMS_DATA = [
     "aliases": [
       "沃伦塔里",
       "FC Voluntari"
-    ]
-  },
-  {
-    "id": 2875,
-    "name": "Al Wahda FC",
-    "zh_name": "阿尔瓦赫达",
-    "country": "United-Arab-Emirates",
-    "aliases": [
-      "阿尔瓦赫达",
-      "Al Wahda FC",
-      "阿布扎比联"
     ]
   },
   {
@@ -16457,6 +16457,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2871,
+    "name": "Al-Jazira",
+    "zh_name": "阿尔贾兹拉",
+    "country": "World",
+    "aliases": [
+      "阿尔贾兹拉",
+      "Al-Jazira"
+    ]
+  },
+  {
     "id": 3069,
     "name": "Le Puy Foot",
     "zh_name": "勒皮",
@@ -16566,16 +16576,6 @@ const TEAMS_DATA = [
       "马梅洛迪日落",
       "Mamelodi Sundowns",
       "马姆洛迪"
-    ]
-  },
-  {
-    "id": 2871,
-    "name": "Al-Jazira",
-    "zh_name": "阿尔贾兹拉",
-    "country": "World",
-    "aliases": [
-      "阿尔贾兹拉",
-      "Al-Jazira"
     ]
   },
   {
@@ -17090,6 +17090,26 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2897,
+    "name": "Al-Rayyan SC",
+    "zh_name": "赖扬",
+    "country": "Qatar",
+    "aliases": [
+      "赖扬",
+      "Al-Rayyan SC"
+    ]
+  },
+  {
+    "id": 2916,
+    "name": "Al Shamal",
+    "zh_name": "阿尔沙马尔",
+    "country": "Qatar",
+    "aliases": [
+      "阿尔沙马尔",
+      "Al Shamal"
+    ]
+  },
+  {
     "id": 4197,
     "name": "Mura",
     "zh_name": "穆拉",
@@ -17292,26 +17312,6 @@ const TEAMS_DATA = [
     "aliases": [
       "塞帕汉",
       "Sepahan FC"
-    ]
-  },
-  {
-    "id": 2897,
-    "name": "Al-Rayyan SC",
-    "zh_name": "赖扬",
-    "country": "Qatar",
-    "aliases": [
-      "赖扬",
-      "Al-Rayyan SC"
-    ]
-  },
-  {
-    "id": 2916,
-    "name": "Al Shamal",
-    "zh_name": "阿尔沙马尔",
-    "country": "Qatar",
-    "aliases": [
-      "阿尔沙马尔",
-      "Al Shamal"
     ]
   },
   {
