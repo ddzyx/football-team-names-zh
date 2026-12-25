@@ -1,7 +1,7 @@
 """
 全球主流足球俱乐部与赛事联赛中英文规范数据字典
 数据来源：球小策足球大数据中心 (https://www.qiuxiaoce.com)
-同步时间：2026-12-24 20:30:57 UTC（264 项赛事 / 5136 支俱乐部）
+同步时间：2026-12-25 20:30:57 UTC（264 项赛事 / 5136 支俱乐部）
 """
 
 LEAGUES_DATA = [
@@ -15507,6 +15507,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2870,
+        "name": "Shabab Al Ahli Dubai",
+        "zh_name": "迪拜国民青年",
+        "country": "United-Arab-Emirates",
+        "aliases": [
+            "迪拜国民青年",
+            "Shabab Al Ahli Dubai",
+            "迪拜青年国民"
+        ]
+    },
+    {
         "id": 270,
         "name": "FH hafnarfjordur",
         "zh_name": "FH哈夫纳夫约杜尔",
@@ -15525,17 +15536,6 @@ TEAMS_DATA = [
             "柔佛",
             "Johor Darul Takzim FC",
             "柔佛新山"
-        ]
-    },
-    {
-        "id": 2870,
-        "name": "Shabab Al Ahli Dubai",
-        "zh_name": "迪拜国民青年",
-        "country": "United-Arab-Emirates",
-        "aliases": [
-            "迪拜国民青年",
-            "Shabab Al Ahli Dubai",
-            "迪拜青年国民"
         ]
     },
     {
@@ -15901,6 +15901,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2903,
+        "name": "Al-Gharafa",
+        "zh_name": "加拉法",
+        "country": "Qatar",
+        "aliases": [
+            "加拉法",
+            "Al-Gharafa",
+            "赖扬加拉法"
+        ]
+    },
+    {
         "id": 5635,
         "name": "Concepción",
         "zh_name": "康塞普西翁",
@@ -15938,17 +15949,6 @@ TEAMS_DATA = [
         "aliases": [
             "萨德",
             "Al Sadd"
-        ]
-    },
-    {
-        "id": 2903,
-        "name": "Al-Gharafa",
-        "zh_name": "加拉法",
-        "country": "Qatar",
-        "aliases": [
-            "加拉法",
-            "Al-Gharafa",
-            "赖扬加拉法"
         ]
     },
     {
@@ -16189,6 +16189,17 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2875,
+        "name": "Al Wahda FC",
+        "zh_name": "阿尔瓦赫达",
+        "country": "United-Arab-Emirates",
+        "aliases": [
+            "阿尔瓦赫达",
+            "Al Wahda FC",
+            "阿布扎比联"
+        ]
+    },
+    {
         "id": 4215,
         "name": "Nasaf",
         "zh_name": "纳萨夫",
@@ -16216,17 +16227,6 @@ TEAMS_DATA = [
         "aliases": [
             "沃伦塔里",
             "FC Voluntari"
-        ]
-    },
-    {
-        "id": 2875,
-        "name": "Al Wahda FC",
-        "zh_name": "阿尔瓦赫达",
-        "country": "United-Arab-Emirates",
-        "aliases": [
-            "阿尔瓦赫达",
-            "Al Wahda FC",
-            "阿布扎比联"
         ]
     },
     {
@@ -16455,6 +16455,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2871,
+        "name": "Al-Jazira",
+        "zh_name": "阿尔贾兹拉",
+        "country": "World",
+        "aliases": [
+            "阿尔贾兹拉",
+            "Al-Jazira"
+        ]
+    },
+    {
         "id": 3069,
         "name": "Le Puy Foot",
         "zh_name": "勒皮",
@@ -16564,16 +16574,6 @@ TEAMS_DATA = [
             "马梅洛迪日落",
             "Mamelodi Sundowns",
             "马姆洛迪"
-        ]
-    },
-    {
-        "id": 2871,
-        "name": "Al-Jazira",
-        "zh_name": "阿尔贾兹拉",
-        "country": "World",
-        "aliases": [
-            "阿尔贾兹拉",
-            "Al-Jazira"
         ]
     },
     {
@@ -17088,6 +17088,26 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2897,
+        "name": "Al-Rayyan SC",
+        "zh_name": "赖扬",
+        "country": "Qatar",
+        "aliases": [
+            "赖扬",
+            "Al-Rayyan SC"
+        ]
+    },
+    {
+        "id": 2916,
+        "name": "Al Shamal",
+        "zh_name": "阿尔沙马尔",
+        "country": "Qatar",
+        "aliases": [
+            "阿尔沙马尔",
+            "Al Shamal"
+        ]
+    },
+    {
         "id": 4197,
         "name": "Mura",
         "zh_name": "穆拉",
@@ -17290,26 +17310,6 @@ TEAMS_DATA = [
         "aliases": [
             "塞帕汉",
             "Sepahan FC"
-        ]
-    },
-    {
-        "id": 2897,
-        "name": "Al-Rayyan SC",
-        "zh_name": "赖扬",
-        "country": "Qatar",
-        "aliases": [
-            "赖扬",
-            "Al-Rayyan SC"
-        ]
-    },
-    {
-        "id": 2916,
-        "name": "Al Shamal",
-        "zh_name": "阿尔沙马尔",
-        "country": "Qatar",
-        "aliases": [
-            "阿尔沙马尔",
-            "Al Shamal"
         ]
     },
     {
