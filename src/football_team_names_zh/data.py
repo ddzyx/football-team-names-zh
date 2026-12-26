@@ -1,7 +1,7 @@
 """
 全球主流足球俱乐部与赛事联赛中英文规范数据字典
 数据来源：球小策足球大数据中心 (https://www.qiuxiaoce.com)
-同步时间：2026-12-25 20:30:57 UTC（264 项赛事 / 5136 支俱乐部）
+同步时间：2026-12-26 20:31:25 UTC（264 项赛事 / 5136 支俱乐部）
 """
 
 LEAGUES_DATA = [
@@ -6695,8 +6695,8 @@ TEAMS_DATA = [
         "aliases": [
             "阿维斯",
             "AVS",
-            "阿维斯SAD",
             "A F S",
+            "阿维斯SAD",
             "AFS"
         ]
     },
@@ -18626,6 +18626,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2900,
+        "name": "Al Wakrah",
+        "zh_name": "阿尔瓦克拉",
+        "country": "Qatar",
+        "aliases": [
+            "阿尔瓦克拉",
+            "Al Wakrah"
+        ]
+    },
+    {
         "id": 2907,
         "name": "Qatar SC",
         "zh_name": "卡塔尔SC",
@@ -18926,6 +18936,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 10088,
+        "name": "Uthai Thani",
+        "zh_name": "乌泰他尼",
+        "country": "Thailand",
+        "aliases": [
+            "乌泰他尼",
+            "Uthai Thani"
+        ]
+    },
+    {
         "id": 10134,
         "name": "Persija",
         "zh_name": "佩斯查雅加达",
@@ -19213,16 +19233,6 @@ TEAMS_DATA = [
         "aliases": [
             "赛利扬",
             "Al-Sailiya"
-        ]
-    },
-    {
-        "id": 2900,
-        "name": "Al Wakrah",
-        "zh_name": "阿尔瓦克拉",
-        "country": "Qatar",
-        "aliases": [
-            "阿尔瓦克拉",
-            "Al Wakrah"
         ]
     },
     {
@@ -19646,16 +19656,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 10088,
-        "name": "Uthai Thani",
-        "zh_name": "乌泰他尼",
-        "country": "Thailand",
-        "aliases": [
-            "乌泰他尼",
-            "Uthai Thani"
-        ]
-    },
-    {
         "id": 10155,
         "name": "Al Nasr",
         "zh_name": "阿尔纳斯尔",
@@ -20042,6 +20042,16 @@ TEAMS_DATA = [
         "aliases": [
             "波斯波利斯",
             "Persepolis FC"
+        ]
+    },
+    {
+        "id": 2803,
+        "name": "Ayutthaya FC",
+        "zh_name": "大城",
+        "country": "Thailand",
+        "aliases": [
+            "大城",
+            "Ayutthaya FC"
         ]
     },
     {
@@ -21089,16 +21099,6 @@ TEAMS_DATA = [
         "aliases": [
             "胡齐斯坦独立",
             "Esteghlal Khuzestan"
-        ]
-    },
-    {
-        "id": 2803,
-        "name": "Ayutthaya FC",
-        "zh_name": "大城",
-        "country": "Thailand",
-        "aliases": [
-            "大城",
-            "Ayutthaya FC"
         ]
     },
     {
@@ -24888,6 +24888,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2893,
+        "name": "Al Shahaniya",
+        "zh_name": "沙赫尼亚",
+        "country": "Qatar",
+        "aliases": [
+            "沙赫尼亚",
+            "Al Shahaniya"
+        ]
+    },
+    {
         "id": 2899,
         "name": "UMM Salal",
         "zh_name": "乌姆沙拉尔",
@@ -26515,16 +26525,6 @@ TEAMS_DATA = [
         "aliases": [
             "塞拉莱纳斯尔",
             "Al Nasr"
-        ]
-    },
-    {
-        "id": 2893,
-        "name": "Al Shahaniya",
-        "zh_name": "沙赫尼亚",
-        "country": "Qatar",
-        "aliases": [
-            "沙赫尼亚",
-            "Al Shahaniya"
         ]
     },
     {
