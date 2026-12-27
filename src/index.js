@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-26 20:31:25 UTC (264 leagues / 5136 clubs)
+ * Synced At: 2026-12-27 20:31:05 UTC (264 leagues / 5136 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -16266,6 +16266,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 17666,
+    "name": "Khalidiya",
+    "zh_name": "哈利迪亚",
+    "country": "Bahrain",
+    "aliases": [
+      "哈利迪亚",
+      "Khalidiya",
+      "哈马德永恒"
+    ]
+  },
+  {
     "id": 145,
     "name": "Avai",
     "zh_name": "阿瓦伊",
@@ -16436,17 +16447,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 17666,
-    "name": "Khalidiya",
-    "zh_name": "哈利迪亚",
-    "country": "Bahrain",
-    "aliases": [
-      "哈利迪亚",
-      "Khalidiya",
-      "哈马德永恒"
-    ]
-  },
-  {
     "id": 805,
     "name": "Kitakyushu",
     "zh_name": "北九州向日葵",
@@ -16494,6 +16494,16 @@ const TEAMS_DATA = [
     "aliases": [
       "柴桢",
       "Svay Rieng"
+    ]
+  },
+  {
+    "id": 5488,
+    "name": "Muharraq",
+    "zh_name": "慕哈瑞克",
+    "country": "Bahrain",
+    "aliases": [
+      "慕哈瑞克",
+      "Muharraq"
     ]
   },
   {
@@ -16721,16 +16731,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 5488,
-    "name": "Muharraq",
-    "zh_name": "慕哈瑞克",
-    "country": "Bahrain",
-    "aliases": [
-      "慕哈瑞克",
-      "Muharraq"
-    ]
-  },
-  {
     "id": 7191,
     "name": "Brighton U21",
     "zh_name": "布莱顿 U21",
@@ -16950,6 +16950,17 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 8010,
+    "name": "Al Zawra'a",
+    "zh_name": "巴格达扎乌拉",
+    "country": "Iraq",
+    "aliases": [
+      "巴格达扎乌拉",
+      "Al Zawra'a",
+      "扎瓦拉"
+    ]
+  },
+  {
     "id": 8653,
     "name": "Gloucester City",
     "zh_name": "格洛斯特城",
@@ -17080,6 +17091,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2526,
+    "name": "Selangor",
+    "zh_name": "雪兰莪",
+    "country": "Malaysia",
+    "aliases": [
+      "雪兰莪",
+      "Selangor"
+    ]
+  },
+  {
     "id": 2656,
     "name": "Cukaricki",
     "zh_name": "古拉瑞奇",
@@ -17147,17 +17168,6 @@ const TEAMS_DATA = [
     "aliases": [
       "锡卜",
       "Al Seeb"
-    ]
-  },
-  {
-    "id": 8010,
-    "name": "Al Zawra'a",
-    "zh_name": "巴格达扎乌拉",
-    "country": "Iraq",
-    "aliases": [
-      "巴格达扎乌拉",
-      "Al Zawra'a",
-      "扎瓦拉"
     ]
   },
   {
@@ -17292,16 +17302,6 @@ const TEAMS_DATA = [
     "aliases": [
       "布伦特里",
       "Braintree"
-    ]
-  },
-  {
-    "id": 2526,
-    "name": "Selangor",
-    "zh_name": "雪兰莪",
-    "country": "Malaysia",
-    "aliases": [
-      "雪兰莪",
-      "Selangor"
     ]
   },
   {
@@ -18202,6 +18202,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2907,
+    "name": "Qatar SC",
+    "zh_name": "卡塔尔SC",
+    "country": "Qatar",
+    "aliases": [
+      "卡塔尔SC",
+      "Qatar SC"
+    ]
+  },
+  {
     "id": 3123,
     "name": "Thaon",
     "zh_name": "塔昂",
@@ -18635,16 +18645,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿尔瓦克拉",
       "Al Wakrah"
-    ]
-  },
-  {
-    "id": 2907,
-    "name": "Qatar SC",
-    "zh_name": "卡塔尔SC",
-    "country": "Qatar",
-    "aliases": [
-      "卡塔尔SC",
-      "Qatar SC"
     ]
   },
   {
@@ -21314,6 +21314,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 5486,
+    "name": "Malkiya",
+    "zh_name": "马尔基亚",
+    "country": "Bahrain",
+    "aliases": [
+      "马尔基亚",
+      "Malkiya"
+    ]
+  },
+  {
     "id": 5490,
     "name": "Kapaz",
     "zh_name": "卡帕兹",
@@ -21331,6 +21341,16 @@ const TEAMS_DATA = [
     "aliases": [
       "托武兹图兰",
       "Turan"
+    ]
+  },
+  {
+    "id": 5580,
+    "name": "Al Ahli",
+    "zh_name": "巴林阿赫利",
+    "country": "Bahrain",
+    "aliases": [
+      "巴林阿赫利",
+      "Al Ahli"
     ]
   },
   {
@@ -21601,6 +21621,16 @@ const TEAMS_DATA = [
     "aliases": [
       "伊拉克23",
       "Iraq U23"
+    ]
+  },
+  {
+    "id": 10234,
+    "name": "Al Ittifaq Maqaba",
+    "zh_name": "马卡巴伊蒂法克",
+    "country": "Bahrain",
+    "aliases": [
+      "马卡巴伊蒂法克",
+      "Al Ittifaq Maqaba"
     ]
   },
   {
@@ -22395,16 +22425,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 5486,
-    "name": "Malkiya",
-    "zh_name": "马尔基亚",
-    "country": "Bahrain",
-    "aliases": [
-      "马尔基亚",
-      "Malkiya"
-    ]
-  },
-  {
     "id": 5487,
     "name": "Manama",
     "zh_name": "麦纳麦",
@@ -22422,16 +22442,6 @@ const TEAMS_DATA = [
     "aliases": [
       "金界",
       "NagaWorld"
-    ]
-  },
-  {
-    "id": 5580,
-    "name": "Al Ahli",
-    "zh_name": "巴林阿赫利",
-    "country": "Bahrain",
-    "aliases": [
-      "巴林阿赫利",
-      "Al Ahli"
     ]
   },
   {
@@ -22732,16 +22742,6 @@ const TEAMS_DATA = [
     "aliases": [
       "梅里达AD",
       "Mérida AD"
-    ]
-  },
-  {
-    "id": 10234,
-    "name": "Al Ittifaq Maqaba",
-    "zh_name": "马卡巴伊蒂法克",
-    "country": "Bahrain",
-    "aliases": [
-      "马卡巴伊蒂法克",
-      "Al Ittifaq Maqaba"
     ]
   },
   {
@@ -23412,6 +23412,36 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2899,
+    "name": "UMM Salal",
+    "zh_name": "乌姆沙拉尔",
+    "country": "Qatar",
+    "aliases": [
+      "乌姆沙拉尔",
+      "UMM Salal"
+    ]
+  },
+  {
+    "id": 2902,
+    "name": "Muaither SC",
+    "zh_name": "穆艾德尔",
+    "country": "Qatar",
+    "aliases": [
+      "穆艾德尔",
+      "Muaither SC"
+    ]
+  },
+  {
+    "id": 2925,
+    "name": "Al Bidda SC",
+    "zh_name": "阿尔比达",
+    "country": "Qatar",
+    "aliases": [
+      "阿尔比达",
+      "Al Bidda SC"
+    ]
+  },
+  {
     "id": 3009,
     "name": "Andrézieux",
     "zh_name": "安德烈镇",
@@ -23693,6 +23723,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 5385,
+    "name": "Angkor Tiger",
+    "zh_name": "吴哥老虎",
+    "country": "Cambodia",
+    "aliases": [
+      "吴哥老虎",
+      "Angkor Tiger"
+    ]
+  },
+  {
     "id": 5387,
     "name": "Boeung Ket",
     "zh_name": "万吉吴哥",
@@ -23720,6 +23760,16 @@ const TEAMS_DATA = [
     "aliases": [
       "阿尔里法",
       "Al Riffa"
+    ]
+  },
+  {
+    "id": 5483,
+    "name": "Al-Hidd",
+    "zh_name": "希德",
+    "country": "Bahrain",
+    "aliases": [
+      "希德",
+      "Al-Hidd"
     ]
   },
   {
@@ -24163,6 +24213,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 10430,
+    "name": "Imigresen",
+    "zh_name": "马来西亚移民局",
+    "country": "Malaysia",
+    "aliases": [
+      "马来西亚移民局",
+      "Imigresen"
+    ]
+  },
+  {
     "id": 10934,
     "name": "Hong Kong U23",
     "zh_name": "中国香港U23",
@@ -24430,6 +24490,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 20386,
+    "name": "A'Ali",
+    "zh_name": "阿阿里",
+    "country": "Bahrain",
+    "aliases": [
+      "阿阿里",
+      "A'Ali"
+    ]
+  },
+  {
     "id": 21295,
     "name": "Algeria U17",
     "zh_name": "阿尔及利亚U17",
@@ -24457,6 +24527,26 @@ const TEAMS_DATA = [
     "aliases": [
       "奥地利U18",
       "Austria U18"
+    ]
+  },
+  {
+    "id": 21735,
+    "name": "Dangkor Senchey",
+    "zh_name": "丹科森切",
+    "country": "Cambodia",
+    "aliases": [
+      "丹科森切",
+      "Dangkor Senchey"
+    ]
+  },
+  {
+    "id": 24520,
+    "name": "Life Sihanoukville",
+    "zh_name": "西哈努克生命",
+    "country": "Cambodia",
+    "aliases": [
+      "西哈努克生命",
+      "Life Sihanoukville"
     ]
   },
   {
@@ -24900,16 +24990,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2899,
-    "name": "UMM Salal",
-    "zh_name": "乌姆沙拉尔",
-    "country": "Qatar",
-    "aliases": [
-      "乌姆沙拉尔",
-      "UMM Salal"
-    ]
-  },
-  {
     "id": 2901,
     "name": "Al-Khor",
     "zh_name": "阿尔豪尔",
@@ -24917,26 +24997,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿尔豪尔",
       "Al-Khor"
-    ]
-  },
-  {
-    "id": 2902,
-    "name": "Muaither SC",
-    "zh_name": "穆艾德尔",
-    "country": "Qatar",
-    "aliases": [
-      "穆艾德尔",
-      "Muaither SC"
-    ]
-  },
-  {
-    "id": 2925,
-    "name": "Al Bidda SC",
-    "zh_name": "阿尔比达",
-    "country": "Qatar",
-    "aliases": [
-      "阿尔比达",
-      "Al Bidda SC"
     ]
   },
   {
@@ -25170,13 +25230,13 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 5385,
-    "name": "Angkor Tiger",
-    "zh_name": "吴哥老虎",
+    "id": 5397,
+    "name": "Visakha",
+    "zh_name": "维萨卡",
     "country": "Cambodia",
     "aliases": [
-      "吴哥老虎",
-      "Angkor Tiger"
+      "维萨卡",
+      "Visakha"
     ]
   },
   {
@@ -25760,16 +25820,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 10430,
-    "name": "Imigresen",
-    "zh_name": "马来西亚移民局",
-    "country": "Malaysia",
-    "aliases": [
-      "马来西亚移民局",
-      "Imigresen"
-    ]
-  },
-  {
     "id": 10491,
     "name": "Tacuary",
     "zh_name": "塔夸里",
@@ -26020,16 +26070,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 20386,
-    "name": "A'Ali",
-    "zh_name": "阿阿里",
-    "country": "Bahrain",
-    "aliases": [
-      "阿阿里",
-      "A'Ali"
-    ]
-  },
-  {
     "id": 20993,
     "name": "Dominican Republic U17",
     "zh_name": "多米尼加共和国U17",
@@ -26057,16 +26097,6 @@ const TEAMS_DATA = [
     "aliases": [
       "北马其顿U18",
       "North Macedonia U18"
-    ]
-  },
-  {
-    "id": 21735,
-    "name": "Dangkor Senchey",
-    "zh_name": "丹科森切",
-    "country": "Cambodia",
-    "aliases": [
-      "丹科森切",
-      "Dangkor Senchey"
     ]
   },
   {
@@ -26117,16 +26147,6 @@ const TEAMS_DATA = [
     "aliases": [
       "RC加来",
       "RC Calais"
-    ]
-  },
-  {
-    "id": 24520,
-    "name": "Life Sihanoukville",
-    "zh_name": "西哈努克生命",
-    "country": "Cambodia",
-    "aliases": [
-      "西哈努克生命",
-      "Life Sihanoukville"
     ]
   },
   {
@@ -26530,6 +26550,16 @@ const TEAMS_DATA = [
     ]
   },
   {
+    "id": 2911,
+    "name": "Al-Gharafa B",
+    "zh_name": "加拉法B队",
+    "country": "Qatar",
+    "aliases": [
+      "加拉法B队",
+      "Al-Gharafa B"
+    ]
+  },
+  {
     "id": 3098,
     "name": "Pontivy GSI",
     "zh_name": "蓬蒂维",
@@ -26897,26 +26927,6 @@ const TEAMS_DATA = [
     "aliases": [
       "阿曼FC",
       "Oman Club"
-    ]
-  },
-  {
-    "id": 5397,
-    "name": "Visakha",
-    "zh_name": "维萨卡",
-    "country": "Cambodia",
-    "aliases": [
-      "维萨卡",
-      "Visakha"
-    ]
-  },
-  {
-    "id": 5483,
-    "name": "Al-Hidd",
-    "zh_name": "希德",
-    "country": "Bahrain",
-    "aliases": [
-      "希德",
-      "Al-Hidd"
     ]
   },
   {
@@ -27528,6 +27538,16 @@ const TEAMS_DATA = [
     "aliases": [
       "丹戎巴葛联",
       "Tanjong Pagar"
+    ]
+  },
+  {
+    "id": 10238,
+    "name": "Sitra",
+    "zh_name": "锡特拉",
+    "country": "Bahrain",
+    "aliases": [
+      "锡特拉",
+      "Sitra"
     ]
   },
   {
@@ -28629,16 +28649,6 @@ const TEAMS_DATA = [
     ]
   },
   {
-    "id": 2911,
-    "name": "Al-Gharafa B",
-    "zh_name": "加拉法B队",
-    "country": "Qatar",
-    "aliases": [
-      "加拉法B队",
-      "Al-Gharafa B"
-    ]
-  },
-  {
     "id": 3032,
     "name": "Challans",
     "zh_name": "沙朗",
@@ -29196,16 +29206,6 @@ const TEAMS_DATA = [
     "aliases": [
       "贝桑松竞技",
       "Racing Besançon"
-    ]
-  },
-  {
-    "id": 10238,
-    "name": "Sitra",
-    "zh_name": "锡特拉",
-    "country": "Bahrain",
-    "aliases": [
-      "锡特拉",
-      "Sitra"
     ]
   },
   {
