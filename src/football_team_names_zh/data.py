@@ -1,7 +1,7 @@
 """
 全球主流足球俱乐部与赛事联赛中英文规范数据字典
 数据来源：球小策足球大数据中心 (https://www.qiuxiaoce.com)
-同步时间：2026-12-27 20:31:05 UTC（264 项赛事 / 5136 支俱乐部）
+同步时间：2026-12-28 20:30:57 UTC（264 项赛事 / 5136 支俱乐部）
 """
 
 LEAGUES_DATA = [
@@ -16948,6 +16948,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 7504,
+        "name": "Al Seeb",
+        "zh_name": "锡卜",
+        "country": "Oman",
+        "aliases": [
+            "锡卜",
+            "Al Seeb"
+        ]
+    },
+    {
         "id": 8010,
         "name": "Al Zawra'a",
         "zh_name": "巴格达扎乌拉",
@@ -17159,16 +17169,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 7504,
-        "name": "Al Seeb",
-        "zh_name": "锡卜",
-        "country": "Oman",
-        "aliases": [
-            "锡卜",
-            "Al Seeb"
-        ]
-    },
-    {
         "id": 8147,
         "name": "Chippenham Town",
         "zh_name": "奇本纳姆",
@@ -17342,6 +17342,16 @@ TEAMS_DATA = [
             "Parceiro Nagano",
             "长野帕塞罗",
             "长野"
+        ]
+    },
+    {
+        "id": 5327,
+        "name": "Al-Nahda",
+        "zh_name": "阿曼纳达",
+        "country": "World",
+        "aliases": [
+            "阿曼纳达",
+            "Al-Nahda"
         ]
     },
     {
@@ -17593,16 +17603,6 @@ TEAMS_DATA = [
         "aliases": [
             "萨拉曼卡联盟者",
             "Unionistas de Salamanca"
-        ]
-    },
-    {
-        "id": 5327,
-        "name": "Al-Nahda",
-        "zh_name": "阿曼纳达",
-        "country": "World",
-        "aliases": [
-            "阿曼纳达",
-            "Al-Nahda"
         ]
     },
     {
@@ -21312,6 +21312,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 5336,
+        "name": "Sohar",
+        "zh_name": "苏哈尔",
+        "country": "Oman",
+        "aliases": [
+            "苏哈尔",
+            "Sohar"
+        ]
+    },
+    {
         "id": 5486,
         "name": "Malkiya",
         "zh_name": "马尔基亚",
@@ -22393,13 +22403,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 5336,
-        "name": "Sohar",
-        "zh_name": "苏哈尔",
+        "id": 5335,
+        "name": "Saham",
+        "zh_name": "萨哈姆",
         "country": "Oman",
         "aliases": [
-            "苏哈尔",
-            "Sohar"
+            "萨哈姆",
+            "Saham"
         ]
     },
     {
@@ -23711,13 +23721,23 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 5335,
-        "name": "Saham",
-        "zh_name": "萨哈姆",
+        "id": 5329,
+        "name": "Al-Shabab",
+        "zh_name": "阿曼青年",
         "country": "Oman",
         "aliases": [
-            "萨哈姆",
-            "Saham"
+            "阿曼青年",
+            "Al-Shabab"
+        ]
+    },
+    {
+        "id": 5337,
+        "name": "Sur",
+        "zh_name": "苏尔",
+        "country": "Oman",
+        "aliases": [
+            "苏尔",
+            "Sur"
         ]
     },
     {
@@ -24357,6 +24377,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 15960,
+        "name": "Ibri",
+        "zh_name": "伊卜里",
+        "country": "Oman",
+        "aliases": [
+            "伊卜里",
+            "Ibri"
+        ]
+    },
+    {
         "id": 17558,
         "name": "Torre del Mar",
         "zh_name": "托雷德尔马",
@@ -24978,6 +25008,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 2878,
+        "name": "Al Nasr",
+        "zh_name": "塞拉莱纳斯尔",
+        "country": "Oman",
+        "aliases": [
+            "塞拉莱纳斯尔",
+            "Al Nasr"
+        ]
+    },
+    {
         "id": 2893,
         "name": "Al Shahaniya",
         "zh_name": "沙赫尼亚",
@@ -25208,23 +25248,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 5329,
-        "name": "Al-Shabab",
-        "zh_name": "阿曼青年",
+        "id": 5334,
+        "name": "Oman Club",
+        "zh_name": "阿曼FC",
         "country": "Oman",
         "aliases": [
-            "阿曼青年",
-            "Al-Shabab"
-        ]
-    },
-    {
-        "id": 5337,
-        "name": "Sur",
-        "zh_name": "苏尔",
-        "country": "Oman",
-        "aliases": [
-            "苏尔",
-            "Sur"
+            "阿曼FC",
+            "Oman Club"
         ]
     },
     {
@@ -25295,6 +25325,16 @@ TEAMS_DATA = [
         "aliases": [
             "南安普敦U21",
             "Southampton U21"
+        ]
+    },
+    {
+        "id": 7505,
+        "name": "Bahla",
+        "zh_name": "巴赫拉",
+        "country": "Oman",
+        "aliases": [
+            "巴赫拉",
+            "Bahla"
         ]
     },
     {
@@ -25848,6 +25888,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 11384,
+        "name": "Al Musannah",
+        "zh_name": "穆萨纳",
+        "country": "Oman",
+        "aliases": [
+            "穆萨纳",
+            "Al Musannah"
+        ]
+    },
+    {
         "id": 11911,
         "name": "Stoke City U21",
         "zh_name": "斯托克城U21",
@@ -25938,13 +25988,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 15960,
-        "name": "Ibri",
-        "zh_name": "伊卜里",
+        "id": 15962,
+        "name": "Smail",
+        "zh_name": "萨迈伊尔",
         "country": "Oman",
         "aliases": [
-            "伊卜里",
-            "Ibri"
+            "萨迈伊尔",
+            "Smail"
         ]
     },
     {
@@ -26538,16 +26588,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 2878,
-        "name": "Al Nasr",
-        "zh_name": "塞拉莱纳斯尔",
-        "country": "Oman",
-        "aliases": [
-            "塞拉莱纳斯尔",
-            "Al Nasr"
-        ]
-    },
-    {
         "id": 2911,
         "name": "Al-Gharafa B",
         "zh_name": "加拉法B队",
@@ -26918,13 +26958,13 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 5334,
-        "name": "Oman Club",
-        "zh_name": "阿曼FC",
+        "id": 5330,
+        "name": "Dhofar",
+        "zh_name": "佐法尔",
         "country": "Oman",
         "aliases": [
-            "阿曼FC",
-            "Oman Club"
+            "佐法尔",
+            "Dhofar"
         ]
     },
     {
@@ -26995,16 +27035,6 @@ TEAMS_DATA = [
         "aliases": [
             "三重十四",
             "Veertien Mie"
-        ]
-    },
-    {
-        "id": 7505,
-        "name": "Bahla",
-        "zh_name": "巴赫拉",
-        "country": "Oman",
-        "aliases": [
-            "巴赫拉",
-            "Bahla"
         ]
     },
     {
@@ -27637,16 +27667,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 11384,
-        "name": "Al Musannah",
-        "zh_name": "穆萨纳",
-        "country": "Oman",
-        "aliases": [
-            "穆萨纳",
-            "Al Musannah"
-        ]
-    },
-    {
         "id": 11403,
         "name": "Mizushima",
         "zh_name": "三菱水岛",
@@ -27804,16 +27824,6 @@ TEAMS_DATA = [
         "aliases": [
             "卡斯特罗",
             "Castro"
-        ]
-    },
-    {
-        "id": 15962,
-        "name": "Smail",
-        "zh_name": "萨迈伊尔",
-        "country": "Oman",
-        "aliases": [
-            "萨迈伊尔",
-            "Smail"
         ]
     },
     {
@@ -28937,16 +28947,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 5330,
-        "name": "Dhofar",
-        "zh_name": "佐法尔",
-        "country": "Oman",
-        "aliases": [
-            "佐法尔",
-            "Dhofar"
-        ]
-    },
-    {
         "id": 5614,
         "name": "Flint Town United",
         "zh_name": "弗林特城联",
@@ -29004,6 +29004,16 @@ TEAMS_DATA = [
         "aliases": [
             "新潟大学",
             "Niigata University"
+        ]
+    },
+    {
+        "id": 7506,
+        "name": "Fanja",
+        "zh_name": "范贾",
+        "country": "Oman",
+        "aliases": [
+            "范贾",
+            "Fanja"
         ]
     },
     {
@@ -29628,6 +29638,26 @@ TEAMS_DATA = [
         "aliases": [
             "圣西尔",
             "Saint-Cyr Collonges"
+        ]
+    },
+    {
+        "id": 19626,
+        "name": "Iraq U20",
+        "zh_name": "伊拉克U20",
+        "country": "Iraq",
+        "aliases": [
+            "伊拉克U20",
+            "Iraq U20"
+        ]
+    },
+    {
+        "id": 19627,
+        "name": "Jordan U20",
+        "zh_name": "约旦U20",
+        "country": "Jordan",
+        "aliases": [
+            "约旦U20",
+            "Jordan U20"
         ]
     },
     {
@@ -30792,16 +30822,6 @@ TEAMS_DATA = [
         ]
     },
     {
-        "id": 7506,
-        "name": "Fanja",
-        "zh_name": "范贾",
-        "country": "Oman",
-        "aliases": [
-            "范贾",
-            "Fanja"
-        ]
-    },
-    {
         "id": 7629,
         "name": "Cirencester Town",
         "zh_name": "赛伦塞斯特",
@@ -31490,26 +31510,6 @@ TEAMS_DATA = [
         "aliases": [
             "安道尔希望",
             "Esperança d'Andorra"
-        ]
-    },
-    {
-        "id": 19626,
-        "name": "Iraq U20",
-        "zh_name": "伊拉克U20",
-        "country": "Iraq",
-        "aliases": [
-            "伊拉克U20",
-            "Iraq U20"
-        ]
-    },
-    {
-        "id": 19627,
-        "name": "Jordan U20",
-        "zh_name": "约旦U20",
-        "country": "Jordan",
-        "aliases": [
-            "约旦U20",
-            "Jordan U20"
         ]
     },
     {
@@ -43936,6 +43936,16 @@ TEAMS_DATA = [
         ]
     },
     {
+        "id": 10312,
+        "name": "Iran U20",
+        "zh_name": "伊朗U20",
+        "country": "Iran",
+        "aliases": [
+            "伊朗U20",
+            "Iran U20"
+        ]
+    },
+    {
         "id": 10344,
         "name": "Russia U19",
         "zh_name": "俄罗斯U19",
@@ -52433,16 +52443,6 @@ TEAMS_DATA = [
         "aliases": [
             "乌克兰U20",
             "Ukraine U20"
-        ]
-    },
-    {
-        "id": 10312,
-        "name": "Iran U20",
-        "zh_name": "伊朗U20",
-        "country": "Iran",
-        "aliases": [
-            "伊朗U20",
-            "Iran U20"
         ]
     },
     {
