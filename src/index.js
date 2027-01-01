@@ -3,7 +3,7 @@
  * Fast, zero-dependency Chinese & English normalization and alias matching for global football clubs and leagues.
  *
  * Data Source: QiuXiaoCe (https://www.qiuxiaoce.com)
- * Synced At: 2026-12-31 20:30:56 UTC (264 leagues / 5136 clubs)
+ * Synced At: 2027-01-01 20:30:51 UTC (264 leagues / 5136 clubs)
  */
 
 const LEAGUES_DATA = [
@@ -11701,12 +11701,12 @@ const TEAMS_DATA = [
   {
     "id": 901,
     "name": "Partick",
-    "zh_name": "帕尔蒂克蓟花",
+    "zh_name": "帕尔蒂克",
     "country": "Scotland",
     "aliases": [
-      "帕尔蒂克蓟花",
+      "帕尔蒂克",
       "Partick",
-      "帕尔蒂克"
+      "帕尔蒂克蓟花"
     ]
   },
   {
@@ -12630,12 +12630,12 @@ const TEAMS_DATA = [
   {
     "id": 1388,
     "name": "Dunfermline",
-    "zh_name": "邓弗姆林竞技",
+    "zh_name": "邓弗姆林",
     "country": "Scotland",
     "aliases": [
-      "邓弗姆林竞技",
+      "邓弗姆林",
       "Dunfermline",
-      "邓弗姆林"
+      "邓弗姆林竞技"
     ]
   },
   {
@@ -14609,7 +14609,8 @@ const TEAMS_DATA = [
     "country": "Scotland",
     "aliases": [
       "格里诺克摩顿",
-      "Morton"
+      "Morton",
+      "摩顿"
     ]
   },
   {
@@ -15957,7 +15958,8 @@ const TEAMS_DATA = [
     "country": "Scotland",
     "aliases": [
       "斯滕豪斯缪尔",
-      "Stenhousemuir"
+      "Stenhousemuir",
+      "斯坦豪斯摩尔"
     ]
   },
   {
