@@ -1,7 +1,7 @@
 """
 全球主流足球俱乐部与赛事联赛中英文规范数据字典
 数据来源：球小策足球大数据中心 (https://www.qiuxiaoce.com)
-同步时间：2026-12-31 20:30:56 UTC（264 项赛事 / 5136 支俱乐部）
+同步时间：2027-01-01 20:30:51 UTC（264 项赛事 / 5136 支俱乐部）
 """
 
 LEAGUES_DATA = [
@@ -11699,12 +11699,12 @@ TEAMS_DATA = [
     {
         "id": 901,
         "name": "Partick",
-        "zh_name": "帕尔蒂克蓟花",
+        "zh_name": "帕尔蒂克",
         "country": "Scotland",
         "aliases": [
-            "帕尔蒂克蓟花",
+            "帕尔蒂克",
             "Partick",
-            "帕尔蒂克"
+            "帕尔蒂克蓟花"
         ]
     },
     {
@@ -12628,12 +12628,12 @@ TEAMS_DATA = [
     {
         "id": 1388,
         "name": "Dunfermline",
-        "zh_name": "邓弗姆林竞技",
+        "zh_name": "邓弗姆林",
         "country": "Scotland",
         "aliases": [
-            "邓弗姆林竞技",
+            "邓弗姆林",
             "Dunfermline",
-            "邓弗姆林"
+            "邓弗姆林竞技"
         ]
     },
     {
@@ -14607,7 +14607,8 @@ TEAMS_DATA = [
         "country": "Scotland",
         "aliases": [
             "格里诺克摩顿",
-            "Morton"
+            "Morton",
+            "摩顿"
         ]
     },
     {
@@ -15955,7 +15956,8 @@ TEAMS_DATA = [
         "country": "Scotland",
         "aliases": [
             "斯滕豪斯缪尔",
-            "Stenhousemuir"
+            "Stenhousemuir",
+            "斯坦豪斯摩尔"
         ]
     },
     {
